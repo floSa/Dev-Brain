@@ -27,7 +27,7 @@
     "Web & API"
   ],
   "scope": "v2-only (réservoir v1 exclu)",
-  "count": 1247,
+  "count": 1248,
   "tags_index": {
     "ab-testing": [
       "A/B testing",
@@ -226,6 +226,7 @@
       "Isolation par politique déclarative",
       "Maka",
       "NeMo Guardrails",
+      "OPA",
       "OpenShell",
       "Presidio",
       "Prompt injection",
@@ -362,6 +363,9 @@
       "OAuth2 et OpenID Connect",
       "PyJWT",
       "Sécurité"
+    ],
+    "authorization": [
+      "OPA"
     ],
     "autograd": [
       "Apprentissage profond",
@@ -3366,6 +3370,9 @@
       "Bayésien",
       "Estimation MAP",
       "Maximum de vraisemblance"
+    ],
+    "policy-as-code": [
+      "OPA"
     ],
     "policy-gradient": [
       "Actor-Critic methods",
@@ -38668,6 +38675,30 @@
       "alternatives": null,
       "complements": null,
       "maturite": null
+    },
+    {
+      "path": "Sécurité/Authentification/OPA.md",
+      "nom": "OPA",
+      "alias": [
+        "Open Policy Agent",
+        "opa",
+        "Rego",
+        "open-policy-agent/opa"
+      ],
+      "role": "brique",
+      "categorie": "security/auth",
+      "famille": "plateforme",
+      "langage": "Go",
+      "domaines": null,
+      "pitch": "Moteur de politiques généraliste, projet CNCF gradué (Apache-2.0, Go) — les règles s'écrivent en Rego, un langage déclaratif, hors du code des services ; un service ou un agent interroge OPA avec des données JSON et reçoit une décision (autoriser, refuser, ou une valeur structurée), en serveur local, en bibliothèque Go ou en ligne de commande, pour des API, Kubernetes, la CI ou les appels d'outils d'un agent.",
+      "tags": [
+        "authorization",
+        "policy-as-code",
+        "ai-security"
+      ],
+      "alternatives": [],
+      "complements": [],
+      "maturite": "production"
     },
     {
       "path": "Sécurité/Authentification/PyJWT.md",

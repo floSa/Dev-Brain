@@ -1,7 +1,7 @@
 # Carte des liens — DevBrain
 
 > Généré par `AI/scripts/build_links.py`. Ne pas éditer à la main.
-> 1247 pages actives.
+> 1248 pages actives.
 
 ## Par page
 
@@ -213,12 +213,12 @@
 ### Authelia  ·  brique
 - tags : `authentication`, `sso`, `identity-provider`, `self-hosted`, `reverse-proxy`
 - liens sortants : [[Authentification]], [[Authentik]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[Nginx]], [[OAuth2 et OpenID Connect]], [[Traefik]]
-- liens entrants : [[Authentification]], [[Authentik]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[Nginx]], [[OAuth2 et OpenID Connect]], [[PyJWT]], [[Reverse proxy et TLS]], [[Sécurité]], [[Traefik]]
+- liens entrants : [[Authentification]], [[Authentik]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[Nginx]], [[OAuth2 et OpenID Connect]], [[OPA]], [[PyJWT]], [[Reverse proxy et TLS]], [[Sécurité]], [[Traefik]]
 
 ### Authentik  ·  brique
 - tags : `authentication`, `sso`, `identity-provider`, `self-hosted`
 - liens sortants : [[Airflow]], [[Authelia]], [[Authentification]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[Langfuse]], [[LibreChat]], [[Nginx]], [[Node-RED]], [[OAuth2 et OpenID Connect]], [[Traefik]]
-- liens entrants : [[Airflow]], [[Authelia]], [[Authentification]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Droits d'accès dans un RAG]], [[Gestion des secrets]], [[Harbor]], [[Keycloak]], [[Langfuse]], [[LibreChat]], [[Nginx]], [[Node-RED]], [[OAuth2 et OpenID Connect]], [[PyJWT]], [[RAG documentaire on-prem - clé en main ou assemblé]], [[Reverse proxy et TLS]], [[Sécurité]], [[Traefik]]
+- liens entrants : [[Airflow]], [[Authelia]], [[Authentification]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Droits d'accès dans un RAG]], [[Gestion des secrets]], [[Harbor]], [[Keycloak]], [[Langfuse]], [[LibreChat]], [[Nginx]], [[Node-RED]], [[OAuth2 et OpenID Connect]], [[OPA]], [[PyJWT]], [[RAG documentaire on-prem - clé en main ou assemblé]], [[Reverse proxy et TLS]], [[Sécurité]], [[Traefik]]
 
 ### AutoGen  ·  brique
 - tags : `llm`, `agents`, `tool-use`, `multi-agent`
@@ -1118,7 +1118,7 @@
 ### Keycloak  ·  brique
 - tags : `authentication`, `sso`, `identity-provider`, `self-hosted`
 - liens sortants : [[Airflow]], [[Argo CD]], [[Authelia]], [[Authentification]], [[Authentik]], [[CVAT]], [[Comparatif - Fournisseurs d'identité]], [[DataHub]], [[Forgejo]], [[GitLab CE]], [[Grafana]], [[Harbor]], [[Kubernetes]], [[Langfuse]], [[LibreChat]], [[OAuth2 et OpenID Connect]], [[OpenMetadata]]
-- liens entrants : [[Airflow]], [[Argo CD]], [[Authelia]], [[Authentification]], [[Authentik]], [[CVAT]], [[Comparatif - Fournisseurs d'identité]], [[DataHub]], [[Droits d'accès dans un RAG]], [[Forgejo]], [[Gestion des secrets]], [[GitLab CE]], [[Grafana]], [[Harbor]], [[Kubeflow]], [[Kubernetes]], [[Langfuse]], [[LibreChat]], [[OAuth2 et OpenID Connect]], [[OpenMetadata]], [[PyJWT]], [[RAG documentaire on-prem - clé en main ou assemblé]], [[Sécurité]]
+- liens entrants : [[Airflow]], [[Argo CD]], [[Authelia]], [[Authentification]], [[Authentik]], [[CVAT]], [[Comparatif - Fournisseurs d'identité]], [[DataHub]], [[Droits d'accès dans un RAG]], [[Forgejo]], [[Gestion des secrets]], [[GitLab CE]], [[Grafana]], [[Harbor]], [[Kubeflow]], [[Kubernetes]], [[Langfuse]], [[LibreChat]], [[OAuth2 et OpenID Connect]], [[OPA]], [[OpenMetadata]], [[PyJWT]], [[RAG documentaire on-prem - clé en main ou assemblé]], [[Sécurité]]
 
 ### Kibana  ·  brique
 - tags : `observability`, `logging`, `dashboard`
@@ -1538,7 +1538,7 @@
 ### NeMo Guardrails  ·  brique
 - tags : `guardrails`, `ai-security`, `safety`, `llm`
 - liens sortants : [[Comparatif - Garde-fous pour LLM]], [[Données personnelles et anonymisation pour LLM]], [[Guardrails]], [[Guardrails AI]], [[Instructor]], [[Presidio]], [[Prompt injection]], [[Systèmes IA]], [[garak]]
-- liens entrants : [[AI security]], [[Comparatif - Garde-fous pour LLM]], [[Données personnelles et anonymisation pour LLM]], [[Garde-fous hors modèle]], [[Guardrails]], [[Guardrails AI]], [[Jailbreaking and defenses]], [[Presidio]], [[Prompt injection]], [[Sandboxing de code généré]], [[Systèmes IA]], [[garak]]
+- liens entrants : [[AI security]], [[Comparatif - Garde-fous pour LLM]], [[Données personnelles et anonymisation pour LLM]], [[Garde-fous hors modèle]], [[Guardrails]], [[Guardrails AI]], [[Jailbreaking and defenses]], [[OPA]], [[Presidio]], [[Prompt injection]], [[Sandboxing de code généré]], [[Systèmes IA]], [[garak]]
 
 ### Neo4j  ·  brique
 - tags : `graph-db`
@@ -1619,6 +1619,11 @@
 - tags : `rdf`, `sparql`, `ontology`
 - liens sortants : [[Apache Jena]], [[Comparatif - Moteurs RDF]], [[Ontologie]], [[Ontologies et RDF]], [[Oxigraph]], [[Protégé]], [[SPARQL]], [[pySHACL]]
 - liens entrants : [[Bases graphe — modèles et langages de requête]], [[Comparatif - Moteurs RDF]], [[Graphe de connaissances]], [[OWL et raisonnement]], [[Ontologies et RDF]], [[Pattern - Graphe de connaissances industriel sur site]], [[Protégé]], [[SPARQL]]
+
+### OPA  ·  brique
+- tags : `authorization`, `policy-as-code`, `ai-security`
+- liens sortants : [[Authelia]], [[Authentification]], [[Authentik]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Keycloak]], [[NeMo Guardrails]], [[OAuth2 et OpenID Connect]], [[OpenShell]], [[PyJWT]], [[sandbox-runtime]]
+- liens entrants : [[Authentification]], [[Comparatif - Fournisseurs d'identité]]
 
 ### Open WebUI  ·  brique
 - tags : `llm`, `local-llm`, `rag`, `self-hosted`
@@ -1703,7 +1708,7 @@
 ### OpenShell  ·  brique
 - tags : `ai-security`, `sandbox`, `agents`, `self-hosted`
 - liens sortants : [[Comparatif - Isolation d'exécution d'un agent]], [[E2B]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Isolation par politique déclarative]], [[Sandboxing de code généré]], [[Systèmes IA]], [[sandbox-runtime]]
-- liens entrants : [[Calcul distribué]], [[Comparatif - Garde-fous pour LLM]], [[Comparatif - Isolation d'exécution d'un agent]], [[DeepSeek Harness]], [[E2B]], [[Garde-fous hors modèle]], [[Isolation par politique déclarative]], [[Sandboxing de code généré]], [[Systèmes IA]], [[Sécurité]], [[sandbox-runtime]]
+- liens entrants : [[Calcul distribué]], [[Comparatif - Garde-fous pour LLM]], [[Comparatif - Isolation d'exécution d'un agent]], [[DeepSeek Harness]], [[E2B]], [[Garde-fous hors modèle]], [[Isolation par politique déclarative]], [[OPA]], [[Sandboxing de code généré]], [[Systèmes IA]], [[Sécurité]], [[sandbox-runtime]]
 
 ### OpenSpec  ·  brique
 - tags : `spec-driven`, `code-assistant`, `agent-skill`, `project-management`, `cli`
@@ -2013,7 +2018,7 @@
 ### PyJWT  ·  brique
 - tags : `authentication`, `cryptography`
 - liens sortants : [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[FastAPI]], [[Keycloak]], [[OAuth2 et OpenID Connect]]
-- liens entrants : [[Authentification]], [[FastAPI]], [[OAuth2 et OpenID Connect]], [[Sécurité]]
+- liens entrants : [[Authentification]], [[FastAPI]], [[OAuth2 et OpenID Connect]], [[OPA]], [[Sécurité]]
 
 ### pykan  ·  brique
 - tags : `deep-learning`
@@ -2258,7 +2263,7 @@
 ### sandbox-runtime  ·  brique
 - tags : `ai-security`, `sandbox`, `agents`
 - liens sortants : [[Cisco MCP Scanner]], [[Comparatif - Isolation d'exécution d'un agent]], [[E2B]], [[Garde-fous hors modèle]], [[Isolation par politique déclarative]], [[OpenShell]], [[Sandboxing de code généré]], [[Systèmes IA]], [[bubblewrap]]
-- liens entrants : [[Calcul distribué]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Cisco MCP Scanner]], [[Comparatif - Garde-fous pour LLM]], [[Comparatif - Isolation d'exécution d'un agent]], [[DeepSeek Harness]], [[E2B]], [[Garde-fous hors modèle]], [[Isolation par politique déclarative]], [[OpenShell]], [[Sandboxing de code généré]], [[Systèmes IA]], [[Sécurité]], [[bubblewrap]], [[gVisor]]
+- liens entrants : [[Calcul distribué]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Cisco MCP Scanner]], [[Comparatif - Garde-fous pour LLM]], [[Comparatif - Isolation d'exécution d'un agent]], [[DeepSeek Harness]], [[E2B]], [[Garde-fous hors modèle]], [[Isolation par politique déclarative]], [[OPA]], [[OpenShell]], [[Sandboxing de code généré]], [[Systèmes IA]], [[Sécurité]], [[bubblewrap]], [[gVisor]]
 
 ### ScaNN  ·  brique
 - tags : `vector-db`, `ann`, `embedded`, `in-memory`
@@ -2997,7 +3002,7 @@
 
 ### Comparatif - Fournisseurs d'identité  ·  comparatif
 - tags : `identity-provider`
-- liens sortants : [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatif - Fournisseurs d'identité.base]], [[Comparatifs]], [[Keycloak]], [[OAuth2 et OpenID Connect]]
+- liens sortants : [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatif - Fournisseurs d'identité.base]], [[Comparatifs]], [[Keycloak]], [[OAuth2 et OpenID Connect]], [[OPA]]
 - liens entrants : [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatifs]], [[Keycloak]], [[OAuth2 et OpenID Connect]], [[PyJWT]], [[Sécurité]]
 
 ### Comparatif - Frameworks CLI  ·  comparatif
@@ -3297,8 +3302,8 @@
 
 ### Authentification  ·  hub
 - tags : `authentication`, `sso`, `identity-provider`
-- liens sortants : [[Authelia]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[Gestion des secrets]], [[Keycloak]], [[OAuth2 et OpenID Connect]], [[PyJWT]], [[Reverse proxy et TLS]]
-- liens entrants : [[Authelia]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[PyJWT]], [[Sécurité]]
+- liens sortants : [[Authelia]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[Gestion des secrets]], [[Keycloak]], [[OAuth2 et OpenID Connect]], [[OPA]], [[PyJWT]], [[Reverse proxy et TLS]]
+- liens entrants : [[Authelia]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[OPA]], [[PyJWT]], [[Sécurité]]
 
 ### Automatisation no-code  ·  hub
 - tags : `low-code`, `orchestration`, `self-hosted`
@@ -4483,7 +4488,7 @@
 ### Excessive agency et lethal trifecta  ·  notion
 - tags : `ai-security`, `prompt-injection`, `agents`, `safety`
 - liens sortants : [[AI security]], [[Garde-fous hors modèle]], [[Guardrails]], [[Human-in-the-loop]], [[Isolation par politique déclarative]], [[Prompt injection]], [[Reliability patterns]], [[Sandboxing de code généré]], [[mcp-protocol]]
-- liens entrants : [[AI security]], [[Boucle d'amélioration d'un agent]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Comparatif - Isolation d'exécution d'un agent]], [[Garde-fous hors modèle]], [[Guardrails AI]], [[Isolation par politique déclarative]], [[OpenShell]], [[Prompt injection]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Systèmes IA]], [[Sécurité]]
+- liens entrants : [[AI security]], [[Boucle d'amélioration d'un agent]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Comparatif - Isolation d'exécution d'un agent]], [[Garde-fous hors modèle]], [[Guardrails AI]], [[Isolation par politique déclarative]], [[OPA]], [[OpenShell]], [[Prompt injection]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Systèmes IA]], [[Sécurité]]
 
 ### Explicabilité des modèles  ·  notion
 - tags : `explainability`, `supervised`
@@ -4583,7 +4588,7 @@
 ### Garde-fous hors modèle  ·  notion
 - tags : `ai-security`, `guardrails`, `sandbox`, `agents`
 - liens sortants : [[AI security]], [[Comparatif - Isolation d'exécution d'un agent]], [[Excessive agency et lethal trifecta]], [[Guardrails]], [[Harnais d'agent]], [[Human-in-the-loop]], [[Isolation par politique déclarative]], [[NeMo Guardrails]], [[OpenShell]], [[Prompt injection]], [[Reliability patterns]], [[Sandboxing de code généré]], [[Vérificateur externe et loi de Goodhart]], [[sandbox-runtime]]
-- liens entrants : [[AI security]], [[Boucle d'amélioration d'un agent]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Checkpointing et reprise]], [[Comparatif - Garde-fous pour LLM]], [[Comparatif - Isolation d'exécution d'un agent]], [[DeepSeek Harness]], [[Excessive agency et lethal trifecta]], [[Guardrails]], [[Guardrails AI]], [[Harnais d'agent]], [[Human-in-the-loop]], [[Isolation par politique déclarative]], [[OpenShell]], [[Preuve formelle et assistant de preuve]], [[Prompt injection]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Sandboxing de code généré]], [[Sycophancy]], [[Systèmes IA]], [[Sécurité]], [[Vérificateur externe et loi de Goodhart]], [[bubblewrap]], [[sandbox-runtime]]
+- liens entrants : [[AI security]], [[Boucle d'amélioration d'un agent]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Checkpointing et reprise]], [[Comparatif - Garde-fous pour LLM]], [[Comparatif - Isolation d'exécution d'un agent]], [[DeepSeek Harness]], [[Excessive agency et lethal trifecta]], [[Guardrails]], [[Guardrails AI]], [[Harnais d'agent]], [[Human-in-the-loop]], [[Isolation par politique déclarative]], [[OPA]], [[OpenShell]], [[Preuve formelle et assistant de preuve]], [[Prompt injection]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Sandboxing de code généré]], [[Sycophancy]], [[Systèmes IA]], [[Sécurité]], [[Vérificateur externe et loi de Goodhart]], [[bubblewrap]], [[sandbox-runtime]]
 
 ### Gaussian Mixture Models (GMM)  ·  notion
 - tags : `clustering`, `unsupervised`, `maximum-likelihood`
@@ -5213,7 +5218,7 @@
 ### OAuth2 et OpenID Connect  ·  notion
 - tags : `authentication`, `sso`, `identity-provider`
 - liens sortants : [[API REST, GraphQL et gRPC]], [[Airflow]], [[Argo CD]], [[Authelia]], [[Authentik]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Dify]], [[FastAPI]], [[Gestion des secrets]], [[Grafana]], [[Keycloak]], [[Langfuse]], [[MLflow]], [[Nginx]], [[PyJWT]], [[Traefik]]
-- liens entrants : [[API REST, GraphQL et gRPC]], [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[Gestion des secrets]], [[Keycloak]], [[PyJWT]], [[Sécurité]]
+- liens entrants : [[API REST, GraphQL et gRPC]], [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[Gestion des secrets]], [[Keycloak]], [[OPA]], [[PyJWT]], [[Sécurité]]
 
 ### OCR  ·  notion
 - tags : `ocr`, `computer-vision`, `deep-learning`
@@ -6248,7 +6253,7 @@
 - `agent-memory` : Agents, Assistants, Cognee, Comparatif - Mémoire pour agents, Graphiti, Mem0, Mémoire des agents, OpenViking, ai-memory
 - `agent-skill` : Agent Skills - la spécification, Agents de code, Archify, Assistants, BMAD, BMAD - la méthode, BMAD - tour complet des skills, Fichiers de contexte pour agents, OpenSpec, Ponytail, Quel skill pour quelle étape, Skills d'Addy Osmani, Skills d'Anthropic, Skills de Matt Pocock, Superpowers, awesome-claude-code, i-have-adhd, pm-skills
 - `agents` : ADR et design docs, AGENTS.md - le format, Activepieces, Agent OS, Agent Skills - la spécification, Agent evaluation, Agent memory, Agent patterns, Agent skills, Agents, Agents de code, Agno, AnythingLLM, Archify, Architecture deep agent, Assistants, AutoGen, BMAD, BMAD - la méthode, BMAD - tour complet des skills, Backlog, Kanban, Scrum et Shape Up, Backlog.md - l'outil, Beads, Boucle d'amélioration d'un agent, Boucle de Ralph, Branches courtes et worktrees pour agents, Chaîne d'approvisionnement des serveurs MCP et des skills, Checkpointing et reprise, Claude Agent SDK, Claude Squad, Claude-Code-Usage-Monitor, Cline, Cognee, Comparatif - Assistants de code IA, Comparatif - Automatisation no-code, Comparatif - Frameworks LLM, Comparatif - Frameworks text-to-SQL, Comparatif - Isolation d'exécution d'un agent, Comparatif - Mémoire pour agents, Comparatif - Plateformes LLM auto-hébergées, Context engineering, Continue, CrewAI, Cycle de vie d'un projet assisté par agent, Daytona, Deep Agents, Deep research, DeepSeek Harness, Dify, Développement piloté par la spécification, E2B, Excessive agency et lethal trifecta, Fichiers de contexte pour agents, Flowise, Garde-fous hors modèle, Goose, Graphiti, Harnais d'agent, Haystack, Hermes Agent, Human-in-the-loop, Inspect AI, Isolation par politique déclarative, Kilo Code, LLM & IA générative, LM Studio Bionic, LangChain, LangChain SQL agent, LangGraph, Langflow, Letta, LibreChat, LlamaIndex, Maka, Mem0, Modal, Multi-agent systems, Mémoire des agents, OpenAI Agents SDK, OpenClaw, OpenCode, OpenHands, OpenMAIC, OpenShell, OpenViking, PRD et user stories, Pattern - Agent sur LLM auto-hébergé, Pattern - RAG structuré graphe + human-in-the-loop, Ponytail, PraisonAI, Preuve formelle et assistant de preuve, PydanticAI, Quel skill pour quelle étape, Qwen Code, RAG agentique, Reliability patterns, Revue, tests et définition de terminé avec un agent, Rule - Projet assisté par agent, Référentiels de risques (OWASP, MITRE ATLAS), Sandboxing de code généré, Semantic Kernel, Serena, Skills d'Addy Osmani, Skills d'Anthropic, Skills de Matt Pocock, Sous-agents et isolation du contexte, Spec Kit, Superpowers, Sycophancy, Text-to-SQL, Tool use patterns, Vanna, Vibe coding contre ingénierie agentique, WrenAI, Zapier, Zoo Code, a2a-protocol, agent-loops, awesome-claude-code, bubblewrap, ccusage, fastmcp, freebuff, gumloop, i-have-adhd, mcp-protocol, n8n, open_deep_research, pi, pm-skills, sandbox-runtime, smolagents, swarm-forge, t3code  — pas de page concept dédiée
-- `ai-security` : AI security, Apprentissage fédéré, Chaîne d'approvisionnement des serveurs MCP et des skills, Cisco MCP Scanner, Comparatif - Isolation d'exécution d'un agent, Confidentialité différentielle, Daytona, Données personnelles et anonymisation pour LLM, Droits d'accès dans un RAG, E2B, Excessive agency et lethal trifecta, Garde-fous hors modèle, Guardrails AI, Isolation par politique déclarative, Maka, NeMo Guardrails, OpenShell, Presidio, Prompt injection, Référentiels de risques (OWASP, MITRE ATLAS), Sandboxing de code généré, Systèmes IA, Sécurité, bubblewrap, gVisor, garak, promptfoo, sandbox-runtime
+- `ai-security` : AI security, Apprentissage fédéré, Chaîne d'approvisionnement des serveurs MCP et des skills, Cisco MCP Scanner, Comparatif - Isolation d'exécution d'un agent, Confidentialité différentielle, Daytona, Données personnelles et anonymisation pour LLM, Droits d'accès dans un RAG, E2B, Excessive agency et lethal trifecta, Garde-fous hors modèle, Guardrails AI, Isolation par politique déclarative, Maka, NeMo Guardrails, OPA, OpenShell, Presidio, Prompt injection, Référentiels de risques (OWASP, MITRE ATLAS), Sandboxing de code généré, Systèmes IA, Sécurité, bubblewrap, gVisor, garak, promptfoo, sandbox-runtime
 - `alerting` : Alertmanager, Netdata, Prometheus, SLO et alerting, Uptime Kuma, Zabbix
 - `alignment` : Comparatif - Fine-tuning LLM, Fine-tuning, GRPO, RL for LLMs, RLHF and DPO, Reasoning models, Reward modeling, Reward shaping and hacking, Récompense vérifiable (RLVR), Sycophancy, TRL, Vérificateur externe et loi de Goodhart  — pas de page concept dédiée
 - `ann` : Annoy, Faiss, Index ANN — internes, Lucene, Milvus, Qdrant, Recherche vectorielle approximative, ScaNN, Typesense, hnswlib
@@ -6260,6 +6265,7 @@
 - `audio-classification` : Anomalie acoustique, Classification audio par spectrogramme, Signal & audio
 - `audit-log` : Maka  — pas de page concept dédiée
 - `authentication` : Authelia, Authentification, Authentik, Keycloak, OAuth2 et OpenID Connect, PyJWT, Sécurité  — pas de page concept dédiée
+- `authorization` : OPA  — pas de page concept dédiée
 - `autograd` : Apprentissage profond, JAX, Kornia, PyTorch, Rétropropagation et différentiation automatique, TensorFlow  — pas de page concept dédiée
 - `automl` : AWS SageMaker, Comparatif - Plateformes data & IA, DataRobot, Dataiku, Google Cloud Vertex AI, Microsoft Azure Machine Learning, Plateforme data & IA — concept, Plateformes data & IA  — pas de page concept dédiée
 - `bagging` : Bagging, Random Forest
@@ -6504,6 +6510,7 @@
 - `pii` : Presidio
 - `planning` : AlphaZero and self-play, Monte Carlo Tree Search, Pattern - Moteur de jeu pur + IA séparée  — pas de page concept dédiée
 - `point-estimation` : Bayésien, Estimation MAP, Maximum de vraisemblance  — pas de page concept dédiée
+- `policy-as-code` : OPA  — pas de page concept dédiée
 - `policy-gradient` : Actor-Critic methods, Apprentissage par renforcement, PPO, Policy gradient
 - `pose-estimation` : Estimation de pose
 - `positional-encoding` : Contexte long, Positional encoding
@@ -6654,6 +6661,7 @@
 - `attention` (porté par : Apprentissage profond, Architectures hybrides LLM, Attention Residuals, Attention linéaire, Contexte long, Flash Attention and efficient attention, Multi-head Latent Attention, Positional encoding, Self-attention, Taille du cache KV par token, Transformer architectures)
 - `audit-log` (porté par : Maka)
 - `authentication` (porté par : Authelia, Authentification, Authentik, Keycloak, OAuth2 et OpenID Connect, PyJWT, Sécurité)
+- `authorization` (porté par : OPA)
 - `autograd` (porté par : Apprentissage profond, JAX, Kornia, PyTorch, Rétropropagation et différentiation automatique, TensorFlow)
 - `automl` (porté par : AWS SageMaker, Comparatif - Plateformes data & IA, DataRobot, Dataiku, Google Cloud Vertex AI, Microsoft Azure Machine Learning, Plateforme data & IA — concept, Plateformes data & IA)
 - `bayesian` (porté par : A priori conjugués, Analyse discriminante, ArviZ, Bayésien, CausalImpact, Comparatif - Outils stats, Estimation MAP, Facteurs de Bayes et tailles d'effet, Gaussian Process, Hyperopt, Inférence bayésienne, MCMC, Modèles graphiques probabilistes, Monte Carlo et inférence variationnelle, Naive Bayes, Optimisation bayésienne, Optimisation d'hyperparamètres, Optuna, PyMC, Ray Tune, Recherche d'hyperparamètres, Stan, Statistiques & inférence)
@@ -6792,6 +6800,7 @@
 - `pdf` (porté par : Comparatif - Parsing de documents, Couche de texte d'un PDF contre OCR, Documents, Indra OCR, Marker, MinerU, OpenDataLoader PDF, Parsing, PyMuPDF, Stirling PDF, Tesseract, olmOCR, pdf-inspector, pdfminer.six, pdfplumber, pypdf, pypdfium2)
 - `planning` (porté par : AlphaZero and self-play, Monte Carlo Tree Search, Pattern - Moteur de jeu pur + IA séparée)
 - `point-estimation` (porté par : Bayésien, Estimation MAP, Maximum de vraisemblance)
+- `policy-as-code` (porté par : OPA)
 - `postgres` (porté par : Apache AGE, Postgres, TimescaleDB, pgAdmin, pgvector, psycopg2)
 - `prior` (porté par : A priori conjugués, Bayésien, Estimation MAP, Inférence bayésienne, PyMC)
 - `privacy` (porté par : ActivityWatch, Apprentissage fédéré, Confidentialité différentielle, Données personnelles et anonymisation pour LLM, Droits d'accès dans un RAG, OpenCut, Page to Markdown, Presidio, SmartTube)
