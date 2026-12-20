@@ -41,6 +41,8 @@ tags: [identity-provider]
 - oauth2-proxy — MIT, CNCF Sandbox, v7.15.4 (2026-08-20) : un intermédiaire qui ajoute l'OIDC devant une application, pas un fournisseur d'identité. Mentionné dans la notion [[OAuth2 et OpenID Connect]].
 - Dex, Ory Kratos et Hydra, Gluu, FusionAuth, Casdoor, Zitadel Cloud, les fournisseurs SaaS (Auth0, Okta, Entra ID) : non évalués, ou hors du critère on-prem ouvert.
 
+**Dans la vue « Toute la catégorie », une brique d'une autre question** : [[OPA]]. Ce n'est pas un fournisseur d'identité : il ne prouve pas qui appelle, il **décide ce que l'appelant a le droit de faire**, d'après des règles écrites en Rego. Il se place derrière l'un des trois, qui fournit l'identité, et ne se compare pas à eux.
+
 ## Voir aussi
 
 - [[Comparatifs]] — le hub qui réunit tous les comparatifs du brain, groupés par domaine.

@@ -10,6 +10,8 @@ views:
     filters:
       and:
         - famille == "plateforme"
+        # OPA est une plateforme aussi, mais décide des droits au lieu de prouver l'identité.
+        - file.hasTag("identity-provider")
     order:
       - file.name
       - pitch
