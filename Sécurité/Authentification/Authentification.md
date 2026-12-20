@@ -14,7 +14,7 @@ tags: [authentication, sso, identity-provider]
 ## Ce qu'il faut comprendre
 
 - **Trois niveaux, qui ne se remplacent pas.** Vérifier un jeton dans le code ([[PyJWT]]) ; émettre ces jetons et tenir les utilisateurs ([[Keycloak]], [[Authentik]]) ; décider à l'entrée du proxy sans que l'application sache rien ([[Authelia]], et le mode *forward auth* d'Authentik). [[OAuth2 et OpenID Connect]] est la notion qui les relie : flux, jetons, pièges.
-- **Un fournisseur d'identité n'est pas une bibliothèque de jetons.** PyJWT vérifie une signature et des revendications ; il ne fait ni les flux, ni la révocation, ni le MFA. À l'inverse, le fournisseur ne dit pas ce qu'un utilisateur a le droit de faire dans l'application.
+- **Un fournisseur d'identité n'est pas une bibliothèque de jetons.** PyJWT vérifie une signature et des revendications ; il ne fait ni les flux, ni la révocation, ni le MFA. À l'inverse, le fournisseur ne dit pas ce qu'un utilisateur a le droit de faire dans l'application : c'est le rôle d'un moteur de politiques, [[OPA]].
 - **Un seul des trois a une édition payante.** [[Authentik]] est open-core (audit renforcé, PAM, provisioning, certificats clients dans l'édition Enterprise) ; [[Keycloak]] et [[Authelia]] sont Apache-2.0, sans fonction gardée. [[Comparatif - Fournisseurs d'identité]] tranche.
 - **SAML n'est pas partout** : [[Keycloak]] et [[Authentik]] le servent, [[Authelia]] non. Le rythme des avis de sécurité diffère beaucoup, et il est une charge d'exploitation à part entière.
 - **Le proxy compte.** Chaque fournisseur suppose des en-têtes `X-Forwarded-*` écrasés par le proxy de confiance : [[Reverse proxy et TLS]] traite la confiance à leur accorder.
@@ -27,6 +27,7 @@ tags: [authentication, sso, identity-provider]
 - Un fournisseur complet, avec SAML et la fédération d'un annuaire d'entreprise → [[Keycloak]].
 - Un fournisseur avec des parcours composables et un portail de forward auth, quitte à payer certaines fonctions → [[Authentik]].
 - Un portail léger devant un proxy, un MFA, un OIDC simple, sans SAML → [[Authelia]].
+- Décider ce qu'un utilisateur ou un agent a le droit de faire, par des règles écrites hors du code → [[OPA]].
 - Comparer les trois → [[Comparatif - Fournisseurs d'identité]].
 
 <!-- AUTO:START -->
