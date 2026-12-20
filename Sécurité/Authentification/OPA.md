@@ -75,7 +75,7 @@ Usage utile à un agent : la documentation d'OPA décrit l'**approbation des app
 
 - Documentation — https://www.openpolicyagent.org/docs
 - Dépôt — https://github.com/open-policy-agent/opa
-- Appels d'outils d'agent — https://www.openpolicyagent.org/docs/agent-tool-calling
+- Documentation — https://www.openpolicyagent.org/docs/agent-tool-calling
 
 ## Voir aussi
 
