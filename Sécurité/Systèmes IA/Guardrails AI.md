@@ -18,6 +18,11 @@ url_repo: https://github.com/guardrails-ai/guardrails
 # Guardrails AI
 
 <!-- AUTO:BANDEAU:START -->
+> Bibliothèque Python de validateurs d'entrée et de sortie pour LLM (Apache-2.0) — un `Guard` auquel on branche des validateurs (formats, données personnelles, toxicité, règles métier), plus la génération de données structurées à partir d'un modèle (Pydantic) ; les validateurs sont de simples paquets PyPI depuis la fermeture du Hub le 2026-08-25, et le dépôt n'a plus reçu de fusion sur sa branche principale depuis le 2026-08-26, après le rachat de l'éditeur par Harvey.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

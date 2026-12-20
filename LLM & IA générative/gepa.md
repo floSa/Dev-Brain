@@ -18,6 +18,11 @@ url_repo: https://github.com/gepa-ai/gepa
 # gepa
 
 <!-- AUTO:BANDEAU:START -->
+> Bibliothèque Python d'optimisation de prompts par réflexion (MIT, UC Berkeley) — un LLM relit les traces d'exécution, diagnostique les échecs en langage naturel et réécrit le prompt, en gardant un front de Pareto de candidats ; vise 100 à 500 évaluations là où l'apprentissage par renforcement en demande des milliers, et optimise aussi du code ou des configurations ; v0.1.x, intégrée à DSPy.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
