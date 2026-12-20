@@ -26,13 +26,15 @@ tags: [ai-security, prompt-injection, jailbreak, guardrails]
 - Comprendre l'ensemble des risques avant de choisir une défense → [[AI security]].
 - L'application suit des instructions venues d'un document ou d'une page → [[Prompt injection]].
 - Le modèle produit ce qu'il devrait refuser → [[Jailbreaking and defenses]].
-- Filtrer les entrées et valider les sorties → [[Guardrails]].
+- Filtrer les entrées et valider les sorties → [[Guardrails]] ; valider une sortie structurée contre un schéma, dans le code → [[Guardrails AI]] (projet dont la maintenance est incertaine depuis son rachat, voir sa fiche).
 - Appliquer une politique déclarative autour du modèle (sujets, refus, rails d'entrée et de sortie) → [[NeMo Guardrails]] ; héberger un classifieur de sûreté (un modèle, sans fiche ici) et le brancher dans ce framework → [[Comparatif - Garde-fous pour LLM]].
 - Masquer les noms, courriels et numéros avant d'appeler un modèle → [[Presidio]], et la notion [[Données personnelles et anonymisation pour LLM]] pour ce que le masquage ne garantit pas.
 - Éprouver un assistant contre les attaques connues avant de le livrer → [[garak]], ou [[promptfoo]] si le red-teaming doit vivre dans la suite d'évaluation.
 - L'agent exécute du code qu'il a écrit → [[Sandboxing de code généré]].
 - Savoir ce qu'un agent peut faire et ce qui l'en empêche vraiment, hors de son prompt → [[Garde-fous hors modèle]] ; auditer son pouvoir (fonctions, permissions, autonomie, ou données privées avec contenu non fiable et canal sortant) → [[Excessive agency et lethal trifecta]].
-- Confiner un agent par une politique déclarative (fichiers, appels système, réseau, identifiants) → [[Isolation par politique déclarative]] : [[OpenShell]] pour un runtime à gateway et à politiques inspectant méthode et chemin, [[sandbox-runtime]] pour confiner un processus local ; les comparer aux microVM → [[Comparatif - Isolation d'exécution d'un agent]].
+- Confiner un agent par une politique déclarative (fichiers, appels système, réseau, identifiants) → [[Isolation par politique déclarative]] : [[OpenShell]] pour un runtime à gateway et à politiques inspectant méthode et chemin, [[sandbox-runtime]] pour confiner un processus local, [[bubblewrap]] pour la brique Linux sous-jacente quand on compose soi-même ses arguments, [[gVisor]] pour durcir des conteneurs déjà en place (noyau en espace utilisateur) ; les comparer aux microVM → [[Comparatif - Isolation d'exécution d'un agent]].
+- Brancher des serveurs MCP ou des skills de tiers à un agent → [[Chaîne d'approvisionnement des serveurs MCP et des skills]] ; contrôler un serveur avant de le brancher → [[Cisco MCP Scanner]].
+- Cadrer les risques d'un projet d'agent avec un vocabulaire que d'autres reconnaissent (Top 10 agentique d'OWASP, matrice MITRE ATLAS) → [[Référentiels de risques (OWASP, MITRE ATLAS)]].
 - Inspecter une cible de l'extérieur, sans modèle en jeu → [[Sécurité]], au niveau du domaine.
 
 <!-- AUTO:START -->
