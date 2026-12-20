@@ -24,7 +24,7 @@ Un dossier par domaine, à la racine ; sa page `role: hub` porte son nom.
 - [[Automatisation no-code]] — 5 briques
 - [[Médias]] — 4 briques
 - [[Interfaces & apps data]] — 4 briques
-- [[Sécurité]] — 22 briques, 3 sous-domaines
+- [[Sécurité]] — 23 briques, 3 sous-domaines
 - [[Observabilité]] — 12 briques
 - [[Réseau]] — 2 briques
 - [[Documents]] — 2 briques
