@@ -9,7 +9,7 @@ licence_type: open-source
 maturite: production
 langage: Python
 alternatives: ["[[LangChain]]", "[[LlamaIndex]]", "[[Haystack]]"]
-complements: []
+complements: ["[[gepa]]"]
 tags: [llm, prompt-optimization, nlp]
 url_docs: https://dspy.ai/
 url_repo: https://github.com/stanfordnlp/dspy
@@ -61,6 +61,10 @@ produit un programme parfaitement optimisé pour la mauvaise chose.
 - [[LangChain]] — Framework d'applications LLM le plus répandu — interfaces standardisées (modèles, embeddings, vector stores, outils) pour composer chaînes et agents ; large écosystème d'intégrations, socle de LangGraph et LangSmith.
 - [[LlamaIndex]] — Framework orienté données pour le RAG et les agents — ingestion, indexation et récupération sur tes documents, puis interrogation par LLM ; le plus direct pour brancher un LLM sur une base de connaissances.
 - [[Haystack]] — Framework d'orchestration LLM de deepset (Apache-2.0) — pipelines modulaires et explicites pour RAG, recherche sémantique et agents, pensés pour la production ; contrôle fin du retrieval à la génération.
+
+### Compléments
+
+- [[gepa]] — Bibliothèque Python d'optimisation de prompts par réflexion (MIT, UC Berkeley) — un LLM relit les traces d'exécution, diagnostique les échecs en langage naturel et réécrit le prompt, en gardant un front de Pareto de candidats ; vise 100 à 500 évaluations là où l'apprentissage par renforcement en demande des milliers, et optimise aussi du code ou des configurations ; v0.1.x, intégrée à DSPy. — l'optimiseur de réflexion de DSPy (`dspy.GEPA`) vient de cette bibliothèque ; la version autonome sert à optimiser du texte hors DSPy.
 
 ## Ressources
 
