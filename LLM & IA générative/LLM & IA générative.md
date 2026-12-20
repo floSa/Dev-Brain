@@ -41,7 +41,7 @@ tags: [llm, rag, agents, llm-eval, llm-observability, mcp, structured-output, ll
 - Garantir la forme de ce qui sort → [[Sortie typée]] ; une décision typée avec sa probabilité, sans générer → [[Modèle de décision]].
 - Une seule API devant plusieurs fournisseurs, du routage, du cache → [[Passerelles]].
 - Savoir ce que vaut mon système avant la production → [[Évaluation]] ; après → [[Observabilité des LLM]].
-- Le socle générique pour composer chaînes et agents → [[LangChain]] ; optimiser les prompts au lieu de les écrire → [[DSPy]].
+- Le socle générique pour composer chaînes et agents → [[LangChain]] ; optimiser les prompts au lieu de les écrire → [[DSPy]], et la notion [[Optimisation automatique de prompts]] pour choisir la méthode ; l'optimiseur GEPA seul, hors DSPy → [[gepa]].
 - Assembler un workflow sans écrire de code → [[Dify]] pour la plateforme complète, [[Langflow]] ou [[Flowise]] pour un canvas exportable.
 - Exposer mes outils à n'importe quel agent → [[fastmcp]], puis [[mcpjam]] pour vérifier.
 - Garder de la mémoire entre les sessions → [[Mémoire des agents]] (faits par utilisateur : [[Mem0]] ; faits datés : [[Graphiti]] ; agent qui réécrit sa mémoire : [[Letta]]) ; réduire le contexte sans le perdre → [[Headroom]].
