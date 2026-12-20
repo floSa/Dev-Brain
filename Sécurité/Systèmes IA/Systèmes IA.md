@@ -40,6 +40,7 @@ tags: [ai-security, prompt-injection, jailbreak, guardrails]
 <!-- AUTO:START -->
 ### Notions
 - [[AI security]] — domaines : ai-eng
+- [[Chaîne d'approvisionnement des serveurs MCP et des skills]] — domaines : ai-eng, infra-ops
 - [[Données personnelles et anonymisation pour LLM]] — domaines : ai-eng, infra-ops
 - [[Excessive agency et lethal trifecta]] — domaines : ai-eng, infra-ops
 - [[Garde-fous hors modèle]] — domaines : ai-eng, infra-ops
@@ -47,10 +48,15 @@ tags: [ai-security, prompt-injection, jailbreak, guardrails]
 - [[Isolation par politique déclarative]] — domaines : ai-eng, infra-ops
 - [[Jailbreaking and defenses]] — domaines : ai-eng
 - [[Prompt injection]] — domaines : ai-eng
+- [[Référentiels de risques (OWASP, MITRE ATLAS)]] — domaines : ai-eng, infra-ops
 - [[Sandboxing de code généré]] — domaines : ai-eng
 
 ### Briques
+- [[bubblewrap]] — Outil en ligne de commande Linux (`bwrap`, LGPL) qui lance un programme dans un espace isolé construit à la volée — racine vide dont on monte seulement ce qu'on autorise, espaces de noms séparés, sans root ; brique commune de Flatpak et de sandbox-runtime, mais pas une politique : la protection dépend entièrement des arguments qu'on lui passe.
+- [[Cisco MCP Scanner]] — Scanner de sécurité pour serveurs MCP de Cisco (Apache-2.0) — analyse les outils, prompts et ressources d'un serveur MCP, ou son code source, avec trois moteurs combinables : règles YARA locales, analyse par un LLM au choix (via LiteLLM) et, en option, l'API cloud de Cisco AI Defense ; en ligne de commande ou en serveur REST, avec un mode hors ligne pour la CI.
 - [[garak]] — Scanner de vulnérabilités de LLM par sondes (Apache-2.0, NVIDIA) — une quarantaine de familles de sondes (injection de prompt, jailbreaks, encodages, fuites, génération de code malveillant) lancées contre un modèle local ou distant, avec détecteurs, rapports JSONL et HTML ; la plupart des détecteurs tournent en local, les attaques multi-tours demandent un modèle juge.
+- [[Guardrails AI]] — Bibliothèque Python de validateurs d'entrée et de sortie pour LLM (Apache-2.0) — un `Guard` auquel on branche des validateurs (formats, données personnelles, toxicité, règles métier), plus la génération de données structurées à partir d'un modèle (Pydantic) ; les validateurs sont de simples paquets PyPI depuis la fermeture du Hub le 2026-08-25, et le dépôt n'a plus reçu de fusion sur sa branche principale depuis le 2026-08-26, après le rachat de l'éditeur par Harvey.
+- [[gVisor]] — Noyau applicatif de Google, écrit en Go et exécuté en espace utilisateur (Apache-2.0) — intercepte les appels système d'un conteneur à la place du noyau de l'hôte, via le runtime OCI `runsc` branché sur Docker, containerd ou Kubernetes ; une isolation plus forte qu'un conteneur ordinaire sans machine virtuelle, avec prise en charge des GPU NVIDIA (CUDA) par proxy.
 - [[NeMo Guardrails]] — Framework de garde-fous programmables de NVIDIA (Apache-2.0) — cinq types de rails autour d'un LLM (entrée, dialogue, récupération, exécution, sortie) décrits en YAML et en Colang, avec des rails prêts à l'emploi (sûreté du contenu, jailbreak, thème, PII) ; chaque contrôle sémantique rappelle un LLM, d'où une latence ajoutée.
 - [[OpenShell]] — Runtime de bac à sable pour agents d'IA de NVIDIA (Apache-2.0) — une politique déclarative en YAML appliquée hors de l'agent : Landlock et seccomp pour les fichiers et les appels système, un proxy qui filtre le réseau par hôte, programme, méthode et chemin et ajoute les identifiants à la place de l'agent ; jeune (0.1.4 le 2026-10-13), à passer en mode enforce.
 - [[Presidio]] — Détection et anonymisation de données personnelles dans du texte, des images et des tables (MIT, projet communautaire Data Privacy Stack, ex-Microsoft) — reconnaisseurs par regex et NER (spaCy, Transformers, Stanza), opérateurs de masquage dont un chiffrement réversible, tout en local ; mais anglais seul par défaut et aucun reconnaisseur propre à la France.
