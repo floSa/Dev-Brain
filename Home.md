@@ -10,7 +10,7 @@ tags: [meta]
 Un dossier par domaine, à la racine ; sa page `role: hub` porte son nom.
 
 - [[Machine Learning]] — 117 briques, 18 sous-domaines : [[Apprentissage profond]], [[Apprentissage par renforcement]], [[Séries temporelles]], [[NLP]], [[Serving]], [[Vision]], [[Suivi d'expériences]], [[Interprétabilité]], [[Tabulaire]], [[Embeddings & encodeurs]], [[Monitoring de modèles]], [[Non supervisé]], [[Détection d'anomalies]], [[Maintenance prédictive]], [[Plateformes data & IA]], [[Recherche d'hyperparamètres]], [[Socle]], [[Évaluation de modèles]]
-- [[LLM & IA générative]] — 103 briques, 13 sous-domaines : [[Agents de code]], [[Runtimes]], [[Agents]], [[Fine-tuning]], [[Text-to-SQL]], [[Assistants]], [[Modèles de langage]], [[Mémoire des agents]], [[Observabilité des LLM]], [[Passerelles]], [[RAG & retrieval]], [[Sortie typée]], [[Évaluation]]
+- [[LLM & IA générative]] — 104 briques, 13 sous-domaines : [[Agents de code]], [[Runtimes]], [[Agents]], [[Fine-tuning]], [[Text-to-SQL]], [[Assistants]], [[Modèles de langage]], [[Mémoire des agents]], [[Observabilité des LLM]], [[Passerelles]], [[RAG & retrieval]], [[Sortie typée]], [[Évaluation]]
 - [[Bases de données]] — 71 briques, 6 sous-domaines
 - [[Statistiques & inférence]] — 10 briques, 5 sous-domaines
 - [[Data & pipelines]] — 87 briques, 10 sous-domaines
@@ -24,7 +24,7 @@ Un dossier par domaine, à la racine ; sa page `role: hub` porte son nom.
 - [[Automatisation no-code]] — 5 briques
 - [[Médias]] — 4 briques
 - [[Interfaces & apps data]] — 4 briques
-- [[Sécurité]] — 18 briques, 3 sous-domaines
+- [[Sécurité]] — 22 briques, 3 sous-domaines
 - [[Observabilité]] — 12 briques
 - [[Réseau]] — 2 briques
 - [[Documents]] — 2 briques

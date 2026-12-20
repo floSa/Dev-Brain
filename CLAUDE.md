@@ -22,8 +22,8 @@ reste vrai : `AI/design/brain-v2.md`). Ce vault sert **deux usages** :
 > floSa, on ne la modifie pas sans son accord. Voir *Les pages `role: notion`* ci-dessous.
 
 > **Un seul arbre, et plus rien à côté.** `Dev/` a disparu au lot 3, `Wiki/` et `MOC/`
-> à la clôture du lot 4, le 2026-09-05. Les 564 briques, les **474 notions**, les 79
-> comparatifs (comptes mesurés dans l'index le 2026-10-20), les 10 patterns et les 14 règles vivent dans l'arbre des 20 domaines — une
+> à la clôture du lot 4, le 2026-09-05. Les 569 briques, les **477 notions**, les 79
+> comparatifs (comptes mesurés dans l'index le 2026-12-20), les 10 patterns et les 14 règles vivent dans l'arbre des 20 domaines — une
 > notion et la brique du même sujet dans le même dossier. Il n'existe plus **aucun**
 > dossier de page hors de l'arbre, sauf « Métiers/ », « Patterns/ » et « Rules/ », que
 > `role:` groupe et qu'aucune `categorie:` ne range — plus « Comparatifs/ » depuis le
@@ -165,8 +165,8 @@ ajoute volontiers ; on n'y réécrit pas sans qu'il l'ait demandé.
 - **Supprimer** une notion : jamais sans accord, comme toute page du vault.
 
 État actuel : les **438** notions (mesuré le 2026-10-19) sont rangées, réparties comme les briques par leur domaine —
-« Machine Learning/ » (207), « LLM & IA générative/ » (97), « Statistiques & inférence/ » (46),
-« Mathématiques/ » (40), « Data & pipelines/ » (21), « Bases de données/ » (17), « Sécurité/ » (12),
+« Machine Learning/ » (207), « LLM & IA générative/ » (98), « Statistiques & inférence/ » (46),
+« Mathématiques/ » (40), « Data & pipelines/ » (21), « Bases de données/ » (17), « Sécurité/ » (14),
 « Signal & audio/ » (6), « DevOps/ » (3), « Observabilité/ » (3), « Outils de développement/ » (18),
 « Stockage/ » (1), « Web & API/ » (3). Il n'y a plus de lieu d'attente,
 plus de vocabulaire de galaxie, et plus d'exception à « le dossier porte le domaine ».
