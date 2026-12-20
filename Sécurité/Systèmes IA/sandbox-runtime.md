@@ -9,7 +9,7 @@ licence_type: open-source
 maturite: beta
 langage: TypeScript
 alternatives: ["[[OpenShell]]", "[[E2B]]"]
-complements: []
+complements: ["[[bubblewrap]]", "[[Cisco MCP Scanner]]"]
 tags: [ai-security, sandbox, agents]
 url_docs: https://github.com/anthropics/sandbox-runtime#readme
 url_repo: https://github.com/anthropics/sandbox-runtime
@@ -63,6 +63,11 @@ Relevé le 2026-10-20 : licence **Apache-2.0** lue dans le fichier `LICENSE` du 
 
 - [[OpenShell]] — Runtime de bac à sable pour agents d'IA de NVIDIA (Apache-2.0) — une politique déclarative en YAML appliquée hors de l'agent : Landlock et seccomp pour les fichiers et les appels système, un proxy qui filtre le réseau par hôte, programme, méthode et chemin et ajoute les identifiants à la place de l'agent ; jeune (0.1.4 le 2026-10-13), à passer en mode enforce. — un gateway, un superviseur et des politiques inspectant méthode et chemin, au prix d'un déploiement (Docker, Podman, Kubernetes ou microVM) et d'un noyau Linux 6.2 ou plus.
 - [[E2B]] — Bacs à sable pour code généré par IA (Apache-2.0) — microVM Firecracker démarrant en moins de 200 ms, pilotée par SDK Python et TypeScript ; cloud managé ou infrastructure auto-hébergée déployée par Terraform. — une microVM à noyau dédié créée à la demande, au lieu d'un processus local confiné.
+
+### Compléments
+
+- [[bubblewrap]] — Outil en ligne de commande Linux (`bwrap`, LGPL) qui lance un programme dans un espace isolé construit à la volée — racine vide dont on monte seulement ce qu'on autorise, espaces de noms séparés, sans root ; brique commune de Flatpak et de sandbox-runtime, mais pas une politique : la protection dépend entièrement des arguments qu'on lui passe. — c'est l'outil que sandbox-runtime appelle sous Linux ; seul, il laisse à l'utilisateur le soin d'écrire la politique et de filtrer le réseau.
+- [[Cisco MCP Scanner]] — Scanner de sécurité pour serveurs MCP de Cisco (Apache-2.0) — analyse les outils, prompts et ressources d'un serveur MCP, ou son code source, avec trois moteurs combinables : règles YARA locales, analyse par un LLM au choix (via LiteLLM) et, en option, l'API cloud de Cisco AI Defense ; en ligne de commande ou en serveur REST, avec un mode hors ligne pour la CI. — il juge un serveur MCP avant son branchement ; le bac à sable borne ses dégâts s'il est piégé malgré tout.
 
 ## Ressources
 

@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: production
 langage: Python
-alternatives: []
+alternatives: ["[[Guardrails AI]]"]
 complements: ["[[Presidio]]", "[[garak]]"]
 tags: [guardrails, ai-security, safety, llm]
 url_docs: https://docs.nvidia.com/nemo/guardrails/
@@ -61,7 +61,8 @@ Relevé le 2026-10-01 : **v0.24.1** (2026-09-16), 7 229 étoiles, dernier commit
 
 ### Alternatives
 
-- *Aucune alternative déclarée : les deux autres frameworks de garde-fous candidats n'ont pas de fiche — Guardrails AI (Apache-2.0) a fermé son Hub de validateurs le 2026-08-25 puis a été racheté par Harvey en septembre 2026 ; LLM Guard (MIT) est archivé depuis le 2026-07-09. Le [[Comparatif - Garde-fous pour LLM]] dit pourquoi, et compare avec Llama Guard qui n'est pas un framework mais le classifieur qu'on lui branche.*
+- [[Guardrails AI]] — Bibliothèque Python de validateurs d'entrée et de sortie pour LLM (Apache-2.0) — un `Guard` auquel on branche des validateurs (formats, données personnelles, toxicité, règles métier), plus la génération de données structurées à partir d'un modèle (Pydantic) ; les validateurs sont de simples paquets PyPI depuis la fermeture du Hub le 2026-08-25, et le dépôt n'a plus reçu de fusion sur sa branche principale depuis le 2026-08-26, après le rachat de l'éditeur par Harvey. — des validateurs à brancher dans le code, forts sur la sortie structurée, sans langage de politique ; mais un projet dont la branche principale est silencieuse depuis août 2026.
+- *LLM Guard (MIT) est archivé depuis le 2026-07-09. Le [[Comparatif - Garde-fous pour LLM]] dit pourquoi, et compare avec Llama Guard qui n'est pas un framework mais le classifieur qu'on lui branche.*
 
 ### Compléments
 
