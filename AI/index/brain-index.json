@@ -27,7 +27,7 @@
     "Web & API"
   ],
   "scope": "v2-only (réservoir v1 exclu)",
-  "count": 1239,
+  "count": 1247,
   "tags_index": {
     "ab-testing": [
       "A/B testing",
@@ -100,6 +100,7 @@
       "Boucle d'amélioration d'un agent",
       "Boucle de Ralph",
       "Branches courtes et worktrees pour agents",
+      "Chaîne d'approvisionnement des serveurs MCP et des skills",
       "Checkpointing et reprise",
       "Claude Agent SDK",
       "Claude Squad",
@@ -171,6 +172,7 @@
       "Reliability patterns",
       "Revue, tests et définition de terminé avec un agent",
       "Rule - Projet assisté par agent",
+      "Référentiels de risques (OWASP, MITRE ATLAS)",
       "Sandboxing de code généré",
       "Semantic Kernel",
       "Serena",
@@ -191,6 +193,7 @@
       "a2a-protocol",
       "agent-loops",
       "awesome-claude-code",
+      "bubblewrap",
       "ccusage",
       "fastmcp",
       "freebuff",
@@ -209,6 +212,8 @@
     "ai-security": [
       "AI security",
       "Apprentissage fédéré",
+      "Chaîne d'approvisionnement des serveurs MCP et des skills",
+      "Cisco MCP Scanner",
       "Comparatif - Isolation d'exécution d'un agent",
       "Confidentialité différentielle",
       "Daytona",
@@ -217,15 +222,19 @@
       "E2B",
       "Excessive agency et lethal trifecta",
       "Garde-fous hors modèle",
+      "Guardrails AI",
       "Isolation par politique déclarative",
       "Maka",
       "NeMo Guardrails",
       "OpenShell",
       "Presidio",
       "Prompt injection",
+      "Référentiels de risques (OWASP, MITRE ATLAS)",
       "Sandboxing de code généré",
       "Systèmes IA",
       "Sécurité",
+      "bubblewrap",
+      "gVisor",
       "garak",
       "promptfoo",
       "sandbox-runtime"
@@ -816,6 +825,7 @@
       "Traefik",
       "Trivy",
       "Woodpecker CI",
+      "gVisor",
       "k3s",
       "testcontainers"
     ],
@@ -1809,6 +1819,7 @@
       "Comparatif - Garde-fous pour LLM",
       "Garde-fous hors modèle",
       "Guardrails",
+      "Guardrails AI",
       "NeMo Guardrails",
       "Systèmes IA",
       "Sécurité"
@@ -2293,6 +2304,7 @@
       "Google Cloud Vertex AI",
       "GraphRAG",
       "Guardrails",
+      "Guardrails AI",
       "Guidance",
       "Généalogie des modèles de langage (2011-GPT-3)",
       "Hallucinations des LLM",
@@ -2353,6 +2365,7 @@
       "OpenHands",
       "OpenMAIC",
       "OpenRouter",
+      "Optimisation automatique de prompts",
       "Outlines",
       "PEFT",
       "PR-Agent",
@@ -2420,6 +2433,7 @@
       "Zoo Code",
       "a2a-protocol",
       "agent-loops",
+      "gepa",
       "interpreto",
       "llama.cpp",
       "mcp-protocol",
@@ -2632,6 +2646,8 @@
       "Agents de code",
       "AnythingLLM",
       "Assistants",
+      "Chaîne d'approvisionnement des serveurs MCP et des skills",
+      "Cisco MCP Scanner",
       "Claude Agent SDK",
       "Cline",
       "Comparatif - Automatisation no-code",
@@ -3479,10 +3495,13 @@
       "garak"
     ],
     "prompt-optimization": [
-      "DSPy"
+      "DSPy",
+      "Optimisation automatique de prompts",
+      "gepa"
     ],
     "prompting": [
       "Chain-of-Thought",
+      "Optimisation automatique de prompts",
       "Prompt engineering",
       "Pré-entraînement, affinage et apprentissage en contexte",
       "i-have-adhd"
@@ -3956,6 +3975,8 @@
       "Isolation par politique déclarative",
       "Modal",
       "OpenShell",
+      "bubblewrap",
+      "gVisor",
       "sandbox-runtime"
     ],
     "sast": [
@@ -4368,6 +4389,7 @@
       "Constrained decoding",
       "Décomposer une question en signaux étroits",
       "Entraîner pour la calibration",
+      "Guardrails AI",
       "Guidance",
       "Instructor",
       "LLM & IA générative",
@@ -4436,6 +4458,8 @@
     ],
     "supply-chain": [
       "Analyse de vulnérabilités",
+      "Chaîne d'approvisionnement des serveurs MCP et des skills",
+      "Cisco MCP Scanner",
       "Dependency-Track",
       "Gitleaks",
       "Grype",
@@ -15485,7 +15509,9 @@
         "[[LlamaIndex]]",
         "[[Haystack]]"
       ],
-      "complements": [],
+      "complements": [
+        "[[gepa]]"
+      ],
       "maturite": "production"
     },
     {
@@ -17078,6 +17104,38 @@
       ],
       "complements": [],
       "maturite": "production"
+    },
+    {
+      "path": "LLM & IA générative/Optimisation automatique de prompts.md",
+      "nom": "Optimisation automatique de prompts",
+      "alias": [
+        "prompt optimization",
+        "optimiseur de prompts",
+        "GEPA",
+        "MIPROv2",
+        "SIMBA",
+        "TextGrad",
+        "OPRO",
+        "évolution réflexive de prompts",
+        "teleprompter"
+      ],
+      "role": "notion",
+      "categorie": "llm/prompt",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "ai-eng",
+        "ml-eng"
+      ],
+      "pitch": null,
+      "tags": [
+        "prompt-optimization",
+        "prompting",
+        "llm"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
     },
     {
       "path": "LLM & IA générative/Passerelles/LLM caching.md",
@@ -19350,6 +19408,31 @@
         "[[mcpjam]]"
       ],
       "maturite": "production"
+    },
+    {
+      "path": "LLM & IA générative/gepa.md",
+      "nom": "gepa",
+      "alias": [
+        "GEPA",
+        "gepa-ai/gepa",
+        "Genetic-Pareto",
+        "reflective prompt evolution"
+      ],
+      "role": "brique",
+      "categorie": "llm/socle",
+      "famille": "paquet",
+      "langage": "Python",
+      "domaines": null,
+      "pitch": "Bibliothèque Python d'optimisation de prompts par réflexion (MIT, UC Berkeley) — un LLM relit les traces d'exécution, diagnostique les échecs en langage naturel et réécrit le prompt, en gardant un front de Pareto de candidats ; vise 100 à 500 évaluations là où l'apprentissage par renforcement en demande des milliers, et optimise aussi du code ou des configurations ; v0.1.x, intégrée à DSPy.",
+      "tags": [
+        "prompt-optimization",
+        "llm"
+      ],
+      "alternatives": [],
+      "complements": [
+        "[[DSPy]]"
+      ],
+      "maturite": "beta"
     },
     {
       "path": "LLM & IA générative/llmfit.md",
@@ -38724,6 +38807,64 @@
       "maturite": null
     },
     {
+      "path": "Sécurité/Systèmes IA/Chaîne d'approvisionnement des serveurs MCP et des skills.md",
+      "nom": "Chaîne d'approvisionnement des serveurs MCP et des skills",
+      "alias": [
+        "supply chain MCP",
+        "serveur MCP malveillant",
+        "empoisonnement d'outil",
+        "tool poisoning",
+        "rug pull MCP",
+        "skills tiers",
+        "ASI04",
+        "McpInject"
+      ],
+      "role": "notion",
+      "categorie": "security/ia",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "ai-eng",
+        "infra-ops"
+      ],
+      "pitch": null,
+      "tags": [
+        "ai-security",
+        "mcp",
+        "supply-chain",
+        "agents"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "Sécurité/Systèmes IA/Cisco MCP Scanner.md",
+      "nom": "Cisco MCP Scanner",
+      "alias": [
+        "mcp-scanner",
+        "cisco-ai-mcp-scanner",
+        "cisco-ai-defense/mcp-scanner",
+        "MCP Scanner"
+      ],
+      "role": "brique",
+      "categorie": "security/ia",
+      "famille": "cli",
+      "langage": "Python",
+      "domaines": null,
+      "pitch": "Scanner de sécurité pour serveurs MCP de Cisco (Apache-2.0) — analyse les outils, prompts et ressources d'un serveur MCP, ou son code source, avec trois moteurs combinables : règles YARA locales, analyse par un LLM au choix (via LiteLLM) et, en option, l'API cloud de Cisco AI Defense ; en ligne de commande ou en serveur REST, avec un mode hors ligne pour la CI.",
+      "tags": [
+        "ai-security",
+        "mcp",
+        "supply-chain"
+      ],
+      "alternatives": [],
+      "complements": [
+        "[[sandbox-runtime]]"
+      ],
+      "maturite": "production"
+    },
+    {
       "path": "Sécurité/Systèmes IA/Comparatif - Garde-fous pour LLM.md",
       "nom": "Comparatif - Garde-fous pour LLM",
       "alias": null,
@@ -38834,6 +38975,33 @@
       "maturite": null
     },
     {
+      "path": "Sécurité/Systèmes IA/Guardrails AI.md",
+      "nom": "Guardrails AI",
+      "alias": [
+        "guardrails-ai",
+        "guardrails",
+        "Guardrails",
+        "guardrails-ai/guardrails"
+      ],
+      "role": "brique",
+      "categorie": "security/ia",
+      "famille": "paquet",
+      "langage": "Python",
+      "domaines": null,
+      "pitch": "Bibliothèque Python de validateurs d'entrée et de sortie pour LLM (Apache-2.0) — un `Guard` auquel on branche des validateurs (formats, données personnelles, toxicité, règles métier), plus la génération de données structurées à partir d'un modèle (Pydantic) ; les validateurs sont de simples paquets PyPI depuis la fermeture du Hub le 2026-08-25, et le dépôt n'a plus reçu de fusion sur sa branche principale depuis le 2026-08-26, après le rachat de l'éditeur par Harvey.",
+      "tags": [
+        "guardrails",
+        "ai-security",
+        "llm",
+        "structured-output"
+      ],
+      "alternatives": [
+        "[[NeMo Guardrails]]"
+      ],
+      "complements": [],
+      "maturite": "beta"
+    },
+    {
       "path": "Sécurité/Systèmes IA/Guardrails.md",
       "nom": "Guardrails",
       "alias": [
@@ -38939,7 +39107,9 @@
         "safety",
         "llm"
       ],
-      "alternatives": [],
+      "alternatives": [
+        "[[Guardrails AI]]"
+      ],
       "complements": [
         "[[Presidio]]",
         "[[garak]]"
@@ -39032,6 +39202,35 @@
       "maturite": null
     },
     {
+      "path": "Sécurité/Systèmes IA/Référentiels de risques (OWASP, MITRE ATLAS).md",
+      "nom": "Référentiels de risques (OWASP, MITRE ATLAS)",
+      "alias": [
+        "OWASP Top 10 agentique",
+        "OWASP Agentic Top 10",
+        "ASI01",
+        "MITRE ATLAS",
+        "NIST AI 100-2",
+        "taxonomie des attaques sur l'IA",
+        "référentiels de sécurité IA"
+      ],
+      "role": "notion",
+      "categorie": "security/ia",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "ai-eng",
+        "infra-ops"
+      ],
+      "pitch": null,
+      "tags": [
+        "ai-security",
+        "agents"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
       "path": "Sécurité/Systèmes IA/Sandboxing de code généré.md",
       "nom": "Sandboxing de code généré",
       "alias": [
@@ -39084,6 +39283,57 @@
       "alternatives": null,
       "complements": null,
       "maturite": null
+    },
+    {
+      "path": "Sécurité/Systèmes IA/bubblewrap.md",
+      "nom": "bubblewrap",
+      "alias": [
+        "bwrap",
+        "containers/bubblewrap"
+      ],
+      "role": "brique",
+      "categorie": "security/ia",
+      "famille": "cli",
+      "langage": "C",
+      "domaines": null,
+      "pitch": "Outil en ligne de commande Linux (`bwrap`, LGPL) qui lance un programme dans un espace isolé construit à la volée — racine vide dont on monte seulement ce qu'on autorise, espaces de noms séparés, sans root ; brique commune de Flatpak et de sandbox-runtime, mais pas une politique : la protection dépend entièrement des arguments qu'on lui passe.",
+      "tags": [
+        "sandbox",
+        "ai-security",
+        "agents"
+      ],
+      "alternatives": [
+        "[[gVisor]]"
+      ],
+      "complements": [
+        "[[sandbox-runtime]]"
+      ],
+      "maturite": "production"
+    },
+    {
+      "path": "Sécurité/Systèmes IA/gVisor.md",
+      "nom": "gVisor",
+      "alias": [
+        "runsc",
+        "google/gvisor",
+        "application kernel"
+      ],
+      "role": "brique",
+      "categorie": "security/ia",
+      "famille": "plateforme",
+      "langage": "Go",
+      "domaines": null,
+      "pitch": "Noyau applicatif de Google, écrit en Go et exécuté en espace utilisateur (Apache-2.0) — intercepte les appels système d'un conteneur à la place du noyau de l'hôte, via le runtime OCI `runsc` branché sur Docker, containerd ou Kubernetes ; une isolation plus forte qu'un conteneur ordinaire sans machine virtuelle, avec prise en charge des GPU NVIDIA (CUDA) par proxy.",
+      "tags": [
+        "sandbox",
+        "ai-security",
+        "container"
+      ],
+      "alternatives": [
+        "[[bubblewrap]]"
+      ],
+      "complements": [],
+      "maturite": "production"
     },
     {
       "path": "Sécurité/Systèmes IA/garak.md",
@@ -39140,7 +39390,10 @@
         "[[OpenShell]]",
         "[[E2B]]"
       ],
-      "complements": [],
+      "complements": [
+        "[[bubblewrap]]",
+        "[[Cisco MCP Scanner]]"
+      ],
       "maturite": "beta"
     },
     {
