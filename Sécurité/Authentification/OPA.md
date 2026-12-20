@@ -20,6 +20,11 @@ url_repo: https://github.com/open-policy-agent/opa
 # OPA
 
 <!-- AUTO:BANDEAU:START -->
+> Moteur de politiques généraliste, projet CNCF gradué (Apache-2.0, Go) — les règles s'écrivent en Rego, un langage déclaratif, hors du code des services ; un service ou un agent interroge OPA avec des données JSON et reçoit une décision (autoriser, refuser, ou une valeur structurée), en serveur local, en bibliothèque Go ou en ligne de commande, pour des API, Kubernetes, la CI ou les appels d'outils d'un agent.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Plateforme Go | open-source | self-hébergé · mono-nœud | production | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
