@@ -1,7 +1,7 @@
 ---
 nom: tags
 created: 2026-06-04
-modified: 2026-10-05
+modified: 2026-12-20
 tags: [meta, gouvernance, vocabulaire]
 ---
 
@@ -378,6 +378,8 @@ Liste fermée des tags autorisés dans le champ `tags:` du frontmatter (pages De
 | `hypermedia` | Approche hypermedia — HTML comme moteur d'état applicatif (HATEOAS) : interactivité par attributs sur le HTML existant, fragments échangés côté serveur, sans SPA |
 | `templating` | Moteur de templates — génération de texte/HTML à partir de gabarits et de données (rendu côté serveur, héritage de templates, échappement automatique) |
 | `authentication` | Authentification — vérification d'identité et gestion des accès (tokens, sessions, JWT, OAuth/OIDC) |
+| `authorization` | Autorisation — décider ce qu'une identité déjà prouvée a le droit de faire (droits, rôles, attributs), par opposition à `authentication` |
+| `policy-as-code` | Politique écrite comme du code, versionnée et testée, évaluée par un moteur à part du programme qu'elle gouverne |
 | `cryptography` | Primitives cryptographiques — signature et vérification, HMAC, chiffrement à clé symétrique / asymétrique (RSA, ECDSA, EdDSA) |
 | `pattern` | Marqueur de type — page de pattern / décision d'architecture (`Patterns/`). Imposé par le gabarit Pattern |
 | `rule` | Marqueur de type — page de règle transverse (`Dev/Rules/`). Imposé par le gabarit Rule |
