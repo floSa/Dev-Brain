@@ -13,7 +13,7 @@ tags: [local-llm, inference, inference-optimization, quantization, model-serving
 
 ## Ce qu'il faut comprendre
 
-- Le clivage qui décide de tout est **un poste de travail contre un serveur de production**, et il ne se rattrape pas après coup. Un runtime de poste optimise la latence d'une conversation à la fois et la simplicité d'installation ([[Ollama]], [[LM Studio]], [[llama.cpp]]) ; un moteur de serving optimise le **débit** de dizaines de requêtes concurrentes sur GPU ([[vLLM]], [[SGLang]], [[TGI]], [[TensorRT-LLM]]). Les seconds sont plus lents que les premiers sur une requête unique, et c'est le comportement attendu.
+- Le clivage qui décide de tout est **un poste de travail contre un serveur de production**, et il ne se rattrape pas après coup. Un runtime de poste optimise la latence d'une conversation à la fois et la simplicité d'installation ([[Ollama]], [[LM Studio]], [[llama.cpp]]) ; un moteur de serving optimise le **débit** de dizaines de requêtes concurrentes sur GPU ([[vLLM]], [[SGLang]], [[TensorRT-LLM]]). Les seconds sont plus lents que les premiers sur une requête unique, et c'est le comportement attendu.
 - Le débit sur GPU se gagne sur deux mécanismes, et ce sont eux qui départagent les moteurs : le **batching continu** (une requête finie libère sa place immédiatement, au lieu d'attendre son lot) et la **gestion du cache KV** — pagination chez [[vLLM]], réutilisation automatique des préfixes chez [[SGLang]]. Cf. [[Inference optimization]].
 - Avant de choisir un moteur, **le calcul se fait sur papier** : un serveur LLM est limité par la bande passante mémoire de ses GPU plus que par leur calcul. [[Plafond de débit d'un GPU (roofline)]] donne le débit maximal d'un utilisateur, [[Dimensionner la mémoire d'un serveur LLM]] le nombre d'utilisateurs qui tiennent (poids, [[Taille du cache KV par token]], état fixe), [[Parallélisme en inférence]] ce que coûte de répartir un modèle sur plusieurs cartes, et [[Prefill par morceaux et désagrégation prefill-decode]] comment protéger les réponses en cours des longs prompts. Le coût d'un token suit de ces nombres : [[Coût d'un token et taux d'utilisation]]. Une latence ne se compare qu'avec son matériel et son protocole : [[Mesurer une latence]].
 - La **quantization** est ce qui rend l'exécution locale possible : réduire la précision des poids fait tenir un modèle dans la VRAM disponible, au prix d'une dégradation qu'il faut mesurer et non supposer. Le format GGUF de [[llama.cpp]] est l'écosystème de fait du local ; [[llmfit]] répond en amont à la seule question qui compte — quel modèle tient réellement sur cette machine.
@@ -31,7 +31,7 @@ tags: [local-llm, inference, inference-optimization, quantization, model-serving
 - Essayer beaucoup de backends et de modalités depuis une UI web → [[text-generation-webui]].
 - Servir en production sur GPU, priorité au débit → [[vLLM]].
 - Même besoin avec beaucoup de préfixes partagés (prompts systèmes, few-shot) → [[SGLang]].
-- Rester dans l'écosystème Hugging Face, endpoints inclus → [[TGI]].
+- Un déploiement [[TGI]] existant : dépôt archivé, Hugging Face renvoie vers [[vLLM]] ou [[SGLang]].
 - Extraire la dernière latence d'un parc NVIDIA, compilation acceptée → [[TensorRT-LLM]].
 - Savoir ce que ma machine peut faire tourner avant de télécharger → [[llmfit]].
 - Savoir si un modèle tient sur mes GPU, combien d'utilisateurs il sert et à quelle vitesse → [[Dimensionner la mémoire d'un serveur LLM]] et [[Plafond de débit d'un GPU (roofline)]].
@@ -62,7 +62,7 @@ tags: [local-llm, inference, inference-optimization, quantization, model-serving
 - [[SGLang]] — Moteur de serving LLM rapide articulé autour de RadixAttention (réutilisation automatique du cache KV de préfixes) — haut débit GPU, sorties structurées et programmation de pipelines LLM ; écosystème PyTorch/LMSYS.
 - [[TensorRT-LLM]] — Moteur d'inférence LLM open-source de NVIDIA — compilation TensorRT et kernels CUDA pour le débit et la latence maximaux sur GPU NVIDIA, parallélisme multi-GPU/multi-nœuds ; API Python de haut niveau, runtimes Python et C++.
 - [[text-generation-webui]] — UI web open-source (Gradio) pour LLM locaux — multi-backends commutables (llama.cpp, Transformers, ExLlamaV3, TensorRT-LLM), chat, vision, tool-calling et API compatible OpenAI/Anthropic ; le couteau suisse historique de l'inférence locale.
-- [[TGI]] — Serveur d'inférence LLM de Hugging Face (Rust + Python) — production-grade : continuous batching, sharding multi-GPU, streaming ; moteur des Inference Endpoints HF.
+- [[TGI]] — Serveur d'inférence LLM de Hugging Face (Rust + Python) : continuous batching, sharding multi-GPU, streaming — dépôt archivé, plus maintenu ; Hugging Face renvoie vers vLLM et SGLang.
 - [[vLLM]] — Moteur de serving LLM haut débit (PagedAttention, continuous batching) — référence open-source du throughput GPU en production, API OpenAI-compatible et parallélisme tensoriel multi-GPU.
 
 ### Comparatifs

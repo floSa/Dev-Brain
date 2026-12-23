@@ -27,7 +27,7 @@ tags: [tree-based, boosting, ensemble, feature-engineering, class-imbalance, sup
 - Beaucoup de lignes, une contrainte de temps d'entraînement → [[LightGBM]].
 - Beaucoup de variables catégorielles, peu de temps pour régler → [[CatBoost]], dont l'encodage ordonné évite la fuite par construction. Cf. [[Comparatif - Boosting]].
 - Encoder des catégorielles à forte cardinalité, hors des trois précédents → [[category_encoders]].
-- Générer automatiquement des variables depuis plusieurs tables liées → [[Featuretools]].
+- Générer automatiquement des variables depuis plusieurs tables liées : [[Featuretools]] le faisait, mais il est archivé ; écrire les agrégations en SQL ou DataFrame, ou [[tsfresh]] sur des séries.
 - Traiter un déséquilibre de classes dans un pipeline scikit-learn → [[imbalanced-learn]].
 - Un temps jusqu'à un événement (panne, départ), avec des observations censurées → [[scikit-survival]], sous GPL-3.0 ; [[lifelines]] pour l'inférence.
 - Un modèle de référence avant tout ça, ou un cadrage à poser → [[Socle]] et [[Scikit-Learn]].
@@ -54,7 +54,7 @@ tags: [tree-based, boosting, ensemble, feature-engineering, class-imbalance, sup
 ### Briques
 - [[CatBoost]] — Gradient boosting Yandex avec gestion native des variables catégorielles (encodage ordonné) et arbres symétriques ; robuste avec peu de tuning.
 - [[category_encoders]] — Encodeurs catégoriels compatibles scikit-learn — Target, Weight of Evidence, James-Stein, CatBoost, hashing — pour les variables à forte cardinalité.
-- [[Featuretools]] — Ingénierie de features automatisée par Deep Feature Synthesis : empile des primitives d'agrégation et de transformation sur des données relationnelles/temporelles pour générer des centaines de variables.
+- [[Featuretools]] — Ingénierie de features automatisée par Deep Feature Synthesis : empile des primitives d'agrégation et de transformation sur des données relationnelles/temporelles pour générer des centaines de variables — dépôt archivé, plus maintenu par Alteryx.
 - [[imbalanced-learn]] — Rééchantillonnage pour classes déséquilibrées, API compatible scikit-learn — SMOTE et variantes, undersampling, méthodes combinées et ensembles rééquilibrés, dans un Pipeline qui cantonne le resampling au pli d'entraînement.
 - [[LightGBM]] — Gradient boosting Microsoft optimisé vitesse et mémoire : croissance des arbres par feuille (leaf-wise) et binning histogramme, taillé pour les gros volumes.
 - [[scikit-survival]] — Analyse de survie « machine learning » au-dessus de scikit-learn — Cox pénalisé, forêts de survie aléatoires, gradient boosting et SVM de survie, avec les métriques adaptées à la censure (indice de concordance, AUC dynamique, score de Brier) ; licence GPL-3.0.
