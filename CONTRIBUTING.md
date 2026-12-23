@@ -33,7 +33,7 @@ et `MOC/Types/` n'existent plus depuis le lot 3.
 | `Projects/` | brain (log) | Suivi des projets actifs — scaffold vide aujourd'hui | éditeur direct |
 | `Templates/` | brain | Gabarits Templater | éditeur direct |
 | `AI/` | agent | Espace de l'agent : design, migration, index généré, sessions, scripts, backlog | agent uniquement |
-| `.claude/` | tous | Config Claude Code + skills custom (`enrichir-brain`, `cloturer-brain`, `planifier-projet`) | éditeur, voir `.claude/README.md` |
+| `.claude/` | tous | Config Claude Code + skills custom (`consulter-brain`, `planifier-projet`, `enrichir-brain`, `cloturer-brain`, `entretenir-brain`) | éditeur, voir `.claude/README.md` |
 | `.githooks/` | tous | Hooks git versionnés — garde-fous d'identité **et** de trailer `Co-Authored-By` (cf. *Commits*) | éditeur, activation dans `INSTALL.md` §3.5 |
 | `docs/install/` | tous | Captures et ressources pour `INSTALL.md` | éditeur direct |
 

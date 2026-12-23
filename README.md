@@ -10,14 +10,14 @@
 
 DevBrain est ma mémoire technique personnelle pour mes projets de dev (data science, data engineering, MLOps, ML/AI engineering). C'est un vault Obsidian versionné dans ce repo : des fiches structurées sur les outils, frameworks, patterns et retours d'expérience que j'utilise, écrites pour être lues aussi bien par moi que par un agent IA. Le but : ne plus jamais rechoisir une base vectorielle ou refaire une erreur déjà loguée — le brain garde la mémoire, le projet suivant en profite directement.
 
-Il est fait pour être utilisé avec [Claude Code](https://docs.claude.com/en/docs/claude-code), qui le lit et l'enrichit à travers trois skills : `enrichir-brain` pour y ajouter une fiche, `cloturer-brain` pour clore toute écriture (régénérer, valider, committer), `planifier-projet` pour partir d'un cadrage de projet sourcé par le brain. Inspiré du [LLM Wiki d'Andrej Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
+Il est fait pour être utilisé avec [Claude Code](https://docs.claude.com/en/docs/claude-code), qui le lit et l'enrichit à travers cinq skills : `consulter-brain` pour chercher et retenir un piège, `planifier-projet` pour cadrer un projet, `enrichir-brain` pour ajouter une page, `cloturer-brain` pour clore une écriture, `entretenir-brain` pour l'entretien mensuel.
 
 ## Installer
 
 Deux choses, pas plus :
 
 1. **Le vault** : cloner ce repo et l'ouvrir comme coffre Obsidian (+ 4 plugins : Local REST API, Templater, Dataview, File Hider).
-2. **Les skills** : rien à faire — `enrichir-brain`, `cloturer-brain` et `planifier-projet` sont déjà dans `.claude/skills/`, chargés automatiquement dès que tu lances `claude` dans ce dossier. Invocables en langage naturel ("ajoute Qdrant au brain") ou en commande slash (`/enrichir-brain`, `/cloturer-brain`, `/planifier-projet`).
+2. **Les skills** : rien à faire dans le vault, ils sont dans `.claude/skills/`. Pour les avoir dans tous les projets et tous les agents (Claude Code, Antigravity, OpenCode) : « mets à jour mes projets ».
 
 ```bash
 git clone https://github.com/floSa/DevBrain.git ~/DevBrain
@@ -40,14 +40,15 @@ Pré-requis : Obsidian, Git, Node.js ≥ 18, Python ≥ 3.10, [`uv`](https://doc
 | | |
 |---|---|
 | **L'alimenter** | "ajoute Qdrant au brain", "documente le concept RAG" → le skill `enrichir-brain` crée/complète la page dans le dossier que sa `categorie:` donne — brique et notion du même sujet y vivent côte à côte —, câble les liens, régénère l'index. |
-| **L'utiliser depuis un projet** | Depuis un *autre* projet, lancer `claude` avec `CLAUDE-project.md` en template → le skill `planifier-projet` interroge le brain et propose un stack sourcé (2-3 candidats par brique, avec pitch). |
-| **Logger un retour d'expérience** | "log un bug : timeout sur Postgres" → pas de skill dédié aujourd'hui, Claude écrit à la main dans la section `## Pièges` de la brique concernée. |
+| **L'utiliser depuis un projet** | "que dit le brain sur le chunking ?" → `consulter-brain`. Nouveau projet → `planifier-projet`. Projet existant : copier le bloc de `CLAUDE-project.md` |
+| **Retenir un piège** | "note ce piège" → `consulter-brain` le dépose dans `AI/retours/` ; `entretenir-brain` le range dans la section `## Retours` de la fiche |
+| **L'entretenir** | "entretiens le brain", une fois par mois → `entretenir-brain` : pièges rangés, outils revérifiés, fiches périmées signalées |
 
 ## Ce que contient le brain
 
 | | |
 |---|---|
-| **L'arbre** | 20 dossiers de domaine à la racine — 337 briques, 297 notions, 47 comparatifs, et une page hub par dossier |
+| **L'arbre** | 20 dossiers de domaine à la racine — 570 briques, 477 notions, 79 comparatifs, et une page hub par dossier |
 | **Hors de l'arbre** | `Métiers/` (6 hubs transverses, générés depuis `domaines:`), `Patterns/` et `Rules/`, groupés par `role:` — aucune `categorie:` ne les range. Plus `Comparatifs/`, qui ne porte **que son hub** : il réunit les 47 comparatifs restés, eux, dans l'arbre |
 | **Skills** | `enrichir-brain` (capture), `cloturer-brain` (clôture + politique git), `planifier-projet` (cadrage) |
 | **Rangement** | trois axes : `role:` ce que la page **est**, `categorie:` son **domaine** (qui donne son dossier), `famille:` la **nature technique** d'une brique — arbres de décision dans `Documentation/general/taxonomie.md` |
@@ -76,7 +77,7 @@ DevBrain/
 ├── Templates/                    ← gabarits Templater
 ├── Projects/                     ← log des projets en cours (scaffold, vide)
 ├── AI/                           ← espace agent (design, index généré, sessions, scripts)
-└── .claude/skills/               ← enrichir-brain/, cloturer-brain/, planifier-projet/
+└── .claude/skills/               ← consulter-, planifier-projet, enrichir-, cloturer-, entretenir-brain
 ```
 
 ## Conventions clés
@@ -87,7 +88,7 @@ DevBrain/
 
 ## Contribution
 
-Repo privé. Voir [CONTRIBUTING.md](CONTRIBUTING.md) pour l'anatomie du repo et les règles de modification par dossier.
+Dépôt public : rien de privé dans une page. Voir [CONTRIBUTING.md](CONTRIBUTING.md) pour l'anatomie du repo et les règles de modification par dossier.
 
 ## Licence
 

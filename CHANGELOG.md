@@ -15,6 +15,15 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### 2026-12-23 — Le brain se lit et apprend depuis les projets
+- Skill `consulter-brain` : recherche en langage technique, usage réel des outils dans les dépôts, dépôt d'un piège dans `AI/retours/`.
+- Skill `entretenir-brain` : pièges rangés dans les fiches, fraîcheur revérifiée, outils morts signalés.
+- `planifier-projet` : retrouve le vault depuis tout agent, classe d'abord ce que les projets utilisent déjà.
+- `CLAUDE.md` : 28,7 Ko → 5,6 Ko, le détail dans `Documentation/general/structure-vault.md`. `AGENTS.md` ajouté.
+- `enrichir-brain` et `cloturer-brain` : procédures rares sorties dans `references/`, sans changer leur texte.
+- `CLAUDE-project.md` : plus de serveur MCP, un bloc à copier.
+- Premiers `## Retours` du vault, tirés des bancs d'essai publics.
+
 À venir éventuellement :
 - CI : validation frontmatter via GitHub Action (le hook `Stop` la couvre en session, pas les éditions Obsidian)
 - Job planifié de joignabilité des URLs — `verifier_fraicheur.py` sonde déjà, mais 403/429 sont confondus avec un 404 et rien n'est bloquant
