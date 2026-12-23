@@ -77,3 +77,7 @@ Application de chat et de **RAG** organisée en **espaces de travail** : on y d�
 - [[Comparatif - Plateformes LLM auto-hébergées]] — le comparatif qui la situe
 - [[Chunking strategies]] — la notion : le découpage que ses espaces de travail appliquent
 - [[Assistants]] — le hub du dossier
+
+## Retours
+
+- 2026-11-12 — assistant de premier lancement sauté sur une installation neuve : ne pas préremplir `JWT_SECRET` avant le premier démarrage, l'application le crée elle-même. (projet AnythingLLM-Test-Bench)
