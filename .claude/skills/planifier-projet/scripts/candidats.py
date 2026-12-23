@@ -7,8 +7,8 @@ porte pas : `licence_type`, `hosted`, `url_repo`. Sortie courte, une ligne par p
 Bibliothèque standard seulement. Aucune écriture.
 
 Où est le DevBrain : `--vault` (avant ou après la sous-commande), sinon la variable
-DEVBRAIN_PATH, sinon le dossier parent du skill s'il est dans le vault, sinon
-~/Projets/DevBrain. Introuvable : demander son chemin à l'utilisateur.
+DEVBRAIN_PATH, sinon le dossier parent du skill s'il est dans le vault, sinon les
+emplacements habituels (WSL, Linux, Windows). Introuvable : demander son chemin à l'utilisateur.
 
     candidats.py domaines
     candidats.py besoin --categorie database/vecteur --commercial non --sur-site
@@ -45,7 +45,12 @@ def trouve_vault(arg: str | None) -> Path:
         if (parent / "AI" / "index" / "brain-index.json").exists():
             essais.append(str(parent))
             break
-    essais.append(str(Path.home() / "Projets" / "DevBrain"))
+    # Mêmes emplacements que consulter-brain/scripts/brain.py : ce skill est copié hors du
+    # vault par Antigravity et OpenCode, il doit donc le retrouver seul.
+    noms = ("Dev-Brain", "DevBrain")
+    essais += [str(p / "Productivite" / n) for p in Path.cwd().parents for n in noms]
+    for base in ("mes_projets", "Projets", "Documents/Projets", "Documents/Obsidian Claude Code"):
+        essais += [str(Path.home() / base / d / n) for d in ("Productivite", ".") for n in noms]
     for e in essais:
         if est_vault(e):
             return Path(e).expanduser()
@@ -80,6 +85,23 @@ def liste(valeur: str) -> list[str]:
 
 
 RESTREINTE = re.compile(r"\b(AGPL|SSPL|BUSL|Commons Clause|GPL)\b", re.I)
+
+
+_USAGE: dict = {}
+
+
+def deja_dans(vault: Path, p: dict) -> list[str]:
+    """Dépôts de floSa qui déclarent déjà cette brique (dépendance ou image Docker)."""
+    if "f" not in _USAGE:
+        try:
+            sys.path.insert(0, str(vault / ".claude" / "skills" / "consulter-brain" / "scripts"))
+            import brain
+            carte = brain.projets(vault)
+            _USAGE["f"] = lambda q: brain.projets_de(q, carte)
+        except Exception as e:      # confort : le cadrage continue sans ce signal
+            print(f"(usage dans les projets indisponible : {e})", file=sys.stderr)
+            _USAGE["f"] = lambda q: []
+    return _USAGE["f"](p)
 
 
 def usage_projets(vault: Path, nom: str) -> int:
@@ -156,25 +178,26 @@ def cmd_besoin(vault: Path, pages: list[dict], a) -> None:
             continue
         gardes.append((p, champs, note))
     rang = {"production": 0, "beta": 1, "experimental": 2, None: 3}
-    # Ordre : d'abord ce que le journal de projets a déjà utilisé, puis la maturité, puis le nom.
+    # Ordre : ce que ses projets utilisent déjà, puis le journal, puis la maturité, puis le nom.
     # Pas de classement par popularité : le jugement vient du comparatif et du cadrage.
-    gardes.sort(key=lambda t: (-usage_projets(vault, t[0]["nom"]), rang.get(t[0].get("maturite"), 3),
+    gardes.sort(key=lambda t: (-len(deja_dans(vault, t[0])), -usage_projets(vault, t[0]["nom"]), rang.get(t[0].get("maturite"), 3),
                                t[0]["nom"].lower()))
     total = len(gardes)
     if a.json:
         out = [{"nom": p["nom"], "famille": p.get("famille"), "langage": p.get("langage"),
                 "maturite": p.get("maturite"), "licence": c.get("licence_type"), "hebergement": c.get("hosted"),
                 "note": n, "pitch": p.get("pitch"), "page": p["path"], "depot": c.get("url_repo"),
-                "projets": usage_projets(vault, p["nom"])} for p, c, n in gardes[: a.max]]
+                "deja_dans": deja_dans(vault, p), "projets": usage_projets(vault, p["nom"])} for p, c, n in gardes[: a.max]]
         print(json.dumps({"total": total, "candidats": out, "dépréciés": deprecies}, ensure_ascii=False, indent=1))
         return
     print(f"{total} candidat(s) — {min(total, a.max)} affiché(s)")
     for p, c, n in gardes[: a.max]:
         pitch = (p.get("pitch") or "").replace("\n", " ")
         pitch = pitch if len(pitch) <= 150 else pitch[:150].rsplit(" ", 1)[0] + " …"
-        u = usage_projets(vault, p["nom"])
+        u, d = usage_projets(vault, p["nom"]), deja_dans(vault, p)
         print(f"- {p['nom']} | {p.get('famille')} {p.get('langage') or ''} | {p.get('maturite')} | "
               f"{c.get('licence_type', '?')} | héb. {c.get('hosted', 'n/a')}"
+              + (f" | déjà dans : {', '.join(d[:3])}{'…' if len(d) > 3 else ''}" if d else "")
               + (f" | projets {u}" if u else "") + (f" | ! {n}" if n else "")
               + f"\n  {pitch}\n  page: {p['path']}")
     if total > a.max:
@@ -219,7 +242,9 @@ def cmd_regles(vault: Path, pages: list[dict], a) -> None:
 
 
 def cmd_usage(vault: Path, pages: list[dict], a) -> None:
-    print(usage_projets(vault, a.nom))
+    p = next((x for x in pages if str(x.get("nom", "")).lower() == a.nom.lower()), {"nom": a.nom})
+    d = deja_dans(vault, p)
+    print(f"{len(d)} dépôt(s) : {', '.join(d) or 'aucun'} ; journal de projets : {usage_projets(vault, a.nom)}")
 
 
 def main() -> int:

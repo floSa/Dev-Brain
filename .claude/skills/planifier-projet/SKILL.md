@@ -31,10 +31,11 @@ Cadrer, choisir, initialiser. Dans cet ordre. Rien n'est écrit avant la validat
 Fichiers de ce skill, à côté de ce fichier :
 `questions.json` (la banque de questions), `scripts/sonde.py`, `scripts/candidats.py`,
 `scripts/garde_fous.sh`, `modeles/`. Le DevBrain se trouve par `--vault`, sinon
-`DEVBRAIN_PATH`, sinon le dossier parent si le skill y est, sinon `~/Projets/DevBrain`.
+`DEVBRAIN_PATH`, sinon le dossier parent si le skill y est, sinon les emplacements habituels
+(`~/mes_projets/Productivite/Dev-Brain`, `~/Projets/…`, `Documents/Projets/…`).
 
 **S'il reste introuvable, demander son chemin à l'utilisateur.** Une question, comme les
-autres : « Chemin du DevBrain ? » avec `~/Projets/DevBrain` comme réponse proposée.
+autres : « Chemin du DevBrain ? » avec `~/mes_projets/Productivite/Dev-Brain` comme réponse proposée.
 Passer ensuite `--vault <chemin>` à tous les appels, et proposer de l'inscrire dans
 `DEVBRAIN_PATH` pour les prochaines fois. Ne continuer en « hors DevBrain » que s'il
 répond qu'il n'y en a pas sur cette machine, ou s'il passe la question.
@@ -65,22 +66,30 @@ Prendre les questions de `par_type` pour le type reconnu. Si le type est ambigu,
 
 C'est ici, et seulement ici, qu'on interroge le DevBrain. Procéder besoin par besoin (base de données, modèle, interface, orchestration, tests, documentation…) :
 
-1. Si le domaine est incertain, lire `AI/index/carte.md` (9 Ko) et le hub du domaine.
+1. Si le domaine est incertain, chercher en 2 à 4 termes techniques, avec le script du DevBrain :
+   `python3 <vault>/.claude/skills/consulter-brain/scripts/brain.py chercher "<termes>"`.
+   Sinon lire `AI/index/carte.md` (9 Ko) et le hub du domaine.
 2. Lire le comparatif du domaine, s'il existe :
    `python3 scripts/candidats.py comparatif --categorie <domaine>`
 3. Lister les candidats, filtrés par les réponses :
    `python3 scripts/candidats.py besoin --categorie <domaine> --commercial <oui|non> --sur-site`
    Ajouter `--langage`, `--famille`, `--exclure <déjà en place>` si utile.
-4. Retenir 2 ou 3 candidats. N'ouvrir que leurs pages, et seulement les sections « Prendre si / Écarter si », « Pièges » et « Retours ».
+4. Retenir 2 ou 3 candidats. N'ouvrir que leurs pages, et seulement les sections « Prendre si / Écarter si », « Limites à connaître » et « Retours » (`brain.py voir <nom>` les extrait).
 5. Vérifier la fraîcheur des deux finalistes : activité récente du dépôt, pas archivé. Si le réseau manque, le dire.
 6. Écarter ce qui est déjà en place, ce que la licence interdit, ce qui est déprécié. Dire pourquoi.
 7. Si le DevBrain ne couvre pas le besoin, proposer quand même, en le marquant **hors DevBrain**.
 
-À égalité, préférer ce que l'agent de développement connaît bien. Si le journal de projets (`candidats.py` affiche `projets N`) montre un choix déjà éprouvé, le dire.
+À égalité, préférer ce que l'agent de développement connaît bien. `candidats.py` affiche `déjà dans : …` quand un projet de l'utilisateur emploie déjà la brique : le dire, c'est un choix éprouvé. Ce n'est pas une preuve qu'elle convient ici.
 
 Proposer aussi 2 à 4 notions du DevBrain à relire avant de partir, prises dans le même dossier que les briques retenues. Seulement si elles aident.
 
 Règles et patterns : `python3 scripts/candidats.py regles --mot <langage ou sujet>`. Lire les lignes `MUST` des règles pertinentes.
+
+**Pratiques par défaut de l'utilisateur**, à proposer sans question, à écarter si le projet l'exige :
+
+- Python 3.12 avec `uv` (`pyproject.toml`, `uv.lock` commité), jamais `pip` + `venv` ; Docker si le projet est conteneurisé.
+- Modèle de langage local : le service central du dépôt `LLM-Service`, pas un Ollama par projet.
+- Chaque commit est poussé aussitôt, jamais `--force`, aucun co-auteur.
 
 ## Étape 4 — Proposition et débat
 
@@ -113,7 +122,8 @@ Puis :
 1. Régler l'identité git et installer les contrôles de commit (refus de tout co-auteur, refus de la mauvaise identité), avec l'accord de l'utilisateur :
    `bash scripts/garde_fous.sh <projet> "<nom>" "<adresse>"`
 2. Proposer le journal : une page `Projects/<projet>.md` dans le DevBrain (modèle `modeles/journal-projet.md`). **Seulement si l'utilisateur dit oui.** C'est la seule écriture permise dans le DevBrain, et elle se clôt avec `cloturer-brain`.
-3. Dire en trois lignes ce qui a été écrit et où.
+3. Proposer le dépôt GitHub, **privé par défaut**, et son inscription dans le registre `floSa` (`setup/projets.json`). Créer et pousser **seulement sur un oui** : c'est visible de l'extérieur.
+4. Dire en trois lignes ce qui a été écrit et où, puis la suite : `cartographier-projet` et `generer-documentation` quand il y aura du code ; `consulter-brain` avant d'ajouter un outil, et pour noter un piège.
 
 ## Ne jamais
 

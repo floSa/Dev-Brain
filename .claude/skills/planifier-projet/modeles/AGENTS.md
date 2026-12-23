@@ -21,6 +21,11 @@
 - Les tests passent avant de rendre la main.
 <UNE LIGNE PAR RÈGLE `MUST` DU KIT RETENU. Pas plus de dix.>
 
+## DevBrain
+
+- Avant d'ajouter un outil ou une librairie : skill `consulter-brain`.
+- Après un bug causé par un outil et résolu : le noter avec le même skill.
+
 ## Ton
 
 - <Français | Anglais>. Phrases courtes. Direct. Sans formule de politesse.
