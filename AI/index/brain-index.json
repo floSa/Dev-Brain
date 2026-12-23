@@ -5349,7 +5349,7 @@
       "role": "brique",
       "categorie": "database/admin",
       "famille": "application",
-      "langage": "C++",
+      "langage": "TypeScript, Python",
       "domaines": [
         "data-eng"
       ],
@@ -10224,7 +10224,7 @@
       "famille": "plateforme",
       "langage": "C++",
       "domaines": null,
-      "pitch": "Broker compatible avec le protocole Kafka, en un seul binaire C++ sans JVM ni ZooKeeper ; cœur sous licence BSL 1.1 (source-available : offrir Redpanda comme service de streaming ou de file est interdit) et fonctions Enterprise (audit, RBAC, tiered storage, rééquilibrage continu) sous licence commerciale.",
+      "pitch": "Broker compatible avec le protocole Kafka, en un seul binaire C++ sans JVM ni ZooKeeper ; dépôt public archivé en novembre 2026, versions suivantes sous licence propriétaire : gratuit jusqu'à 50 cœurs par organisation, interdit de l'offrir comme service de streaming ou de file, fonctions Enterprise (audit, RBAC, tiered storage, rééquilibrage continu) payantes.",
       "tags": [
         "message-broker",
         "streaming",
@@ -18632,7 +18632,7 @@
       "famille": "plateforme",
       "langage": "Rust/Python",
       "domaines": null,
-      "pitch": "Serveur d'inférence LLM de Hugging Face (Rust + Python) — production-grade : continuous batching, sharding multi-GPU, streaming ; moteur des Inference Endpoints HF.",
+      "pitch": "Serveur d'inférence LLM de Hugging Face (Rust + Python) : continuous batching, sharding multi-GPU, streaming — dépôt archivé, plus maintenu ; Hugging Face renvoie vers vLLM et SGLang.",
       "tags": [
         "llm",
         "model-serving",
@@ -18649,7 +18649,7 @@
         "[[TensorRT-LLM]]"
       ],
       "complements": [],
-      "maturite": "production"
+      "maturite": "deprecated"
     },
     {
       "path": "LLM & IA générative/Runtimes/Taille du cache KV par token.md",
@@ -23120,7 +23120,8 @@
         "benchmark"
       ],
       "alternatives": [
-        "[[DeepOD]]"
+        "[[DeepOD]]",
+        "[[time-series-anomaly-detector]]"
       ],
       "complements": [],
       "maturite": "experimental"
@@ -23335,7 +23336,8 @@
         "[[Kats]]",
         "[[Merlion]]",
         "[[DeepOD]]",
-        "[[sktime]]"
+        "[[sktime]]",
+        "[[time-series-anomaly-detector]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -23431,16 +23433,19 @@
       "famille": "paquet",
       "langage": "Python",
       "domaines": null,
-      "pitch": "Bibliothèque Python open source de Microsoft, issue des algorithmes du service Azure AI Anomaly Detector — détecteurs univariés (résidu spectral, ESD, z-score) et détecteur multivarié à attention sur graphe, exécutés en local ; la voie de sortie que Microsoft recommande après le retrait du service.",
+      "pitch": "Bibliothèque Python open source de Microsoft, issue des algorithmes du service Azure AI Anomaly Detector — détecteurs univariés (résidu spectral, ESD, z-score) et détecteur multivarié à attention sur graphe, exécutés en local ; dépôt archivé et retiré avec le service, plus maintenu.",
       "tags": [
         "timeseries",
         "multivariate",
         "deep-learning",
         "thresholding"
       ],
-      "alternatives": [],
+      "alternatives": [
+        "[[aeon]]",
+        "[[Orion]]"
+      ],
       "complements": [],
-      "maturite": "beta"
+      "maturite": "deprecated"
     },
     {
       "path": "Machine Learning/Détection d'anomalies/Évaluer une détection d'anomalies.md",
@@ -28581,7 +28586,9 @@
         "feature-engineering",
         "supervised"
       ],
-      "alternatives": [],
+      "alternatives": [
+        "[[Featuretools]]"
+      ],
       "complements": [
         "[[sktime]]"
       ],
@@ -28833,17 +28840,18 @@
       "famille": "paquet",
       "langage": "Python",
       "domaines": null,
-      "pitch": "Ingénierie de features automatisée par Deep Feature Synthesis : empile des primitives d'agrégation et de transformation sur des données relationnelles/temporelles pour générer des centaines de variables.",
+      "pitch": "Ingénierie de features automatisée par Deep Feature Synthesis : empile des primitives d'agrégation et de transformation sur des données relationnelles/temporelles pour générer des centaines de variables — dépôt archivé, plus maintenu par Alteryx.",
       "tags": [
         "feature-engineering"
       ],
       "alternatives": [
-        "[[Scikit-Learn]]"
+        "[[Scikit-Learn]]",
+        "[[tsfresh]]"
       ],
       "complements": [
         "[[category_encoders]]"
       ],
-      "maturite": "production"
+      "maturite": "deprecated"
     },
     {
       "path": "Machine Learning/Tabulaire/Gradient Boosting (GBDT).md",
@@ -29913,7 +29921,7 @@
       "famille": "paquet",
       "langage": "Python",
       "domaines": null,
-      "pitch": "Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; le standard de l'augmentation CPU dans les pipelines vision.",
+      "pitch": "Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; dépôt MIT archivé, la suite est AlbumentationsX (AGPL-3.0 ou licence commerciale).",
       "tags": [
         "computer-vision",
         "data-augmentation",
@@ -29928,7 +29936,7 @@
       "complements": [
         "[[OpenCV]]"
       ],
-      "maturite": "production"
+      "maturite": "deprecated"
     },
     {
       "path": "Machine Learning/Vision/supervision.md",

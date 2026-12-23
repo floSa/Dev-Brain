@@ -32,8 +32,8 @@
 
 ### aeon  ·  brique
 - tags : `timeseries`, `classification`, `clustering`, `forecasting`
-- liens sortants : [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Détection d'anomalies]], [[Détection de ruptures]], [[Jeux de données d'anomalies]], [[Kats]], [[Merlion]], [[PyOD]], [[River]], [[STUMPY]], [[Scikit-Learn]], [[Séries temporelles]], [[TSB-AD]], [[Time series anomaly detection]], [[ruptures]], [[sktime]], [[Évaluer une détection d'anomalies]]
-- liens entrants : [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Détection d'anomalies]], [[Kats]], [[Merlion]], [[Pattern - Détection d'anomalies en deux étages]], [[ruptures]], [[sktime]], [[tsfresh]]
+- liens sortants : [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Détection d'anomalies]], [[Détection de ruptures]], [[Jeux de données d'anomalies]], [[Kats]], [[Merlion]], [[PyOD]], [[River]], [[STUMPY]], [[Scikit-Learn]], [[Séries temporelles]], [[TSB-AD]], [[Time series anomaly detection]], [[ruptures]], [[sktime]], [[time-series-anomaly-detector]], [[Évaluer une détection d'anomalies]]
+- liens entrants : [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Détection d'anomalies]], [[Kats]], [[Merlion]], [[Pattern - Détection d'anomalies en deux étages]], [[ruptures]], [[sktime]], [[time-series-anomaly-detector]], [[tsfresh]]
 
 ### Agent OS  ·  brique
 - tags : `spec-driven`, `context-engineering`, `agents`
@@ -83,7 +83,7 @@
 ### albumentations  ·  brique
 - tags : `computer-vision`, `data-augmentation`, `object-detection`, `segmentation`, `deep-learning`
 - liens sortants : [[Augmentation d'images]], [[Comparatif - Détection & segmentation]], [[Détection d'objets]], [[Kornia]], [[OpenCV]], [[PyTorch]], [[Segmentation]], [[torchvision]]
-- liens entrants : [[Augmentation d'images]], [[Comparatif - Détection & segmentation]], [[Kornia]], [[OpenCV]], [[Vision]], [[timm]], [[torchvision]]
+- liens entrants : [[Augmentation d'images]], [[Comparatif - Détection & segmentation]], [[Kornia]], [[OpenCV]], [[Vision]], [[torchvision]]
 
 ### Alembic  ·  brique
 - tags : `migration`, `relational`
@@ -658,7 +658,7 @@
 ### DuckDB  ·  brique
 - tags : `columnar`, `olap`, `embedded`
 - liens sortants : [[Airbyte]], [[Apache Arrow]], [[Bases de données]], [[ClickHouse]], [[Comparatif - Bases colonnes]], [[Delta Lake]], [[Polars]], [[Postgres]], [[SQLMesh]], [[Snowflake]], [[Soda Core]], [[Trino]], [[dbt Core]], [[dlt]], [[jupysql]], [[pandas]]
-- liens entrants : [[Airbyte]], [[Apache Arrow]], [[Apache Iceberg]], [[Bases de données]], [[Calcul distribué]], [[ClickHouse]], [[Comparatif - Bases colonnes]], [[Databricks]], [[Delta Lake]], [[Flink]], [[Formats de fichiers et de tables]], [[Notebooks]], [[OLTP, OLAP et lakehouse]], [[Parquet]], [[Plateformes data & IA]], [[Polars]], [[Relationnel]], [[SQLMesh]], [[Snowflake]], [[Soda Core]], [[Spark]], [[Trino]], [[connectorx]], [[dbt Core]], [[dlt]], [[jupysql]], [[pandas]]
+- liens entrants : [[Airbyte]], [[Apache Arrow]], [[Apache Iceberg]], [[Bases de données]], [[Calcul distribué]], [[ClickHouse]], [[Comparatif - Bases colonnes]], [[Databricks]], [[Delta Lake]], [[Featuretools]], [[Flink]], [[Formats de fichiers et de tables]], [[Notebooks]], [[OLTP, OLAP et lakehouse]], [[Parquet]], [[Plateformes data & IA]], [[Polars]], [[Relationnel]], [[SQLMesh]], [[Snowflake]], [[Soda Core]], [[Spark]], [[Trino]], [[connectorx]], [[dbt Core]], [[dlt]], [[jupysql]], [[pandas]]
 
 ### DVC  ·  brique
 - tags : `data-versioning`, `reproducibility`, `ml-pipeline`
@@ -737,13 +737,13 @@
 
 ### Feast  ·  brique
 - tags : `feature-store`
-- liens sortants : [[BentoML]], [[Feature store — concept]], [[Featuretools]], [[KServe]], [[Postgres]], [[Redis]]
+- liens sortants : [[BentoML]], [[Feature store — concept]], [[Featuretools]], [[KServe]], [[Postgres]], [[Redis]], [[tsfresh]]
 - liens entrants : [[Feature store — concept]], [[Machine Learning]], [[Serving]]
 
 ### Featuretools  ·  brique
 - tags : `feature-engineering`
-- liens sortants : [[Data leakage]], [[Ingénierie des caractéristiques]], [[Scikit-Learn]], [[Sélection de variables]], [[category_encoders]]
-- liens entrants : [[Alteryx]], [[Feast]], [[Ingénierie des caractéristiques]], [[Scikit-Learn]], [[Tabulaire]], [[category_encoders]]
+- liens sortants : [[Data leakage]], [[DuckDB]], [[Ingénierie des caractéristiques]], [[Polars]], [[Scikit-Learn]], [[Sélection de variables]], [[category_encoders]], [[tsfresh]]
+- liens entrants : [[Alteryx]], [[Feast]], [[Ingénierie des caractéristiques]], [[Scikit-Learn]], [[Tabulaire]], [[category_encoders]], [[tsfresh]]
 
 ### Figma  ·  brique
 - tags : `design-tool`
@@ -982,7 +982,7 @@
 
 ### HuggingFace  ·  brique
 - tags : `transformers`, `model-hub`, `fine-tuning`, `nlp`, `deep-learning`, `embeddings`
-- liens sortants : [[Gradio]], [[JAX]], [[LightGBM]], [[Machine Learning]], [[PyTorch]], [[Scikit-Learn]], [[TensorFlow]], [[XGBoost]], [[accelerate]], [[datasets]], [[evaluate]], [[sentence-transformers]], [[sentencepiece]], [[spaCy]]
+- liens sortants : [[Gradio]], [[JAX]], [[LightGBM]], [[Machine Learning]], [[PyTorch]], [[Scikit-Learn]], [[TensorFlow]], [[XGBoost]], [[accelerate]], [[datasets]], [[evaluate]], [[sentence-transformers]], [[sentencepiece]], [[spaCy]], [[vLLM]]
 - liens entrants : [[Aim]], [[Apprentissage profond]], [[Axolotl]], [[BentoML]], [[Classification d'images]], [[Comparatif - NLP]], [[DSPy]], [[DeepSpeed]], [[Detectron2]], [[Détection d'objets]], [[Foundation models pour séries temporelles]], [[Haystack]], [[JAX]], [[Keras]], [[LLaMA-Factory]], [[LM Studio]], [[LangChain]], [[Licences de modèles open weights]], [[LlamaIndex]], [[LoRA et QLoRA]], [[Machine Learning]], [[Modèles de fondation vision]], [[NER et étiquetage de séquence]], [[Ollama]], [[PEFT]], [[PyTorch]], [[PyTorch Lightning]], [[RL for LLMs]], [[Rendu neuronal 3D & estimation de profondeur]], [[Reranking]], [[Reward modeling]], [[SFT]], [[SGLang]], [[Segment Anything (SAM)]], [[Self-attention]], [[SetFit]], [[TGI]], [[TRL]], [[TensorBoard]], [[TensorFlow]], [[TensorRT-LLM]], [[Traitement du langage naturel]], [[Transfer learning vision]], [[Transformer architectures]], [[TransformerLens]], [[Unsloth]], [[Vision Transformers (ViT)]], [[Weights & Biases]], [[accelerate]], [[datasets]], [[evaluate]], [[interpreto]], [[librosa]], [[llama.cpp]], [[nnsight]], [[pytorch-crf]], [[sentence-transformers]], [[sentencepiece]], [[spaCy]], [[text-generation-webui]], [[timm]], [[txtai]], [[vLLM]]
 
 ### hydra  ·  brique
@@ -1262,7 +1262,7 @@
 
 ### LiteLLM  ·  brique
 - tags : `llm`, `llm-gateway`, `inference`
-- liens sortants : [[AnythingLLM]], [[Comparatif - Frameworks LLM]], [[DSPy]], [[Guardrails]], [[Haystack]], [[LangChain]], [[LibreChat]], [[LlamaIndex]], [[Ollama]], [[OmniRoute]], [[Open WebUI]], [[OpenRouter]], [[Presidio]], [[Routing and cascading]], [[TGI]], [[vLLM]]
+- liens sortants : [[AnythingLLM]], [[Comparatif - Frameworks LLM]], [[DSPy]], [[Guardrails]], [[Haystack]], [[LangChain]], [[LibreChat]], [[LlamaIndex]], [[Ollama]], [[OmniRoute]], [[Open WebUI]], [[OpenRouter]], [[Presidio]], [[Routing and cascading]], [[SGLang]], [[vLLM]]
 - liens entrants : [[AnythingLLM]], [[Coût d'un token et taux d'utilisation]], [[DSPy]], [[Dify]], [[Données personnelles et anonymisation pour LLM]], [[Flowise]], [[Guardrails]], [[Haystack]], [[Headroom]], [[Helicone]], [[LLM & IA générative]], [[LLM caching]], [[LangChain]], [[Langflow]], [[Langfuse]], [[LibreChat]], [[LlamaIndex]], [[OmniRoute]], [[Open WebUI]], [[OpenAI Agents SDK]], [[OpenRouter]], [[Passerelles]], [[Presidio]], [[Reliability patterns]], [[Routing and cascading]], [[Runtimes]], [[Tarif catalogue contre coût par tâche]], [[smolagents]], [[tool-use]]
 
 ### LiteRT  ·  brique
@@ -1697,7 +1697,7 @@
 
 ### OpenRouter  ·  brique
 - tags : `llm`, `llm-gateway`, `routing`, `inference`
-- liens sortants : [[Comparatif - Frameworks LLM]], [[Dify]], [[Flowise]], [[LangChain]], [[Langflow]], [[LiteLLM]], [[LlamaIndex]], [[OmniRoute]], [[Reliability patterns]], [[Routing and cascading]], [[TGI]], [[vLLM]]
+- liens sortants : [[Comparatif - Frameworks LLM]], [[Dify]], [[Flowise]], [[LangChain]], [[Langflow]], [[LiteLLM]], [[LlamaIndex]], [[OmniRoute]], [[Reliability patterns]], [[Routing and cascading]], [[SGLang]], [[vLLM]]
 - liens entrants : [[Coût d'un token et taux d'utilisation]], [[Dify]], [[Flowise]], [[Langflow]], [[LiteLLM]], [[OmniRoute]], [[Passerelles]], [[Pattern - Agent sur LLM auto-hébergé]], [[Routing and cascading]], [[Runtimes]], [[Tarif catalogue contre coût par tâche]], [[pi]]
 
 ### OpenSearch  ·  brique
@@ -1757,7 +1757,7 @@
 
 ### Orion  ·  brique
 - tags : `timeseries`, `unsupervised`, `deep-learning`, `gan`, `benchmark`
-- liens sortants : [[Anomalies multivariées par apprentissage profond]], [[Autoencodeurs]], [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Foundation models et anomalies de séries]], [[Jeux de données d'anomalies]], [[STUMPY]], [[Score et seuil d'alerte]], [[TSB-AD]], [[Time series anomaly detection]], [[Évaluer une détection d'anomalies]]
+- liens sortants : [[Anomalies multivariées par apprentissage profond]], [[Autoencodeurs]], [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Foundation models et anomalies de séries]], [[Jeux de données d'anomalies]], [[STUMPY]], [[Score et seuil d'alerte]], [[TSB-AD]], [[Time series anomaly detection]], [[time-series-anomaly-detector]], [[Évaluer une détection d'anomalies]]
 - liens entrants : [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Détection d'anomalies]], [[Kats]], [[time-series-anomaly-detector]]
 
 ### osint4all  ·  brique
@@ -1908,7 +1908,7 @@
 ### Polars  ·  brique
 - tags : `dataframe`, `columnar`, `lazy-evaluation`, `out-of-core`
 - liens sortants : [[ADBC]], [[Apache Arrow]], [[Comparatif - Manipulation de données]], [[Dask]], [[DataFrames]], [[DuckDB]], [[Modin]], [[connectorx]], [[pandas]], [[pandera]]
-- liens entrants : [[ADBC]], [[Alteryx]], [[Apache Arrow]], [[Calcul distribué]], [[Comparatif - Manipulation de données]], [[Dask]], [[Data & pipelines]], [[DataFrames]], [[Databricks]], [[DuckDB]], [[Modin]], [[Parquet]], [[Ray]], [[Spark]], [[Typage statique en Python]], [[connectorx]], [[datasets]], [[jupysql]], [[pandas]], [[pandera]]
+- liens entrants : [[ADBC]], [[Alteryx]], [[Apache Arrow]], [[Calcul distribué]], [[Comparatif - Manipulation de données]], [[Dask]], [[Data & pipelines]], [[DataFrames]], [[Databricks]], [[DuckDB]], [[Featuretools]], [[Modin]], [[Parquet]], [[Ray]], [[Spark]], [[Typage statique en Python]], [[connectorx]], [[datasets]], [[jupysql]], [[pandas]], [[pandera]]
 
 ### Ponytail  ·  brique
 - tags : `agent-skill`, `skills`, `code-assistant`, `agents`
@@ -2363,7 +2363,7 @@
 ### SGLang  ·  brique
 - tags : `llm`, `model-serving`, `inference`, `gpu`
 - liens sortants : [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[HuggingFace]], [[Inference optimization]], [[LM Studio]], [[Ollama]], [[PyTorch]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Reasoning models]], [[Speculative decoding]], [[TGI]], [[TensorRT-LLM]], [[llama.cpp]], [[prompt-caching]], [[text-generation-webui]], [[vLLM]]
-- liens entrants : [[Architectures hybrides LLM]], [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[Flash Attention and efficient attention]], [[Inference optimization]], [[LM Studio]], [[Mixture of Experts]], [[Multi-head Latent Attention]], [[Ollama]], [[Outlines]], [[Parallélisme en inférence]], [[Pattern - Agent sur LLM auto-hébergé]], [[Plafond de débit d'un GPU (roofline)]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Reasoning models]], [[Runtimes]], [[Speculative decoding]], [[TGI]], [[TensorRT-LLM]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
+- liens entrants : [[Architectures hybrides LLM]], [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[Flash Attention and efficient attention]], [[Inference optimization]], [[LM Studio]], [[LiteLLM]], [[Mixture of Experts]], [[Multi-head Latent Attention]], [[Ollama]], [[OpenRouter]], [[Outlines]], [[Parallélisme en inférence]], [[Pattern - Agent sur LLM auto-hébergé]], [[Plafond de débit d'un GPU (roofline)]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Reasoning models]], [[Runtimes]], [[Speculative decoding]], [[TGI]], [[TensorRT-LLM]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
 
 ### SHAP  ·  brique
 - tags : `explainability`, `supervised`
@@ -2618,12 +2618,12 @@
 ### TGI  ·  brique
 - tags : `llm`, `model-serving`, `inference`, `gpu`
 - liens sortants : [[Comparatif - Exécution & serving LLM]], [[HuggingFace]], [[Inference optimization]], [[LM Studio]], [[Ollama]], [[SGLang]], [[Server-Sent Events & streaming LLM]], [[Speculative decoding]], [[TensorRT-LLM]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
-- liens entrants : [[Comparatif - Exécution & serving LLM]], [[Flash Attention and efficient attention]], [[Inference optimization]], [[LM Studio]], [[LiteLLM]], [[Ollama]], [[OpenRouter]], [[Outlines]], [[Runtimes]], [[SGLang]], [[Speculative decoding]], [[TensorRT-LLM]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
+- liens entrants : [[Comparatif - Exécution & serving LLM]], [[Flash Attention and efficient attention]], [[Inference optimization]], [[LM Studio]], [[Ollama]], [[Outlines]], [[Runtimes]], [[SGLang]], [[Speculative decoding]], [[TensorRT-LLM]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
 
 ### time-series-anomaly-detector  ·  brique
 - tags : `timeseries`, `multivariate`, `deep-learning`, `thresholding`
-- liens sortants : [[Anomalies multivariées par apprentissage profond]], [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Maintenance prédictive et RUL]], [[Orion]], [[Score et seuil d'alerte]], [[TSB-AD]], [[Time series anomaly detection]], [[Évaluer une détection d'anomalies]]
-- liens entrants : [[Comparatif - Détection d'anomalies en séries temporelles]], [[Détection d'anomalies]]
+- liens sortants : [[Anomalies multivariées par apprentissage profond]], [[Comparatif - Détection d'anomalies en séries temporelles]], [[DeepOD]], [[Maintenance prédictive et RUL]], [[Orion]], [[Score et seuil d'alerte]], [[TSB-AD]], [[Time series anomaly detection]], [[aeon]], [[Évaluer une détection d'anomalies]]
+- liens entrants : [[Comparatif - Détection d'anomalies en séries temporelles]], [[Détection d'anomalies]], [[Orion]], [[aeon]]
 
 ### TimescaleDB  ·  brique
 - tags : `timeseries`, `postgres`
@@ -2632,7 +2632,7 @@
 
 ### timm  ·  brique
 - tags : `computer-vision`, `cnn`, `vit`, `transfer-learning`, `fine-tuning`, `deep-learning`, `model-hub`
-- liens sortants : [[Architectures CNN]], [[CNN]], [[Classification d'images]], [[HuggingFace]], [[Kornia]], [[PyTorch]], [[Transfer learning vision]], [[Vision]], [[Vision Transformers (ViT)]], [[albumentations]], [[torchvision]]
+- liens sortants : [[Architectures CNN]], [[CNN]], [[Classification d'images]], [[HuggingFace]], [[Kornia]], [[PyTorch]], [[Transfer learning vision]], [[Vision]], [[Vision Transformers (ViT)]], [[torchvision]]
 - liens entrants : [[Apprentissage profond]], [[Architectures CNN]], [[CNN]], [[OpenCV]], [[Transfer learning vision]], [[Vision]], [[Vision par ordinateur]], [[torchvision]]
 
 ### TorchServe  ·  brique
@@ -2682,8 +2682,8 @@
 
 ### tsfresh  ·  brique
 - tags : `timeseries`, `feature-engineering`, `supervised`
-- liens sortants : [[Data leakage]], [[Indicateurs de santé]], [[Maintenance prédictive et RUL]], [[RUL par apprentissage profond]], [[Scikit-Learn]], [[Séries temporelles]], [[Time series feature engineering]], [[aeon]], [[darts]], [[scikit-survival]], [[sktime]], [[statsforecast]]
-- liens entrants : [[Maintenance prédictive]], [[Maintenance prédictive et RUL]], [[Séries temporelles]], [[Time series feature engineering]], [[scikit-survival]], [[sktime]]
+- liens sortants : [[Data leakage]], [[Featuretools]], [[Indicateurs de santé]], [[Maintenance prédictive et RUL]], [[RUL par apprentissage profond]], [[Scikit-Learn]], [[Séries temporelles]], [[Time series feature engineering]], [[aeon]], [[darts]], [[scikit-survival]], [[sktime]], [[statsforecast]]
+- liens entrants : [[Feast]], [[Featuretools]], [[Maintenance prédictive]], [[Maintenance prédictive et RUL]], [[Séries temporelles]], [[Tabulaire]], [[Time series feature engineering]], [[scikit-survival]], [[sktime]]
 
 ### Tunix  ·  brique
 - tags : `llm`, `reinforcement-learning`, `fine-tuning`
@@ -2773,7 +2773,7 @@
 ### vLLM  ·  brique
 - tags : `llm`, `model-serving`, `inference`, `gpu`
 - liens sortants : [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[Graphiti]], [[HuggingFace]], [[Inference optimization]], [[LM Studio]], [[Ollama]], [[Open WebUI]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Quantization]], [[Reasoning models]], [[SGLang]], [[Small Language Models]], [[Speculative decoding]], [[TGI]], [[TensorRT-LLM]], [[Tunix]], [[llama.cpp]], [[text-generation-webui]]
-- liens entrants : [[Architectures hybrides LLM]], [[Canari de dérive d'un LLM en API]], [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[Dimensionner la mémoire d'un serveur LLM]], [[Données personnelles et anonymisation pour LLM]], [[Flash Attention and efficient attention]], [[GRPO]], [[Graphiti]], [[Guidance]], [[Inference optimization]], [[LM Studio]], [[Licences de modèles open weights]], [[LiteLLM]], [[Mixture of Experts]], [[Multi-head Latent Attention]], [[Ollama]], [[Open WebUI]], [[OpenRouter]], [[Outlines]], [[Parallélisme en inférence]], [[Pattern - Agent sur LLM auto-hébergé]], [[Plafond de débit d'un GPU (roofline)]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Quantization]], [[RL for LLMs]], [[Reasoning models]], [[Runtimes]], [[SGLang]], [[Small Language Models]], [[Speculative decoding]], [[TGI]], [[Taille du cache KV par token]], [[TensorRT-LLM]], [[Tunix]], [[llama.cpp]], [[llmfit]], [[text-generation-webui]]
+- liens entrants : [[Architectures hybrides LLM]], [[Canari de dérive d'un LLM en API]], [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[Dimensionner la mémoire d'un serveur LLM]], [[Données personnelles et anonymisation pour LLM]], [[Flash Attention and efficient attention]], [[GRPO]], [[Graphiti]], [[Guidance]], [[HuggingFace]], [[Inference optimization]], [[LM Studio]], [[Licences de modèles open weights]], [[LiteLLM]], [[Mixture of Experts]], [[Multi-head Latent Attention]], [[Ollama]], [[Open WebUI]], [[OpenRouter]], [[Outlines]], [[Parallélisme en inférence]], [[Pattern - Agent sur LLM auto-hébergé]], [[Plafond de débit d'un GPU (roofline)]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Quantization]], [[RL for LLMs]], [[Reasoning models]], [[Runtimes]], [[SGLang]], [[Small Language Models]], [[Speculative decoding]], [[TGI]], [[Taille du cache KV par token]], [[TensorRT-LLM]], [[Tunix]], [[llama.cpp]], [[llmfit]], [[text-generation-webui]]
 
 ### Weaviate  ·  brique
 - tags : `vector-db`, `rag`, `hybrid-search`
@@ -3682,7 +3682,7 @@
 
 ### Tabulaire  ·  hub
 - tags : `tree-based`, `boosting`, `ensemble`, `feature-engineering`, `class-imbalance`, `supervised`
-- liens sortants : [[AdaBoost]], [[Arbres de décision]], [[Bagging]], [[Boosting]], [[Calibration]], [[CatBoost]], [[Comparatif - Boosting]], [[Data & pipelines]], [[Data leakage]], [[DataFrames]], [[Encodage des variables catégorielles]], [[Ensembling]], [[Extra Trees]], [[Featuretools]], [[Gradient Boosting (GBDT)]], [[Imbalanced classification]], [[Imputation des valeurs manquantes]], [[Ingénierie des caractéristiques]], [[Interprétabilité]], [[LightGBM]], [[Mise à l'échelle]], [[Mécanismes de données manquantes]], [[Random Forest]], [[SHAP]], [[Scikit-Learn]], [[Socle]], [[Sélection de variables]], [[XGBoost]], [[category_encoders]], [[imbalanced-learn]], [[lifelines]], [[scikit-survival]], [[Évaluation de modèles]]
+- liens sortants : [[AdaBoost]], [[Arbres de décision]], [[Bagging]], [[Boosting]], [[Calibration]], [[CatBoost]], [[Comparatif - Boosting]], [[Data & pipelines]], [[Data leakage]], [[DataFrames]], [[Encodage des variables catégorielles]], [[Ensembling]], [[Extra Trees]], [[Featuretools]], [[Gradient Boosting (GBDT)]], [[Imbalanced classification]], [[Imputation des valeurs manquantes]], [[Ingénierie des caractéristiques]], [[Interprétabilité]], [[LightGBM]], [[Mise à l'échelle]], [[Mécanismes de données manquantes]], [[Random Forest]], [[SHAP]], [[Scikit-Learn]], [[Socle]], [[Sélection de variables]], [[XGBoost]], [[category_encoders]], [[imbalanced-learn]], [[lifelines]], [[scikit-survival]], [[tsfresh]], [[Évaluation de modèles]]
 - liens entrants : [[Data Science]], [[Interprétabilité]], [[Machine Learning]], [[Serving]], [[Socle]], [[Séries temporelles]], [[scikit-survival]], [[Évaluation de modèles]]
 
 ### Tests & estimation  ·  hub

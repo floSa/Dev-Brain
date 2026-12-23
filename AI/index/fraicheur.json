@@ -92,15 +92,14 @@
   "sonde_le": "2026-12-23"
  },
  "Bases de données/Administration/MySQL Workbench.md": {
-  "amont": "github:mysql/mysql-workbench",
-  "archive": true,
-  "archive_le": "2026-12-05",
-  "commit_le": "2026-12-05",
-  "date": "2026-12-05",
-  "etat": "archive",
+  "amont": "github:mysql/mysql-shell-plugins",
+  "archive": false,
+  "commit_le": "2026-11-26",
+  "date": "2026-11-13",
+  "etat": "recente",
   "http": 200,
-  "release_le": "2026-04-02",
-  "release_tag": "8.0.47",
+  "release_le": "2026-11-13",
+  "release_tag": "workbench-26.10.0.1: Upgrade Electron to 45.3.1",
   "sonde_le": "2026-12-23"
  },
  "Bases de données/Administration/Redis Insight.md": {
