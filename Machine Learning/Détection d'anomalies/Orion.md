@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: experimental
 langage: Python
-alternatives: ["[[DeepOD]]"]
+alternatives: ["[[DeepOD]]", "[[time-series-anomaly-detector]]"]
 complements: []
 tags: [timeseries, unsupervised, deep-learning, gan, benchmark]
 url_docs: https://sintel.dev/Orion/
@@ -62,6 +62,7 @@ seul `orion-ml` est celui-ci.
 ### Alternatives
 
 - [[DeepOD]] — Bibliothèque Python de détecteurs d'anomalies profonds, tabulaires et séries temporelles (Deep SVDD, REPEN, RDP, GOAD, USAD, TimesNet, Anomaly Transformer, DCdetector…), sous une API fit / decision_function à la PyOD, avec un banc d'essai de recherche ; PyTorch, dépendances épinglées anciennes et dernière release en 2023.
+- [[time-series-anomaly-detector]] — Bibliothèque Python open source de Microsoft, issue des algorithmes du service Azure AI Anomaly Detector — détecteurs univariés (résidu spectral, ESD, z-score) et détecteur multivarié à attention sur graphe, exécutés en local ; dépôt archivé et retiré avec le service, plus maintenu.
 
 ## Ressources
 
