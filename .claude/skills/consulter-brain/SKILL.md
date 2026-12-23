@@ -1,0 +1,59 @@
+---
+name: consulter-brain
+description: |
+  Interroge le DevBrain de floSa (outils, notions, comparatifs, règles, pièges vécus) depuis
+  n'importe quel projet, et y dépose un piège rencontré. À utiliser AVANT de choisir ou
+  d'ajouter une librairie, un service ou une architecture, quand l'utilisateur demande
+  « qu'est-ce que j'ai sur X », « que dit le brain », « quel outil pour Y », « on utilise déjà
+  quoi pour Z », et APRÈS avoir résolu un bug causé par un outil : « note ce piège », « retiens ça ».
+  Pour cadrer tout un projet : planifier-projet. Pour écrire une fiche : enrichir-brain.
+---
+
+# consulter-brain
+
+Un script, bibliothèque standard seulement. Remplacer `S` par le dossier de ce fichier.
+Sous Windows, `python` au lieu de `python3`.
+
+```bash
+python3 S/scripts/brain.py chercher "chunking RAG" [--role comparatif] [--max 5]
+python3 S/scripts/brain.py voir Chroma [--section "Mise en œuvre"] [--entier]
+python3 S/scripts/brain.py projets Chroma      # quels dépôts de floSa l'utilisent déjà
+python3 S/scripts/brain.py retours [Chroma]    # pièges notés, pas encore rangés dans une fiche
+```
+
+DevBrain introuvable : demander son chemin, puis `--vault <chemin>` ou `DEVBRAIN_PATH`.
+
+## Consulter
+
+1. **Traduire la demande en 2 à 4 termes techniques** avant de chercher, français ou anglais.
+   « Mon agent oublie tout » → `"mémoire long terme agent"`. Mesuré sur 16 questions : 16 bonnes
+   réponses dans les cinq premières avec des termes techniques, 10 avec la phrase telle quelle.
+2. Rien de pertinent : un second essai avec d'autres mots. Toujours rien : le dire, et marquer
+   la réponse **hors DevBrain**. Ne jamais présenter une connaissance générale comme venant du brain.
+3. Pour un choix, ouvrir d'abord le **comparatif**, puis 2 ou 3 fiches au plus avec `voir`.
+4. Répondre court : le choix, la raison, la page citée. Signaler un outil **déjà dans ses
+   projets** : à qualité égale, il passe devant. Ne pas proposer un outil `DÉPRÉCIÉ` sans le dire.
+
+Ne pas charger `AI/index/brain-index.json` ni `liens.md` : 1 Mo chacun. Le script les lit à ta place.
+
+## Retenir un piège
+
+Quand un bug venait d'un outil et qu'il est résolu, avec une cause **vérifiée** : montrer la
+ligne à l'utilisateur, puis la noter dès qu'il est d'accord ou s'il l'a demandé.
+
+```bash
+python3 S/scripts/brain.py noter --brique Chroma --projet Mon-Projet \
+  --symptome "collection vide après redémarrage du conteneur" \
+  --correctif "monter un volume sur /data" --source documentation/journal.md --pousser
+```
+
+- Une ligne qui servira à un autre projet. Pas une faute de frappe, pas un bug du projet lui-même.
+- Bug entre deux outils : le noter une fois, sous celui qui porte le correctif.
+- **Le DevBrain est public.** Ni client, ni secret, ni adresse, ni chemin personnel. Le script
+  bloque les cas évidents ; relire reste obligatoire.
+- Le script écrit un fichier dans `AI/retours/`. `entretenir-brain` le range ensuite dans la fiche.
+
+## Ne jamais
+
+Écrire ailleurs dans le DevBrain depuis un projet. Une fiche à créer ou corriger se propose,
+et se fait avec `enrichir-brain`, dans le vault.
