@@ -60,7 +60,7 @@ cardinalité, où le One-Hot explose en dimension. Projet `scikit-learn-contrib`
 
 ### Compléments
 
-- [[Featuretools]] — Ingénierie de features automatisée par Deep Feature Synthesis : empile des primitives d'agrégation et de transformation sur des données relationnelles/temporelles pour générer des centaines de variables. Fournit en amont les colonnes que ces encodeurs préparent.
+- [[Featuretools]] — Ingénierie de features automatisée par Deep Feature Synthesis : empile des primitives d'agrégation et de transformation sur des données relationnelles/temporelles pour générer des centaines de variables — dépôt archivé, plus maintenu par Alteryx. Fournit en amont les colonnes que ces encodeurs préparent.
 
 ## Ressources
 
