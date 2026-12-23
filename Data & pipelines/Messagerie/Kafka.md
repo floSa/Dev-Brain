@@ -48,7 +48,7 @@ ligne précédente, date du 2026-09-29. Apache-2.0, environ 33 900 étoiles, der
 |---|---|
 | Un journal durable et rejouable : plusieurs consommateurs indépendants relisent les mêmes événements, et un nouveau consommateur repart du début | Une file de tâches — un message est un travail à faire, avec priorités, routage et relance : [[RabbitMQ]], ou [[Celery]] par-dessus un broker. Les *share groups* de la 4.2 (files, KIP-932) comblent une partie de l'écart |
 | Un débit élevé avec ordre par clé : le partitionnement répartit la charge, l'ordre est tenu dans chaque partition | Un volume modeste et personne pour exploiter un cluster : [[NATS]] tient dans un seul binaire, et une table [[Postgres]] suffit parfois (voir la notion) |
-| Un écosystème d'intégration : Kafka Connect (la capture de changements de [[Debezium]] s'y déploie « le plus souvent »), Kafka Streams, et le connecteur officiel de [[Flink]] | Un binaire unique sans JVM, avec le même protocole côté client : [[Redpanda]], au prix d'une licence BSL |
+| Un écosystème d'intégration : Kafka Connect (la capture de changements de [[Debezium]] s'y déploie « le plus souvent »), Kafka Streams, et le connecteur officiel de [[Flink]] | Un binaire unique sans JVM, avec le même protocole côté client : [[Redpanda]], au prix d'une licence propriétaire |
 | Des garanties transactionnelles à l'intérieur de Kafka : producteur idempotent, transactions, exactly-once de Kafka Streams | Des capteurs qui parlent MQTT : Kafka n'a aucun protocole MQTT natif, une passerelle s'impose |
 
 ## Mise en œuvre
@@ -78,7 +78,7 @@ ligne précédente, date du 2026-09-29. Apache-2.0, environ 33 900 étoiles, der
 
 ### Alternatives
 
-- [[Redpanda]] — Broker compatible avec le protocole Kafka, en un seul binaire C++ sans JVM ni ZooKeeper ; cœur sous licence BSL 1.1 (source-available : offrir Redpanda comme service de streaming ou de file est interdit) et fonctions Enterprise (audit, RBAC, tiered storage, rééquilibrage continu) sous licence commerciale. — même protocole côté client et un seul binaire sans JVM, mais licence BSL et fonctions d'exploitation (audit, RBAC, tiered storage, rééquilibrage continu) réservées à l'édition payante.
+- [[Redpanda]] — Broker compatible avec le protocole Kafka, en un seul binaire C++ sans JVM ni ZooKeeper ; dépôt public archivé en novembre 2026, versions suivantes sous licence propriétaire : gratuit jusqu'à 50 cœurs par organisation, interdit de l'offrir comme service de streaming ou de file, fonctions Enterprise (audit, RBAC, tiered storage, rééquilibrage continu) payantes. — même protocole côté client et un seul binaire sans JVM, mais licence BSL et fonctions d'exploitation (audit, RBAC, tiered storage, rééquilibrage continu) réservées à l'édition payante.
 - [[RabbitMQ]] — Broker de messages à routage riche (exchanges, files, quorum queues Raft, streams en journal), AMQP 0-9-1 et 1.0 natifs, MQTT et STOMP par plugins ; MPL-2.0, copyright Broadcom, support communautaire limité à la dernière série. — ses streams offrent un journal rejouable, mais son point fort reste la file avec routage, priorités et acquittements ; la doc de RabbitMQ renvoie elle-même vers Kafka pour la compaction de log, le stockage hiérarchisé et l'écosystème Flink.
 - [[NATS]] — Serveur de messagerie en un seul binaire Go : pub/sub et requête/réponse en mémoire (Core NATS), persistance avec rejeu, key-value et object store (JetStream), MQTT 3.1.1 natif ; serveur Apache-2.0 sous la CNCF. — JetStream apporte persistance et rejeu dans un binaire unique, sans Kafka Connect ni Kafka Streams.
 
