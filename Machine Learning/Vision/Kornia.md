@@ -41,7 +41,7 @@ est tenseur BCHW en float normalisé, sans NumPy ni PIL au milieu.
 | Prendre si | Écarter si |
 |---|---|
 | Faire l'augmentation sur GPU pour décharger le `DataLoader` quand l'I/O est le goulot | Le gain GPU n'est réel que si l'augmentation est bien le goulot **et** que le batch est assez gros |
-| Opérations de vision **dans le graphe** : STN, perte photométrique ou géométrique, transformations apprenables, auto-supervision | Augmentation CPU la plus rapide, avec boîtes et masques → [[albumentations]] |
+| Opérations de vision **dans le graphe** : STN, perte photométrique ou géométrique, transformations apprenables, auto-supervision | Augmentation CPU avec boîtes et masques → [[torchvision]] ([[albumentations]] est archivé) |
 | Vision géométrique différentiable — homographie, épipolaire, profondeur, calibration — intégrée à l'entraînement | Transformations standard sans besoin de différentiabilité → `transforms.v2` de [[torchvision]] |
 | | Vision classique hors PyTorch, ou temps réel CPU → [[OpenCV]] |
 
@@ -57,7 +57,7 @@ est tenseur BCHW en float normalisé, sans NumPy ni PIL au milieu.
 
 ### Alternatives
 
-- [[albumentations]] — Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; le standard de l'augmentation CPU dans les pipelines vision.
+- [[albumentations]] — Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; dépôt MIT archivé, la suite est AlbumentationsX (AGPL-3.0 ou licence commerciale).
 - [[torchvision]] — Bibliothèque vision officielle de PyTorch — datasets, modèles pré-entraînés (backbones CNN et ViT) et transformations d'images (transforms.v2) intégrés au tenseur ; le point de départ d'un projet vision PyTorch.
 - [[OpenCV]] — Bibliothèque de vision par ordinateur classique de référence — traitement d'images, géométrie, calibration, détection de features et vidéo, cœur C++ optimisé exposé en Python ; le couteau suisse de la CV hors deep learning.
 

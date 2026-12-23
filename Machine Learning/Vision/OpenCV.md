@@ -61,7 +61,7 @@ sont à convertir avant de passer à un modèle entraîné en RGB.
 
 ### Compléments
 
-- [[albumentations]] — Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; le standard de l'augmentation CPU dans les pipelines vision. — bâtit son augmentation au-dessus d'OpenCV
+- [[albumentations]] — Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; dépôt MIT archivé, la suite est AlbumentationsX (AGPL-3.0 ou licence commerciale). — bâtit son augmentation au-dessus d'OpenCV
 - [[supervision]] — Boîte à outils CV model-agnostic de Roboflow — API Detections unifiée, annotateurs, suivi (ByteTrack), zones et comptage qui se branchent sur n'importe quel modèle (YOLO, Detectron2, SAM, Transformers) ; la colle entre un détecteur et une application. — s'appuie sur OpenCV pour le rendu des annotations
 
 ## Ressources

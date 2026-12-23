@@ -40,7 +40,7 @@ transfert d'apprentissage et du chargement d'images en PyTorch.
 | Prendre si | Écarter si |
 |---|---|
 | Charger un backbone pré-entraîné ImageNet, CNN ou ViT, pour du transfert sans dépendance supplémentaire | Catalogue de backbones beaucoup plus large et poids SOTA → [[timm]] |
-| Pipelines d'augmentation standard — flip, crop, RandAugment, Mixup/CutMix — via `transforms.v2` | Augmentation CPU plus rapide et plus riche pour la détection et la segmentation → [[albumentations]] |
+| Pipelines d'augmentation standard — flip, crop, RandAugment, Mixup/CutMix — via `transforms.v2` | Catalogue d'augmentation CPU plus large pour la détection et la segmentation : c'était [[albumentations]], archivé ; sa suite AlbumentationsX est en AGPL-3.0 ou commerciale |
 | Tâches clés en main : classification, détection et segmentation (Faster/Mask R-CNN, RetinaNet, DeepLab) | Augmentations différentiables sur GPU, dans le graphe d'autograd → [[Kornia]] |
 | Décodage d'images et de vidéos, et `datasets` publics pour prototyper vite | Vision classique hors deep learning — calibration, features, vidéo → [[OpenCV]] |
 
@@ -57,7 +57,7 @@ transfert d'apprentissage et du chargement d'images en PyTorch.
 ### Alternatives
 
 - [[timm]] — La plus grande collection de backbones vision pour PyTorch — ResNet, EfficientNet, ConvNeXt, ViT, Swin… avec poids pré-entraînés et API create_model unifiée ; la référence du transfert d'apprentissage en vision.
-- [[albumentations]] — Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; le standard de l'augmentation CPU dans les pipelines vision.
+- [[albumentations]] — Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; dépôt MIT archivé, la suite est AlbumentationsX (AGPL-3.0 ou licence commerciale).
 - [[Kornia]] — Bibliothèque de vision par ordinateur différentiable pour PyTorch — opérations classiques (filtres, géométrie) et augmentations rendues différentiables sur GPU, intégrables dans le graphe d'autograd ; la CV qui se branche dans l'entraînement.
 
 ## Ressources
