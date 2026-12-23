@@ -82,3 +82,9 @@ Version **v1.0.0-rc1** du 2026-09-29, candidate de publication annoncée comme u
 - [[Chunking strategies]] — la notion : le découpage que ses modèles de chunking mettent en œuvre
 - [[Hybrid retrieval]] — la notion : la recherche hybride qu'il active
 - [[RAG & retrieval]] — le hub du dossier
+
+## Retours
+
+- 2026-11-11 — synthèses « Wiki » et « PageIndex » en échec avec un petit modèle local (`gemma4:e4b`), « LLM response is not parseable JSON », document à 0 passage : choisir un autre type de synthèse (« Graph », « Tree » et « Timeline » passent) ou un modèle plus grand. (projet RAGFlow-Test-Bench)
+- 2026-11-11 — mode « Agentic » irrégulier, environ 32 000 jetons d'entrée par question contre 1 524 en « Naive », et parfois aucune recherche lancée : rester en « Naive » par défaut avec un petit modèle. (projet RAGFlow-Test-Bench)
+- 2026-11-13 — appel à un service Docling voisin refusé, « URL resolves to a non-public address » : `ALLOW_ANY_HOST=1`, à remettre à 0 ensuite car le réglage lève la protection réseau pour toutes les adresses. (projet RAGFlow-Test-Bench)
