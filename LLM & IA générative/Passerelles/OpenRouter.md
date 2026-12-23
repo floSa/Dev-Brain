@@ -47,7 +47,7 @@ l'API unique.
 | Tester et comparer rapidement beaucoup de modèles sans ouvrir un compte chez chaque fournisseur | Exigence de self-host ou de souveraineté : les données transitent par un tiers, dont la politique de rétention et l'éligibilité réglementaire sont à vérifier → [[LiteLLM]] en proxy auto-hébergé |
 | Vouloir une seule facture et une seule clé pour un parc hétérogène, sans héberger de passerelle | Contrôle fin voulu — clés virtuelles internes, garde-fous maison, logs chez soi → [[LiteLLM]] |
 | Avoir besoin de fallbacks et de bascule de modèle sans coder la logique de routage | Composer des chaînes, du RAG ou des agents : OpenRouter n'orchestre pas → [[LangChain]], [[LlamaIndex]] |
-| Projet perso, prototype ou agent : friction minimale pour accéder aux derniers modèles | Servir un modèle sur GPU → [[vLLM]], [[TGI]] |
+| Projet perso, prototype ou agent : friction minimale pour accéder aux derniers modèles | Servir un modèle sur GPU → [[vLLM]], [[SGLang]] |
 | | Point de dépendance externe : une panne d'OpenRouter coupe l'accès à tous les modèles — les fallbacks jouent entre fournisseurs, pas si la passerelle elle-même tombe |
 
 ## Mise en œuvre

@@ -45,7 +45,7 @@ vision, streaming, JSON), qui se testent un par un.
 |---|---|
 | Découpler le code applicatif du fournisseur : basculer OpenAI, Anthropic ou local sans réécrire les appels | Composer des chaînes, du RAG ou des agents : LiteLLM n'orchestre pas → [[LangChain]], [[LlamaIndex]], [[Haystack]], qui l'appellent en dessous |
 | Centraliser l'accès LLM d'une équipe derrière un proxy : quotas, clés virtuelles, suivi des coûts, journalisation | Un seul fournisseur, sans routage ni centralisation : son SDK natif suffit |
-| Fiabilité : fallbacks automatiques, retries et load-balancing entre modèles et déploiements | Servir un modèle sur GPU : ce n'est pas un moteur d'inférence → [[vLLM]], [[TGI]] |
+| Fiabilité : fallbacks automatiques, retries et load-balancing entre modèles et déploiements | Servir un modèle sur GPU : ce n'est pas un moteur d'inférence → [[vLLM]], [[SGLang]] |
 | Exposer un endpoint OpenAI-compatible unique devant un parc hétérogène, cloud et local mêlés | Le proxy devient un point de défaillance unique s'il n'est pas rendu redondant, ajoute un léger surcoût de latence, et peut retarder le support d'une nouveauté fournisseur |
 
 ## Mise en œuvre
