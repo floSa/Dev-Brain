@@ -42,7 +42,7 @@ transformé. Créé par Willem Pienaar, Tecton en étant le principal contribute
 
 | Prendre si | Écarter si |
 |---|---|
-| Servir les **mêmes features** à l'entraînement et à l'inférence sans divergence | Feast **ne calcule pas** les features : la transformation reste à la charge de pipelines en amont → [[Featuretools]], ou des requêtes SQL |
+| Servir les **mêmes features** à l'entraînement et à l'inférence sans divergence | Feast **ne calcule pas** les features : la transformation reste à la charge de pipelines en amont : requêtes SQL ou DataFrame, [[tsfresh]] sur des séries |
 | Inférence temps réel nécessitant des features pré-calculées à faible latence | La **matérialisation online** doit être ordonnancée et surveillée : la fraîcheur des features est à la charge de l'équipe |
 | Réutiliser et partager des définitions de features entre modèles et équipes, via le registry | Volume et équipe modestes : l'infra online + offline ajoute une complexité opérationnelle non amortie |
 | Génération de jeux d'entraînement **point-in-time correct**, pour éviter la fuite temporelle | La cohérence offline/online est **visée**, pas garantie : elle dépend des stores choisis et de leur configuration |
@@ -71,6 +71,6 @@ transformé. Créé par Willem Pienaar, Tecton en étant le principal contribute
 ## Voir aussi
 
 - [[Feature store — concept]] — la notion qu'il implémente : online/offline, point-in-time correctness, train/serve skew
-- [[Featuretools]] — l'étage amont : générer les features que Feast se contente de stocker et servir
+- [[Featuretools]] — l'étage amont, aujourd'hui archivé : générer les features que Feast se contente de stocker et servir
 - [[Redis]] · [[Postgres]] — les stores usuels, online et offline/registry
 - [[BentoML]] · [[KServe]] — l'inférence qu'il alimente en features

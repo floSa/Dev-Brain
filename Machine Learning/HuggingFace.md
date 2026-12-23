@@ -45,7 +45,7 @@ déprécié ou retiré des versions récentes.
 | Partir d'un modèle pré-entraîné plutôt que d'entraîner de zéro : NLP, vision, audio, multimodal | **Licences hétérogènes** des modèles et datasets du Hub : « open weights » n'est pas usage commercial libre, chaque poids est à vérifier |
 | Fine-tuner sur ses données : `Trainer` et `PEFT` (LoRA, QLoRA) pour ajuster à moindre coût | `trust_remote_code=True` **exécute du code arbitraire** depuis le Hub — à n'activer que pour des sources de confiance |
 | Charger ou streamer des jeux publics et privés sans réécrire de loaders | Compter sur un backend **TensorFlow ou JAX** pour `transformers` : le recentrage PyTorch a déprécié le reste → [[PyTorch]] |
-| Publier un modèle sur le Hub, démos via Spaces ([[Gradio]]), servir via TGI ou endpoints | **Poids volumineux** : le cache `~/.cache/huggingface` gonfle vite, et la reproductibilité impose d'épingler `revision=` |
+| Publier un modèle sur le Hub, démos via Spaces ([[Gradio]]), servir via [[vLLM]] ou endpoints | **Poids volumineux** : le cache `~/.cache/huggingface` gonfle vite, et la reproductibilité impose d'épingler `revision=` |
 | | Définir et entraîner une architecture **sur mesure** de zéro → [[PyTorch]] ou [[JAX]] directement |
 | | Problème **tabulaire** : aucun transformeur à y appliquer → [[XGBoost]], [[LightGBM]], [[Scikit-Learn]] |
 
