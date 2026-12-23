@@ -29,7 +29,7 @@ tags: [computer-vision, cnn, vit, object-detection, segmentation, image-classifi
 - De la détection ou de la segmentation à faire tourner vite, entraînement et export compris → [[Détection d'objets]] ; les détecteurs comme YOLO sont des modèles, sans fiche ici, et leur licence (AGPL pour Ultralytics) se vérifie avant tout usage fermé.
 - Des implémentations de référence à étendre pour de la recherche → [[Detectron2]].
 - Pré-segmenter sans classe, ou accélérer une campagne d'annotation → [[Segment Anything (SAM)]].
-- Augmenter des images avec leurs boîtes et leurs masques → [[albumentations]].
+- Augmenter des images avec leurs boîtes et leurs masques → [[torchvision]] (`transforms.v2`), ou [[Kornia]] sur GPU ; [[albumentations]] est archivé.
 - Rendre des opérations de vision différentiables et les mettre dans le graphe d'autograd → [[Kornia]].
 - Du traitement d'image classique — géométrie, calibration, filtres, lecture vidéo → [[OpenCV]], sans modèle appris.
 - Brancher annotateurs, zones et suivi sur un modèle déjà choisi → [[supervision]]. Cf. [[Comparatif - Détection & segmentation]].
@@ -56,7 +56,7 @@ tags: [computer-vision, cnn, vit, object-detection, segmentation, image-classifi
 - [[Vision Transformers (ViT)]] — domaines : ml-eng, ai-eng
 
 ### Briques
-- [[albumentations]] — Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; le standard de l'augmentation CPU dans les pipelines vision.
+- [[albumentations]] — Bibliothèque d'augmentation d'images rapide — 70+ transformations gérant nativement boîtes, masques et keypoints (détection, segmentation), au-dessus d'OpenCV ; dépôt MIT archivé, la suite est AlbumentationsX (AGPL-3.0 ou licence commerciale).
 - [[Detectron2]] — Plateforme de détection et segmentation de Meta AI (FAIR) sur PyTorch — implémentations de référence Faster/Mask R-CNN, RetinaNet, panoptique, modulaires et étendables via un model zoo ; la base recherche quand on veut customiser l'architecture.
 - [[Kornia]] — Bibliothèque de vision par ordinateur différentiable pour PyTorch — opérations classiques (filtres, géométrie) et augmentations rendues différentiables sur GPU, intégrables dans le graphe d'autograd ; la CV qui se branche dans l'entraînement.
 - [[OpenCV]] — Bibliothèque de vision par ordinateur classique de référence — traitement d'images, géométrie, calibration, détection de features et vidéo, cœur C++ optimisé exposé en Python ; le couteau suisse de la CV hors deep learning.
