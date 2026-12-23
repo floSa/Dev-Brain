@@ -22,7 +22,7 @@ url_repo: https://github.com/amazon-science/patchcore-inspection
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | amont ancien · 2023-03-06 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

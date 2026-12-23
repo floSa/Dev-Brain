@@ -22,7 +22,7 @@ url_repo: https://github.com/facebookresearch/Kats
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | amont ancien · 2022-03-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

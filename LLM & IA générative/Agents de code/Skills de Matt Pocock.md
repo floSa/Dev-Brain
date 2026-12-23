@@ -22,7 +22,7 @@ url_repo: https://github.com/mattpocock/skills
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension Markdown | open-source | dans le moteur hôte, rien à héberger | — | amont non sondé |
+| Extension Markdown | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-10-29 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

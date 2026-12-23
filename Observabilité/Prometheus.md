@@ -24,7 +24,7 @@ url_repo: https://github.com/prometheus/prometheus
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-11 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

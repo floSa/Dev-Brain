@@ -22,7 +22,7 @@ url_repo: https://github.com/zensical/zensical
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Rust | open-source | en ligne de commande, rien à héberger | beta | amont non sondé |
+| CLI Rust | open-source | en ligne de commande, rien à héberger | beta | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/mongodb/mongo
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | source-available | self-hébergé ou managé · distribué | production | à jour · 2026-08-11 |
+| Plateforme C++ | source-available | self-hébergé ou managé · distribué | production | à jour · 2026-12-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

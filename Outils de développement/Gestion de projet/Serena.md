@@ -25,7 +25,7 @@ url_repo: https://github.com/oraios/serena
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Python | open-source | self-hébergé · mono-nœud | production | à jour · 2026-10-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

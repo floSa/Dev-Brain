@@ -22,7 +22,7 @@ url_repo: https://github.com/sqlite/sqlite
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-12 |
+| Librairie C | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-07 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

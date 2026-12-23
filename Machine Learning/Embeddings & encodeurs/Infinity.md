@@ -24,7 +24,7 @@ url_repo: https://github.com/michaelfeil/infinity
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Python | open-source | self-hébergé · mono-nœud | production | à jour · 2026-11-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

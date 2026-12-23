@@ -24,7 +24,7 @@ url_repo: https://github.com/Helicone/helicone
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme TypeScript | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-08-31 |
+| Plateforme TypeScript | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-10-10 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

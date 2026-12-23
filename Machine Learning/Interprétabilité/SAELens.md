@@ -22,7 +22,7 @@ url_repo: https://github.com/jbloomAus/SAELens
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-30 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

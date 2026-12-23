@@ -23,7 +23,7 @@ url_repo: https://github.com/penpot/penpot
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Clojure, JavaScript | open-source | Web (self-host Docker) | — | à jour · 2026-08-27 |
+| Application Clojure, JavaScript | open-source | Web (self-host Docker) | — | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

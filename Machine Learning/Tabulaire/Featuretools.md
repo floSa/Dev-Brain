@@ -22,7 +22,7 @@ url_repo: https://github.com/alteryx/featuretools
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | amont ancien · 2024-05-14 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | dépôt archivé · 2026-12-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

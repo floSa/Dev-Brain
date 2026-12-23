@@ -22,7 +22,7 @@ url_repo: https://github.com/explodinggradients/ragas
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-01-13 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

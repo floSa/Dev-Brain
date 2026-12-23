@@ -22,7 +22,7 @@ url_repo: https://github.com/rushter/selectolax
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-15 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

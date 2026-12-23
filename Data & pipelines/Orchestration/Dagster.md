@@ -24,7 +24,7 @@ url_repo: https://github.com/dagster-io/dagster
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-09-03 |
+| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

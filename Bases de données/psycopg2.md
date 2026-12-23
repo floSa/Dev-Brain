@@ -22,7 +22,7 @@ url_repo: https://github.com/psycopg/psycopg2
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C/Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-04-21 |
+| Librairie C/Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

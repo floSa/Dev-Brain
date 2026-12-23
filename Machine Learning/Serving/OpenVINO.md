@@ -22,7 +22,7 @@ url_repo: https://github.com/openvinotoolkit/openvino
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

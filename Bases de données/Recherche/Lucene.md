@@ -22,7 +22,7 @@ url_repo: https://github.com/apache/lucene
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Java | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie Java | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

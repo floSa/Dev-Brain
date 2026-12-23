@@ -24,7 +24,7 @@ url_repo: https://github.com/getmaxun/maxun
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application TypeScript | open-source | self-hébergé ou managé · mono-nœud | beta | à jour · 2026-08-25 |
+| Application TypeScript | open-source | self-hébergé ou managé · mono-nœud | beta | à jour · 2026-12-13 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

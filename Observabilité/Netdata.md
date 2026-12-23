@@ -24,7 +24,7 @@ url_repo: https://github.com/netdata/netdata
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Go, C, Rust | open-core | self-hébergé ou managé · distribué | production | amont non sondé |
+| Application Go, C, Rust | open-core | self-hébergé ou managé · distribué | production | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

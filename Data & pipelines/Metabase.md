@@ -23,7 +23,7 @@ url_repo: https://github.com/metabase/metabase
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Clojure | open-core | self-hébergé ou managé | production | amont non sondé |
+| Application Clojure | open-core | self-hébergé ou managé | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/ggml-org/llama.cpp
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C/C++ | open-source | self-hébergé · mono-nœud | production | à jour · 2026-09-08 |
+| Plateforme C/C++ | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

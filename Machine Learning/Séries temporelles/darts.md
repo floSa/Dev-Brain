@@ -22,7 +22,7 @@ url_repo: https://github.com/unit8co/darts
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-04 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

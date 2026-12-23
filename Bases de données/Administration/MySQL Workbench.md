@@ -23,7 +23,7 @@ url_repo: https://github.com/mysql/mysql-workbench
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application C++ | open-source | Windows, macOS, Linux | — | à jour · 2026-04-02 |
+| Application C++ | open-source | Windows, macOS, Linux | — | dépôt archivé · 2026-12-05 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

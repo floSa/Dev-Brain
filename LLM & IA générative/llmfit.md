@@ -23,7 +23,7 @@ url_repo: https://github.com/AlexsJones/llmfit
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Rust | open-source | en ligne de commande, rien à héberger | — | à jour · 2026-09-03 |
+| CLI Rust | open-source | en ligne de commande, rien à héberger | — | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

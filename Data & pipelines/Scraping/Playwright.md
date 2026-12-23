@@ -22,7 +22,7 @@ url_repo: https://github.com/microsoft/playwright-python
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-31 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

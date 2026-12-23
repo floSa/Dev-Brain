@@ -24,7 +24,7 @@ url_repo: https://github.com/mysql/mysql-server
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C/C++ | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-07-28 |
+| Plateforme C/C++ | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-11-24 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

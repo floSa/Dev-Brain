@@ -24,7 +24,7 @@ url_repo: https://github.com/windmill-labs/windmill
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Rust | open-core | self-hébergé ou managé · distribué | production | à jour · 2026-09-07 |
+| Plateforme Rust | open-core | self-hébergé ou managé · distribué | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

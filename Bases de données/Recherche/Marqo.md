@@ -24,7 +24,7 @@ url_repo: https://github.com/marqo-ai/marqo
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python/Java | open-source | self-hébergé ou managé · mono-nœud | deprecated | à jour · 2026-04-07 |
+| Plateforme Python/Java | open-source | self-hébergé ou managé · mono-nœud | deprecated | dépôt archivé · 2026-11-26 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

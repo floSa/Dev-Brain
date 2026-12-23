@@ -24,7 +24,7 @@ url_repo: https://github.com/plantuml/plantuml
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Java | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI Java | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

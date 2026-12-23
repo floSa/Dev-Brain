@@ -23,7 +23,7 @@ url_repo: https://github.com/Kilo-Org/kilocode
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension TypeScript | open-source | dans le moteur hôte, rien à héberger | — | amont non sondé |
+| Extension TypeScript | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

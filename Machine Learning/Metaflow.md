@@ -24,7 +24,7 @@ url_repo: https://github.com/Netflix/metaflow
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-09-02 |
+| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-11-06 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/quarto-dev/quarto-cli
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-09-03 |
+| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

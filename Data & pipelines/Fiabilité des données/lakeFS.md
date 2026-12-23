@@ -24,7 +24,7 @@ url_repo: https://github.com/treeverse/lakeFS
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | source-available | self-hébergé ou managé · distribué | production | amont non sondé |
+| Plateforme Go | source-available | self-hébergé ou managé · distribué | production | à jour · 2026-12-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

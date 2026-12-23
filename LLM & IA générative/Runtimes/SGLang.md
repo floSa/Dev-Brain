@@ -24,7 +24,7 @@ url_repo: https://github.com/sgl-project/sglang
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé · distribué | production | à jour · 2026-09-05 |
+| Plateforme Python | open-source | self-hébergé · distribué | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/wandb/wandb
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | propriétaire | self-hébergé ou managé · distribué | production | à jour · 2026-08-26 |
+| Plateforme Python | propriétaire | self-hébergé ou managé · distribué | production | à jour · 2026-12-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

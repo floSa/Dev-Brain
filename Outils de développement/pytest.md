@@ -22,7 +22,7 @@ url_repo: https://github.com/pytest-dev/pytest
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-06-19 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-30 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

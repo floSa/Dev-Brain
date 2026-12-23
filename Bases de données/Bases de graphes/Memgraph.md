@@ -24,7 +24,7 @@ url_repo: https://github.com/memgraph/memgraph
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | source-available | self-hébergé ou managé · mono-nœud | production | amont non sondé |
+| Plateforme C++ | source-available | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -23,7 +23,7 @@ url_repo: https://github.com/pgadmin-org/pgadmin4
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Python | open-source | Windows, macOS, Linux, web (Docker) | — | à jour · 2026-07-31 |
+| Application Python | open-source | Windows, macOS, Linux, web (Docker) | — | à jour · 2026-12-10 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

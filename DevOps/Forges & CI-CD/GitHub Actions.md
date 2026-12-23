@@ -24,7 +24,7 @@ url_repo: https://github.com/actions/runner
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| SaaS | propriétaire | self-hébergé ou managé · serverless | production | amont non sondé |
+| SaaS | propriétaire | self-hébergé ou managé · serverless | production | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

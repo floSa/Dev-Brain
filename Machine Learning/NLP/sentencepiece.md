@@ -22,7 +22,7 @@ url_repo: https://github.com/google/sentencepiece
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++/Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-12 |
+| Librairie C++/Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-05 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

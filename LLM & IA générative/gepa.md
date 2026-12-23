@@ -22,7 +22,7 @@ url_repo: https://github.com/gepa-ai/gepa
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-07-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

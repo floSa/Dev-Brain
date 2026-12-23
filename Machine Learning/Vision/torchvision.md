@@ -22,7 +22,7 @@ url_repo: https://github.com/pytorch/vision
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python/C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-02 |
+| Librairie Python/C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-28 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

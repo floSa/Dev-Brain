@@ -22,7 +22,7 @@ url_repo: https://github.com/lk-geimfari/mimesis
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-16 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

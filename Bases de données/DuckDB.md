@@ -22,7 +22,7 @@ url_repo: https://github.com/duckdb/duckdb
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-22 |
+| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-20 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

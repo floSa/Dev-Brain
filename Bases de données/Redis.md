@@ -24,7 +24,7 @@ url_repo: https://github.com/redis/redis
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-08-17 |
+| Plateforme C | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

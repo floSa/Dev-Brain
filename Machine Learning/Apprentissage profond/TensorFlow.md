@@ -22,7 +22,7 @@ url_repo: https://github.com/tensorflow/tensorflow
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++/Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-03-06 |
+| Librairie C++/Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

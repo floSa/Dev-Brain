@@ -24,7 +24,7 @@ url_repo: https://github.com/clearml/clearml
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-08-19 |
+| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-13 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

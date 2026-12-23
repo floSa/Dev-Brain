@@ -22,7 +22,7 @@ url_repo: https://github.com/astral-sh/uv
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Rust | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-09-04 |
+| CLI Rust | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -23,7 +23,7 @@ url_repo: https://github.com/mermaid-js/mermaid
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension JavaScript | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-08-25 |
+| Extension JavaScript | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

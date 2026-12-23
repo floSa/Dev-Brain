@@ -22,7 +22,7 @@ url_repo: https://github.com/sdv-dev/SDV
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | source-available | en bibliothèque, rien à héberger | production | à jour · 2026-09-04 |
+| Librairie Python | source-available | en bibliothèque, rien à héberger | production | à jour · 2026-11-12 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

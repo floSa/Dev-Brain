@@ -22,7 +22,7 @@ url_repo: https://github.com/ndif-team/nnsight
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-05-05 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-11-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

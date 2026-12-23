@@ -22,7 +22,7 @@ url_repo: https://github.com/python/mypy
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Python | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI Python | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

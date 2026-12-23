@@ -22,7 +22,7 @@ url_repo: https://github.com/ccusage/ccusage
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Rust | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI Rust | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-20 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

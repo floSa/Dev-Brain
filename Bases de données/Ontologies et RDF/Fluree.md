@@ -24,7 +24,7 @@ url_repo: https://github.com/fluree/db
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Rust | source-available | self-hébergé ou managé · distribué | beta | amont non sondé |
+| Plateforme Rust | source-available | self-hébergé ou managé · distribué | beta | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

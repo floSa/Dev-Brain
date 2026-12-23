@@ -22,7 +22,7 @@ url_repo: https://github.com/sfu-db/connector-x
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Rust | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie Rust | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

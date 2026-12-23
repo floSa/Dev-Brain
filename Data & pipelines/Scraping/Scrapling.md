@@ -22,7 +22,7 @@ url_repo: https://github.com/D4Vinci/Scrapling
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-08-23 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

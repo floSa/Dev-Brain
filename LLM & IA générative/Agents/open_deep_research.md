@@ -24,7 +24,7 @@ url_repo: https://github.com/langchain-ai/open_deep_research
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Python | open-source | self-hébergé ou managé | deprecated | amont non sondé |
+| Application Python | open-source | self-hébergé ou managé | deprecated | dépôt archivé · 2026-08-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

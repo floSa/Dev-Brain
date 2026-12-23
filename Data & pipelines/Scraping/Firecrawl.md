@@ -24,7 +24,7 @@ url_repo: https://github.com/firecrawl/firecrawl
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme TypeScript | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-09-08 |
+| Plateforme TypeScript | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

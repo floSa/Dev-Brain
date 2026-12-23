@@ -23,7 +23,7 @@ url_repo: https://github.com/usebruno/bruno
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application JavaScript (Electron) | open-source | Windows, macOS, Linux | — | à jour · 2026-08-20 |
+| Application JavaScript (Electron) | open-source | Windows, macOS, Linux | — | à jour · 2026-11-24 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

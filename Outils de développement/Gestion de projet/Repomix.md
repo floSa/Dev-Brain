@@ -23,7 +23,7 @@ url_repo: https://github.com/yamadashy/repomix
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-11-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

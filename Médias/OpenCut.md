@@ -23,7 +23,7 @@ url_repo: https://github.com/OpenCut-app/OpenCut
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application TypeScript, Rust | open-source | Navigateur (aujourd'hui) ; desktop et mobile annoncés, non livrés | — | à jour · 2026-05-18 |
+| Application TypeScript, Rust | open-source | Navigateur (aujourd'hui) ; desktop et mobile annoncés, non livrés | — | à jour · 2026-09-24 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

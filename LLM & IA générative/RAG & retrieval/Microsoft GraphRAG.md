@@ -21,7 +21,7 @@ url_repo: https://github.com/microsoft/graphrag
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-10-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/pola-rs/polars
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Rust | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-02 |
+| Librairie Rust | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-01 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/matplotlib/matplotlib
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python / C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-18 |
+| Librairie Python / C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-11 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -25,7 +25,7 @@ url_repo: https://github.com/apache/devlake
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · mono-nœud | beta | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · mono-nœud | beta | à jour · 2026-11-30 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

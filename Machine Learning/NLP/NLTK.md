@@ -22,7 +22,7 @@ url_repo: https://github.com/nltk/nltk
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-13 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

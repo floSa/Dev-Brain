@@ -24,7 +24,7 @@ url_repo: https://github.com/daytonaio/daytona
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| SaaS | source-available | managé · serverless | production | à jour · 2026-06-25 |
+| SaaS | source-available | managé · serverless | production | dépôt archivé · 2026-10-03 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

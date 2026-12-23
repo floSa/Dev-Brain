@@ -23,7 +23,7 @@ url_repo: https://github.com/apache/maka
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application TypeScript | open-source | macOS (Apple Silicon), Windows (preview) | — | à jour · 2026-09-06 |
+| Application TypeScript | open-source | macOS (Apple Silicon), Windows (preview) | — | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

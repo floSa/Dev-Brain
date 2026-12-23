@@ -24,7 +24,7 @@ url_repo: https://github.com/activepieces/activepieces
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme TypeScript | open-core | self-hébergé ou managé · mono-nœud | production | à jour · 2026-09-07 |
+| Plateforme TypeScript | open-core | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

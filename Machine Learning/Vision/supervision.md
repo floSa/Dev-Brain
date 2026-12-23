@@ -22,7 +22,7 @@ url_repo: https://github.com/roboflow/supervision
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-04 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

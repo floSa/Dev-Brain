@@ -23,7 +23,7 @@ url_repo: https://github.com/public-apis/public-apis
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Annuaire | open-source | rien à exécuter | — | à jour · 2026-09-05 |
+| Annuaire | open-source | rien à exécuter | — | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

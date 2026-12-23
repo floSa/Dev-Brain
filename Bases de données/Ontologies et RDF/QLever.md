@@ -24,7 +24,7 @@ url_repo: https://github.com/ad-freiburg/qlever
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | open-source | self-hébergé · mono-nœud | beta | amont non sondé |
+| Plateforme C++ | open-source | self-hébergé · mono-nœud | beta | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

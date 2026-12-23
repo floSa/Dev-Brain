@@ -22,7 +22,7 @@ url_repo: https://github.com/albumentations-team/albumentations
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | dépôt archivé · 2025-07-10 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | dépôt archivé · 2026-12-07 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

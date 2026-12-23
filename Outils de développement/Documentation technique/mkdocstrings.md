@@ -22,7 +22,7 @@ url_repo: https://github.com/mkdocstrings/mkdocstrings
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension Python | open-source | dans le moteur hôte, rien à héberger | production | amont non sondé |
+| Extension Python | open-source | dans le moteur hôte, rien à héberger | production | à jour · 2026-10-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

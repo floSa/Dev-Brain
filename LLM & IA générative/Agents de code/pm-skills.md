@@ -22,7 +22,7 @@ url_repo: https://github.com/phuryn/pm-skills
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension Markdown | open-source | dans le moteur hôte, rien à héberger | — | amont non sondé |
+| Extension Markdown | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-11-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

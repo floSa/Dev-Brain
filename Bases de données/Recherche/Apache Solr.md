@@ -24,7 +24,7 @@ url_repo: https://github.com/apache/solr
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Java | open-source | self-hébergé · distribué | production | à jour · 2026-10-27 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

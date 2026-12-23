@@ -24,7 +24,7 @@ url_repo: https://github.com/ceph/ceph
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | open-source | self-hébergé · distribué | production | à jour · 2026-08-18 |
+| Plateforme C++ | open-source | self-hébergé · distribué | production | à jour · 2026-12-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -23,7 +23,7 @@ url_repo: https://github.com/HeidiSQL/HeidiSQL
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Delphi | open-source | Windows (Linux/macOS via Wine) | — | à jour · 2026-08-03 |
+| Application Delphi | open-source | Windows (Linux/macOS via Wine) | — | à jour · 2026-12-05 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

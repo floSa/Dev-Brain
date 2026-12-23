@@ -23,7 +23,7 @@ url_repo: https://github.com/cline/cline
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension TypeScript | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-09-03 |
+| Extension TypeScript | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

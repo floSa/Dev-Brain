@@ -26,7 +26,7 @@ url_repo: https://github.com/AsyncFuncAI/deepwiki-open
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Python | open-source | self-hébergé · mono-nœud | beta | amont non sondé |
+| Application Python | open-source | self-hébergé · mono-nœud | beta | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

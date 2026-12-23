@@ -22,7 +22,7 @@ url_repo: https://github.com/MervinPraison/PraisonAI
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python, JavaScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-05 |
+| Librairie Python, JavaScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

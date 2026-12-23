@@ -24,7 +24,7 @@ url_repo: https://github.com/open-metadata/OpenMetadata
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-core | self-hébergé ou managé · distribué | production | amont non sondé |
+| Plateforme Java | open-core | self-hébergé ou managé · distribué | production | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

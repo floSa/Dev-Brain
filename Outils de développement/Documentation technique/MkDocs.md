@@ -22,7 +22,7 @@ url_repo: https://github.com/mkdocs/mkdocs
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Python | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI Python | open-source | en ligne de commande, rien à héberger | production | amont ancien · 2024-08-30 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

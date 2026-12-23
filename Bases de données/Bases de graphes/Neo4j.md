@@ -24,7 +24,7 @@ url_repo: https://github.com/neo4j/neo4j
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-core | self-hébergé ou managé · mono-nœud | production | amont non sondé |
+| Plateforme Java | open-core | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

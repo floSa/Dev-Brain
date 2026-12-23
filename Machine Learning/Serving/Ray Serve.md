@@ -24,7 +24,7 @@ url_repo: https://github.com/ray-project/ray
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-08-23 |
+| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-05 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

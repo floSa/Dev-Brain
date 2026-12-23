@@ -23,7 +23,7 @@ url_repo: https://github.com/cvat-ai/cvat
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Python | open-core | self-hébergé ou managé | production | amont non sondé |
+| Application Python | open-core | self-hébergé ou managé | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

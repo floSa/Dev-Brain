@@ -23,7 +23,7 @@ url_repo: https://github.com/langchain-ai/deepagents
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

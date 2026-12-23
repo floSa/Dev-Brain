@@ -23,7 +23,7 @@ url_repo: https://github.com/QwenLM/qwen-code
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI TypeScript | open-source | en ligne de commande, rien à héberger | — | amont non sondé |
+| CLI TypeScript | open-source | en ligne de commande, rien à héberger | — | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

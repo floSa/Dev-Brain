@@ -22,7 +22,7 @@ url_repo: https://github.com/microsoft/onnxruntime
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-03 |
+| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

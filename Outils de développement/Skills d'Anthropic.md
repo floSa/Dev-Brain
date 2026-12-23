@@ -20,7 +20,7 @@ url_repo: https://github.com/anthropics/skills
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Annuaire | — | rien à exécuter | — | amont non sondé |
+| Annuaire | — | rien à exécuter | — | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

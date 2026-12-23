@@ -22,7 +22,7 @@ url_repo: https://github.com/FOR-sight-ai/interpreto
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | à jour · 2026-06-23 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | à jour · 2026-11-20 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

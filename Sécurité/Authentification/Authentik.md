@@ -24,7 +24,7 @@ url_repo: https://github.com/goauthentik/authentik
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-core | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Python | open-core | self-hébergé · distribué | production | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

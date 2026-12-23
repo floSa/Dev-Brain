@@ -22,7 +22,7 @@ url_repo: https://github.com/opentofu/opentofu
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Go | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI Go | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

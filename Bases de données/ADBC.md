@@ -22,7 +22,7 @@ url_repo: https://github.com/apache/arrow-adbc
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Spécification C / Go / Java | open-source | rien à exécuter | production | à jour · 2026-07-28 |
+| Spécification C / Go / Java | open-source | rien à exécuter | production | à jour · 2026-10-26 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

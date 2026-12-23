@@ -22,7 +22,7 @@ url_repo: https://github.com/promptfoo/promptfoo
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-08-28 |
+| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-13 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

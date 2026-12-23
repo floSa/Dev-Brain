@@ -21,7 +21,7 @@ url_repo: https://github.com/datalab-to/indra
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | source-available | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python | source-available | en bibliothèque, rien à héberger | beta | à jour · 2026-12-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

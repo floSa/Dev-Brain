@@ -22,7 +22,7 @@ url_repo: https://github.com/openai/openai-agents-python
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python, TypeScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-19 |
+| Librairie Python, TypeScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

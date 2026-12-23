@@ -24,7 +24,7 @@ url_repo: https://github.com/vespa-engine/vespa
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java/C++ | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-09-07 |
+| Plateforme Java/C++ | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -21,7 +21,7 @@ url_repo: https://github.com/agentsmd/agents.md
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Spécification | open-source | rien à exécuter | — | amont non sondé |
+| Spécification | open-source | rien à exécuter | — | à jour · 2026-09-10 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

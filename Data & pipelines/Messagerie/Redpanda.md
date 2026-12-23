@@ -24,7 +24,7 @@ url_repo: https://github.com/redpanda-data/redpanda
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | source-available | self-hébergé ou managé · distribué | production | amont non sondé |
+| Plateforme C++ | source-available | self-hébergé ou managé · distribué | production | dépôt archivé · 2026-11-12 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

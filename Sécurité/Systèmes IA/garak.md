@@ -22,7 +22,7 @@ url_repo: https://github.com/NVIDIA/garak
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Python | open-source | en ligne de commande, rien à héberger | beta | amont non sondé |
+| CLI Python | open-source | en ligne de commande, rien à héberger | beta | à jour · 2026-12-04 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

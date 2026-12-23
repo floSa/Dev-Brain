@@ -24,7 +24,7 @@ url_repo: https://github.com/ClickHouse/ClickHouse
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-09-06 |
+| Plateforme C++ | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

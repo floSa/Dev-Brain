@@ -24,7 +24,7 @@ url_repo: https://github.com/debezium/debezium
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Java | open-source | self-hébergé · distribué | production | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

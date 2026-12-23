@@ -23,7 +23,7 @@ url_repo: https://github.com/ayghri/i-have-adhd
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension Markdown | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-09-01 |
+| Extension Markdown | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-12-06 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

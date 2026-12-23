@@ -23,7 +23,7 @@ url_repo:
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| SaaS | propriétaire | managé · serverless | production | amont non sondé |
+| SaaS | propriétaire | managé · serverless | production | aucun amont fiché |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

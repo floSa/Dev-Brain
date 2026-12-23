@@ -24,7 +24,7 @@ url_repo: https://github.com/rustfs/rustfs
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Rust | open-source | self-hébergé · distribué | beta | amont non sondé |
+| Plateforme Rust | open-source | self-hébergé · distribué | beta | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

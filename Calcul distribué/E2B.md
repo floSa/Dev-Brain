@@ -24,7 +24,7 @@ url_repo: https://github.com/e2b-dev/E2B
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme TypeScript, Python, Go | open-source | self-hébergé ou managé · serverless | production | à jour · 2026-09-02 |
+| Plateforme TypeScript, Python, Go | open-source | self-hébergé ou managé · serverless | production | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/hesreallyhim/awesome-claude-code
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Annuaire | source-available | rien à exécuter | production | amont non sondé |
+| Annuaire | source-available | rien à exécuter | production | à jour · 2026-07-02 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/Stirling-Tools/Stirling-PDF
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-core | self-hébergé ou managé · mono-nœud | production | à jour · 2026-08-07 |
+| Plateforme Java | open-core | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

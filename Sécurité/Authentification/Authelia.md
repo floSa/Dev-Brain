@@ -24,7 +24,7 @@ url_repo: https://github.com/authelia/authelia
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · distribué | production | à jour · 2026-09-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

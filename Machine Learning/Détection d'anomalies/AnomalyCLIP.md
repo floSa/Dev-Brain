@@ -22,7 +22,7 @@ url_repo: https://github.com/zqhang/AnomalyCLIP
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | amont ancien · 2025-07-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

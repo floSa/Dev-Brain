@@ -22,7 +22,7 @@ url_repo: https://github.com/Farama-Foundation/Gymnasium
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-04-22 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-05 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

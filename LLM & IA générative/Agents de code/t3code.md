@@ -23,7 +23,7 @@ url_repo: https://github.com/pingdotgg/t3code
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application TypeScript | open-source | Windows, macOS, Linux, iOS, Android | — | à jour · 2026-09-08 |
+| Application TypeScript | open-source | Windows, macOS, Linux, iOS, Android | — | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

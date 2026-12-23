@@ -22,7 +22,7 @@ url_repo: https://github.com/scikit-learn/scikit-learn
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-06-02 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-10 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

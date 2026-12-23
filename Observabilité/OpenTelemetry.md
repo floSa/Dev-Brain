@@ -23,7 +23,7 @@ url_repo: https://github.com/open-telemetry/opentelemetry-collector
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé | production | amont non sondé |
+| Plateforme Go | open-source | self-hébergé | production | à jour · 2026-12-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/mem0ai/mem0
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-core | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie Python | open-core | en bibliothèque, rien à héberger | production | à jour · 2026-09-25 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

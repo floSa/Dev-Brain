@@ -24,7 +24,7 @@ url_repo: https://github.com/nginx/nginx
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C | open-core | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme C | open-core | self-hébergé · mono-nœud | production | à jour · 2026-12-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

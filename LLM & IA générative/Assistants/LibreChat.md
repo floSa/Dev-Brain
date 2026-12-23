@@ -24,7 +24,7 @@ url_repo: https://github.com/LibreChat-AI/LibreChat
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application JavaScript, TypeScript | open-source | self-hébergé · distribué | production | amont non sondé |
+| Application JavaScript, TypeScript | open-source | self-hébergé · distribué | production | à jour · 2026-12-07 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

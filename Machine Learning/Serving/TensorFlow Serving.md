@@ -24,7 +24,7 @@ url_repo: https://github.com/tensorflow/serving
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | open-source | self-hébergé · distribué | production | à jour · 2026-06-02 |
+| Plateforme C++ | open-source | self-hébergé · distribué | production | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

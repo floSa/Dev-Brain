@@ -22,7 +22,7 @@ url_repo: https://github.com/pykeen/pykeen
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2025-04-24 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

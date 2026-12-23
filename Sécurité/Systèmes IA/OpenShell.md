@@ -24,7 +24,7 @@ url_repo: https://github.com/NVIDIA/OpenShell
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Rust | open-source | self-hébergé · mono-nœud | beta | amont non sondé |
+| Plateforme Rust | open-source | self-hébergé · mono-nœud | beta | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/google/tunix
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-08-28 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-11-20 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

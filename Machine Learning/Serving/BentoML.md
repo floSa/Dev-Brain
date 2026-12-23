@@ -24,7 +24,7 @@ url_repo: https://github.com/bentoml/BentoML
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-05-07 |
+| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-10-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

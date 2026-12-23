@@ -24,7 +24,7 @@ url_repo: https://github.com/ollama/ollama
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · mono-nœud | production | à jour · 2026-09-05 |
+| Plateforme Go | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

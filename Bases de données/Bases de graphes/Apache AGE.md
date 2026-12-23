@@ -22,7 +22,7 @@ url_repo: https://github.com/apache/age
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension C | open-source | dans le moteur hôte, rien à héberger | production | amont non sondé |
+| Extension C | open-source | dans le moteur hôte, rien à héberger | production | à jour · 2026-09-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

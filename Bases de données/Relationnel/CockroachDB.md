@@ -24,7 +24,7 @@ url_repo: https://github.com/cockroachdb/cockroach
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | source-available | self-hébergé ou managé · distribué | production | à jour · 2026-09-02 |
+| Plateforme Go | source-available | self-hébergé ou managé · distribué | production | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

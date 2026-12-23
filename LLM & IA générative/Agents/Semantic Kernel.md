@@ -22,7 +22,7 @@ url_repo: https://github.com/microsoft/semantic-kernel
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C#, Python, Java | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-03 |
+| Librairie C#, Python, Java | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -23,7 +23,7 @@ url_repo: https://github.com/TheDatumOrg/TSB-AD
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Annuaire | — | rien à exécuter | — | amont non sondé |
+| Annuaire | — | rien à exécuter | — | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

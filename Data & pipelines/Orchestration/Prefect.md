@@ -24,7 +24,7 @@ url_repo: https://github.com/PrefectHQ/prefect
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-09-05 |
+| Plateforme Python | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

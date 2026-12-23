@@ -24,7 +24,7 @@ url_repo: https://github.com/milvus-io/milvus
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-09-02 |
+| Plateforme Go | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

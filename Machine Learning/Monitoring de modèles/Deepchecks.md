@@ -23,7 +23,7 @@ url_repo: https://github.com/deepchecks/deepchecks
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-core | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie Python | open-core | en bibliothèque, rien à héberger | production | amont ancien · 2024-12-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

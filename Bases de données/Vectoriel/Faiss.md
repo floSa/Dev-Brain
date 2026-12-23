@@ -22,7 +22,7 @@ url_repo: https://github.com/facebookresearch/faiss
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-03 |
+| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-04 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

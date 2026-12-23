@@ -22,7 +22,7 @@ url_repo: https://github.com/bigskysoftware/htmx
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie JavaScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-28 |
+| Librairie JavaScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

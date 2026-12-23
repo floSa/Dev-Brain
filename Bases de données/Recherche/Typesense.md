@@ -24,7 +24,7 @@ url_repo: https://github.com/typesense/typesense
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | open-source | self-hébergé ou managé · distribué | production | amont non sondé |
+| Plateforme C++ | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-04-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

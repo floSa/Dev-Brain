@@ -22,7 +22,7 @@ url_repo: https://github.com/raphaelvallat/pingouin
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-03-28 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-26 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

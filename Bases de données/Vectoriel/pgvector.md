@@ -22,7 +22,7 @@ url_repo: https://github.com/pgvector/pgvector
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension C | open-source | dans le moteur hôte, rien à héberger | production | à jour · 2026-07-29 |
+| Extension C | open-source | dans le moteur hôte, rien à héberger | production | à jour · 2026-12-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

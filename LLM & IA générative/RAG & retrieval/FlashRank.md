@@ -22,7 +22,7 @@ url_repo: https://github.com/PrithivirajDamodaran/FlashRank
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | à jour · 2025-01-06 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/openstack/swift
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Python | open-source | self-hébergé · distribué | production | à jour · 2026-10-30 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

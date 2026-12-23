@@ -22,7 +22,7 @@ url_repo: https://github.com/Lightning-AI/pytorch-lightning
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-05-27 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-10 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

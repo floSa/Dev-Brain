@@ -24,7 +24,7 @@ url_repo: https://github.com/open-webui/open-webui
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Python, TypeScript | source-available | self-hébergé · distribué | production | amont non sondé |
+| Application Python, TypeScript | source-available | self-hébergé · distribué | production | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/sebp/scikit-survival
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-05 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

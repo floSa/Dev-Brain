@@ -23,7 +23,7 @@ url_repo: https://github.com/redis/RedisInsight
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application TypeScript/Electron | source-available | Windows, macOS, Linux, web (Docker) | — | à jour · 2026-07-21 |
+| Application TypeScript/Electron | source-available | Windows, macOS, Linux, web (Docker) | — | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

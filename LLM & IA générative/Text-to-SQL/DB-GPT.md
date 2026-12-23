@@ -24,7 +24,7 @@ url_repo: https://github.com/eosphoros-ai/DB-GPT
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé · mono-nœud | production | à jour · 2026-08-26 |
+| Plateforme Python | open-source | self-hébergé · mono-nœud | production | à jour · 2026-11-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

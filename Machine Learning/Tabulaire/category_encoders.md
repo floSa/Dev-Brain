@@ -22,7 +22,7 @@ url_repo: https://github.com/scikit-learn-contrib/category_encoders
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-07 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-06 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

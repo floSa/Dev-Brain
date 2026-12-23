@@ -22,7 +22,7 @@ url_repo: https://github.com/sintel-dev/Orion
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | à jour · 2025-03-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

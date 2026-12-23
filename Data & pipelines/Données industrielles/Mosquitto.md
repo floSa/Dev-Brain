@@ -24,7 +24,7 @@ url_repo: https://github.com/eclipse-mosquitto/mosquitto
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme C | open-source | self-hébergé · mono-nœud | production | à jour · 2026-11-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

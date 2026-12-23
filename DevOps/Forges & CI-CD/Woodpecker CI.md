@@ -24,7 +24,7 @@ url_repo: https://github.com/woodpecker-ci/woodpecker
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · distribué | production | à jour · 2026-11-25 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -23,7 +23,7 @@ url_repo: https://github.com/The-PR-Agent/pr-agent
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Python | open-source | en ligne de commande, rien à héberger | beta | amont non sondé |
+| CLI Python | open-source | en ligne de commande, rien à héberger | beta | à jour · 2026-11-30 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

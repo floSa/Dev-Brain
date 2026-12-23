@@ -24,7 +24,7 @@ url_repo: https://github.com/marimo-team/marimo
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Python | open-source | self-hébergé · mono-nœud | production | à jour · 2026-08-17 |
+| Application Python | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-03 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

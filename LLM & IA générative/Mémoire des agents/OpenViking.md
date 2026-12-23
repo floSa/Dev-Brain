@@ -24,7 +24,7 @@ url_repo: https://github.com/volcengine/OpenViking
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé · mono-nœud | beta | amont non sondé |
+| Plateforme Python | open-source | self-hébergé · mono-nœud | beta | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

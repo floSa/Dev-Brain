@@ -22,7 +22,7 @@ url_repo: https://github.com/neo4j-labs/neosemantics
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension Java | open-source | dans le moteur hôte, rien à héberger | experimental | amont non sondé |
+| Extension Java | open-source | dans le moteur hôte, rien à héberger | experimental | à jour · 2026-06-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://codeberg.org/forgejo/forgejo
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · mono-nœud | production | aucun amont fiché |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

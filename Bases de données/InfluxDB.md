@@ -24,7 +24,7 @@ url_repo: https://github.com/influxdata/influxdb
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Rust | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-09-04 |
+| Plateforme Rust | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

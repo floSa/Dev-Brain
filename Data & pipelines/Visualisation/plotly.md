@@ -22,7 +22,7 @@ url_repo: https://github.com/plotly/plotly.py
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python / JavaScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-25 |
+| Librairie Python / JavaScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-24 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

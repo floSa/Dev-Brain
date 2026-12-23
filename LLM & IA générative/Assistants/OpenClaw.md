@@ -24,7 +24,7 @@ url_repo: https://github.com/openclaw/openclaw
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme TypeScript, Swift | open-source | self-hébergé · mono-nœud | production | à jour · 2026-09-08 |
+| Plateforme TypeScript, Swift | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/apache/parquet-format
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Spécification Java | open-source | rien à exécuter | production | amont non sondé |
+| Spécification Java | open-source | rien à exécuter | production | à jour · 2026-09-11 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

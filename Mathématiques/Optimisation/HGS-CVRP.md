@@ -22,7 +22,7 @@ url_repo: https://github.com/vidalt/HGS-CVRP
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI C++ | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI C++ | open-source | en ligne de commande, rien à héberger | production | amont ancien · 2022-05-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/datahub-project/datahub
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-core | self-hébergé ou managé · distribué | production | amont non sondé |
+| Plateforme Java | open-core | self-hébergé ou managé · distribué | production | à jour · 2026-12-11 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/google/gvisor
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

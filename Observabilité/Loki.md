@@ -24,7 +24,7 @@ url_repo: https://github.com/grafana/loki
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-08-27 |
+| Plateforme Go | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

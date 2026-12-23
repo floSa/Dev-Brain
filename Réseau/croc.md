@@ -23,7 +23,7 @@ url_repo: https://github.com/schollz/croc
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Go | open-source | en ligne de commande, rien à héberger | — | à jour · 2026-09-06 |
+| CLI Go | open-source | en ligne de commande, rien à héberger | — | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

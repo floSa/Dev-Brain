@@ -22,7 +22,7 @@ url_repo: https://github.com/NVIDIA/TensorRT
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++ | propriétaire | en bibliothèque, rien à héberger | production | à jour · 2026-08-04 |
+| Librairie C++ | propriétaire | en bibliothèque, rien à héberger | production | à jour · 2026-11-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

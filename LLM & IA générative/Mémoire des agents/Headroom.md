@@ -22,7 +22,7 @@ url_repo: https://github.com/headroomlabs-ai/headroom
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python, TypeScript, Rust | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python, TypeScript, Rust | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-12-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

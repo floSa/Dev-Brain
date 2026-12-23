@@ -22,7 +22,7 @@ url_repo: https://github.com/Kludex/uvicorn
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Python | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-08-19 |
+| CLI Python | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

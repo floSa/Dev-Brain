@@ -22,7 +22,7 @@ url_repo: https://github.com/jsvine/pdfplumber
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-06-15 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

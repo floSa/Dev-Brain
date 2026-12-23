@@ -22,7 +22,7 @@ url_repo: https://github.com/tesseract-ocr/tesseract
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI C++ | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI C++ | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-12-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

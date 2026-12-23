@@ -25,7 +25,7 @@ url_repo: https://github.com/BloopAI/vibe-kanban
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Rust | open-source | self-hébergé · mono-nœud | beta | amont non sondé |
+| Application Rust | open-source | self-hébergé · mono-nœud | beta | à jour · 2026-12-05 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

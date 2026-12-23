@@ -22,7 +22,7 @@ url_repo: https://github.com/timescale/timescaledb
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension C | open-source | dans le moteur hôte, rien à héberger | production | à jour · 2026-08-18 |
+| Extension C | open-source | dans le moteur hôte, rien à héberger | production | à jour · 2026-12-10 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

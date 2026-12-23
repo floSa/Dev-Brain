@@ -24,7 +24,7 @@ url_repo: https://github.com/traefik/traefik
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-core | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Go | open-core | self-hébergé · mono-nœud | production | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

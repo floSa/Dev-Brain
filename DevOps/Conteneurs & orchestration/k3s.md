@@ -24,7 +24,7 @@ url_repo: https://github.com/k3s-io/k3s
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · distribué | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

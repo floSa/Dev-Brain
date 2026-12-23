@@ -24,7 +24,7 @@ url_repo: https://github.com/emqx/emqx
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Erlang | source-available | self-hébergé ou managé · distribué | production | amont non sondé |
+| Plateforme Erlang | source-available | self-hébergé ou managé · distribué | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

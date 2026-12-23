@@ -24,7 +24,7 @@ url_repo: https://github.com/rabbitmq/rabbitmq-server
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Erlang | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Erlang | open-source | self-hébergé · distribué | production | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

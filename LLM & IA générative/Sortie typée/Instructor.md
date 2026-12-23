@@ -22,7 +22,7 @@ url_repo: https://github.com/567-labs/instructor
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-27 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-26 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

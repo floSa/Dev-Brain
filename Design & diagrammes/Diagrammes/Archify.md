@@ -23,7 +23,7 @@ url_repo: https://github.com/tt-a1i/archify
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension JavaScript | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-08-30 |
+| Extension JavaScript | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

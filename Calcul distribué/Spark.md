@@ -24,7 +24,7 @@ url_repo: https://github.com/apache/spark
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Scala / JVM | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-08-31 |
+| Plateforme Scala / JVM | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

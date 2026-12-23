@@ -24,7 +24,7 @@ url_repo: https://github.com/kanboard/kanboard
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application PHP | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Application PHP | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

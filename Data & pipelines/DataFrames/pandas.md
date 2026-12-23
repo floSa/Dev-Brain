@@ -22,7 +22,7 @@ url_repo: https://github.com/pandas-dev/pandas
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python / Cython | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-22 |
+| Librairie Python / Cython | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-30 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

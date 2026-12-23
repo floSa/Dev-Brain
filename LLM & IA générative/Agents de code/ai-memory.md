@@ -23,7 +23,7 @@ url_repo: https://github.com/akitaonrails/ai-memory
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Rust | open-source | — | — | à jour · 2026-09-06 |
+| Plateforme Rust | open-source | — | — | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

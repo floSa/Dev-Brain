@@ -24,7 +24,7 @@ url_repo: https://github.com/redmine/redmine
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Ruby | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Application Ruby | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-02 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

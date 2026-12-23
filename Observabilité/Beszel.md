@@ -24,7 +24,7 @@ url_repo: https://github.com/henrygd/beszel
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · mono-nœud | production | à jour · 2026-09-03 |
+| Plateforme Go | open-source | self-hébergé · mono-nœud | production | à jour · 2026-11-12 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

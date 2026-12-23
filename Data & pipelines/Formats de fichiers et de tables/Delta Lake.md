@@ -22,7 +22,7 @@ url_repo: https://github.com/delta-io/delta
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Spécification Scala | open-source | rien à exécuter | production | amont non sondé |
+| Spécification Scala | open-source | rien à exécuter | production | à jour · 2026-12-13 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

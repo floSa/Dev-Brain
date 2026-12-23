@@ -22,7 +22,7 @@ url_repo: https://github.com/gitleaks/gitleaks
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Go | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI Go | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-03-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

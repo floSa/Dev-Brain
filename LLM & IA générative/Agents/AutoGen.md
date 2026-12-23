@@ -22,7 +22,7 @@ url_repo: https://github.com/microsoft/autogen
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python, .NET | open-source | en bibliothèque, rien à héberger | deprecated | à jour · 2026-06-30 |
+| Librairie Python, .NET | open-source | en bibliothèque, rien à héberger | deprecated | dépôt archivé · 2026-11-20 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

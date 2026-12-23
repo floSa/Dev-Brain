@@ -23,7 +23,7 @@ url_repo: https://github.com/github/spec-kit
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension Python | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-09-02 |
+| Extension Python | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-12-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/tensorflow/tensorboard
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Python | open-source | self-hébergé · mono-nœud | production | à jour · 2026-06-29 |
+| Application Python | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-03 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

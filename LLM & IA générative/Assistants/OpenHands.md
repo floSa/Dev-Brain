@@ -24,7 +24,7 @@ url_repo: https://github.com/OpenHands/OpenHands
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python, TypeScript | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-08-27 |
+| Plateforme Python, TypeScript | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

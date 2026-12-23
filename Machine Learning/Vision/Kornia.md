@@ -22,7 +22,7 @@ url_repo: https://github.com/kornia/kornia
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-19 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

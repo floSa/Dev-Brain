@@ -22,7 +22,7 @@ url_repo: https://github.com/datalab-to/marker
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | source-available | en bibliothèque, rien à héberger | production | à jour · 2026-07-20 |
+| Librairie Python | source-available | en bibliothèque, rien à héberger | production | à jour · 2026-12-07 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

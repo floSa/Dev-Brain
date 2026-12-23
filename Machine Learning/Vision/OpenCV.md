@@ -22,7 +22,7 @@ url_repo: https://github.com/opencv/opencv
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-07-19 |
+| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-07 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

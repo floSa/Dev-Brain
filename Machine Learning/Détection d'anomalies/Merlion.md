@@ -22,7 +22,7 @@ url_repo: https://github.com/salesforce/Merlion
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | deprecated | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | deprecated | dépôt archivé · 2026-03-11 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

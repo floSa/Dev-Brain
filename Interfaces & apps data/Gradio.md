@@ -22,7 +22,7 @@ url_repo: https://github.com/gradio-app/gradio
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-24 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

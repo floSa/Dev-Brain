@@ -22,7 +22,7 @@ url_repo: https://github.com/KindXiaoming/pykan
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | à jour · 2024-11-14 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | experimental | amont ancien · 2024-11-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

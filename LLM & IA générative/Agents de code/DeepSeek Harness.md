@@ -24,7 +24,7 @@ url_repo: https://github.com/deepseek-ai/deepseek-harness
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application TypeScript | open-source | self-hébergé · mono-nœud | experimental | amont non sondé |
+| Application TypeScript | open-source | self-hébergé · mono-nœud | experimental | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

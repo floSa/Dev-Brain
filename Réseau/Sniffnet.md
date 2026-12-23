@@ -23,7 +23,7 @@ url_repo: https://github.com/GyulyVGC/sniffnet
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Rust | open-source | Windows, macOS, Linux | — | à jour · 2026-07-22 |
+| Application Rust | open-source | Windows, macOS, Linux | — | à jour · 2026-11-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

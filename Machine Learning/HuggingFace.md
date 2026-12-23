@@ -24,7 +24,7 @@ url_repo: https://github.com/huggingface/transformers
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| SaaS | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-08-26 |
+| SaaS | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-11 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

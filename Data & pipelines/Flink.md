@@ -24,7 +24,7 @@ url_repo: https://github.com/apache/flink
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-06-22 |
+| Plateforme Java | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-20 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

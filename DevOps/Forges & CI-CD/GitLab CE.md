@@ -24,7 +24,7 @@ url_repo: https://gitlab.com/gitlab-org/gitlab
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Ruby | open-core | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Ruby | open-core | self-hébergé · distribué | production | aucun amont fiché |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

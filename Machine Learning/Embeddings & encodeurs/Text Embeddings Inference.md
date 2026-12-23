@@ -24,7 +24,7 @@ url_repo: https://github.com/huggingface/text-embeddings-inference
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Rust | open-source | self-hébergé ou managé · mono-nœud | production | amont non sondé |
+| Plateforme Rust | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-02 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

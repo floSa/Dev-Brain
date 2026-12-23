@@ -22,7 +22,7 @@ url_repo: https://github.com/hydra-ecosystem/hydra
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-29 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-25 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

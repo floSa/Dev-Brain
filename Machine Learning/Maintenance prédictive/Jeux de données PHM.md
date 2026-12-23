@@ -23,7 +23,7 @@ url_repo:
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Annuaire | — | rien à exécuter | — | amont non sondé |
+| Annuaire | — | rien à exécuter | — | aucun amont fiché |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

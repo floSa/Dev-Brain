@@ -22,7 +22,7 @@ url_repo: https://github.com/amazon-science/RAGChecker
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont ancien · 2024-09-25 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

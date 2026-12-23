@@ -22,7 +22,7 @@ url_repo: https://github.com/flyway/flyway
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Java | open-core | en ligne de commande, rien à héberger | production | à jour · 2026-09-03 |
+| CLI Java | open-core | en ligne de commande, rien à héberger | production | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

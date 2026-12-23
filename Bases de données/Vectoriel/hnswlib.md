@@ -22,7 +22,7 @@ url_repo: https://github.com/nmslib/hnswlib
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-03-28 |
+| Librairie C++ | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

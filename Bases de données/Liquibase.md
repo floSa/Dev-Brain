@@ -22,7 +22,7 @@ url_repo: https://github.com/liquibase/liquibase
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Java | open-core | en ligne de commande, rien à héberger | production | à jour · 2026-09-08 |
+| CLI Java | open-core | en ligne de commande, rien à héberger | production | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

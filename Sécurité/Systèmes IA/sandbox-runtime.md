@@ -22,7 +22,7 @@ url_repo: https://github.com/anthropics/sandbox-runtime
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI TypeScript | open-source | en ligne de commande, rien à héberger | beta | amont non sondé |
+| CLI TypeScript | open-source | en ligne de commande, rien à héberger | beta | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/illuin-tech/colpali
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | deprecated | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | deprecated | à jour · 2026-08-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

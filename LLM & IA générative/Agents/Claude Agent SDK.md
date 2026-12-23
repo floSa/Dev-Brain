@@ -23,7 +23,7 @@ url_repo: https://github.com/anthropics/claude-agent-sdk-python
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python, TypeScript | open-core | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python, TypeScript | open-core | en bibliothèque, rien à héberger | beta | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/HypothesisWorks/hypothesis
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python / Rust | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie Python / Rust | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

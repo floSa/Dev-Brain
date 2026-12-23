@@ -24,7 +24,7 @@ url_repo: https://github.com/weaviate/weaviate
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-09-07 |
+| Plateforme Go | open-source | self-hébergé ou managé · distribué | production | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

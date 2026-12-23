@@ -22,7 +22,7 @@ url_repo: https://github.com/prisma/prisma
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie TypeScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-07 |
+| Librairie TypeScript | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/facebook/docusaurus
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | à jour · 2026-07-10 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

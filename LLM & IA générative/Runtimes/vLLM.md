@@ -24,7 +24,7 @@ url_repo: https://github.com/vllm-project/vllm
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé · distribué | production | à jour · 2026-09-08 |
+| Plateforme Python | open-source | self-hébergé · distribué | production | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

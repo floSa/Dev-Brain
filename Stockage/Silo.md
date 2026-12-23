@@ -24,7 +24,7 @@ url_repo: https://github.com/pgsty/silo
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · distribué | beta | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · distribué | beta | à jour · 2026-12-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

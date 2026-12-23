@@ -22,7 +22,7 @@ url_repo: https://github.com/pydantic/pydantic
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python / Rust | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-28 |
+| Librairie Python / Rust | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-19 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

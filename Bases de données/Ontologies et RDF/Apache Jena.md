@@ -24,7 +24,7 @@ url_repo: https://github.com/apache/jena
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Java | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-12 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

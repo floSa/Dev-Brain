@@ -22,7 +22,7 @@ url_repo: https://github.com/microsoft/anomaly-detector
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | dépôt archivé · 2026-12-09 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

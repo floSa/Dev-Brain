@@ -22,7 +22,7 @@ url_repo: https://github.com/huggingface/pytorch-image-models
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-28 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-08 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

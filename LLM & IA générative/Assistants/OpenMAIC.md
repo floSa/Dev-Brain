@@ -24,7 +24,7 @@ url_repo: https://github.com/THU-MAIC/OpenMAIC
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application TypeScript | open-source | self-hébergé ou managé · mono-nœud | beta | à jour · 2026-09-06 |
+| Application TypeScript | open-source | self-hébergé ou managé · mono-nœud | beta | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

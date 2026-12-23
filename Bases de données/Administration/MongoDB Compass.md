@@ -23,7 +23,7 @@ url_repo: https://github.com/mongodb-js/compass
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application TypeScript/Electron | source-available | Windows, macOS, Linux | — | à jour · 2026-09-07 |
+| Application TypeScript/Electron | source-available | Windows, macOS, Linux | — | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

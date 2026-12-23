@@ -24,7 +24,7 @@ url_repo: https://github.com/open-policy-agent/opa
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Go | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

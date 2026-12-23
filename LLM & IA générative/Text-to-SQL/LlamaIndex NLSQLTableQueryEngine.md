@@ -22,7 +22,7 @@ url_repo: https://github.com/run-llama/llama_index
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-19 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-13 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

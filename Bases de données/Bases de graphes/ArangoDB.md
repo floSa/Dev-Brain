@@ -24,7 +24,7 @@ url_repo: https://github.com/arangodb/arangodb
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | source-available | self-hébergé ou managé · distribué | production | amont non sondé |
+| Plateforme C++ | source-available | self-hébergé ou managé · distribué | production | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

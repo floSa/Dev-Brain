@@ -25,7 +25,7 @@ url_repo: https://github.com/kubeflow/manifests
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go, Python | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Go, Python | open-source | self-hébergé · distribué | production | à jour · 2026-11-11 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

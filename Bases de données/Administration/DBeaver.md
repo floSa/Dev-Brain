@@ -23,7 +23,7 @@ url_repo: https://github.com/dbeaver/dbeaver
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Java | open-core | Windows, macOS, Linux | — | à jour · 2026-08-30 |
+| Application Java | open-core | Windows, macOS, Linux | — | à jour · 2026-12-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

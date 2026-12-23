@@ -24,7 +24,7 @@ url_repo: https://github.com/apache/superset
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Python | open-source | self-hébergé · distribué | production | amont non sondé |
+| Application Python | open-source | self-hébergé · distribué | production | à jour · 2026-12-20 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

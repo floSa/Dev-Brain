@@ -24,7 +24,7 @@ url_repo: https://github.com/postgres/postgres
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-08-11 |
+| Plateforme C | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-11-16 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

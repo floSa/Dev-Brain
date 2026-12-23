@@ -22,7 +22,7 @@ url_repo: https://github.com/pytorch/pytorch
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++/Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-08 |
+| Librairie C++/Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/langfuse/langfuse
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme TypeScript | open-core | self-hébergé ou managé · distribué | production | à jour · 2026-09-04 |
+| Plateforme TypeScript | open-core | self-hébergé ou managé · distribué | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

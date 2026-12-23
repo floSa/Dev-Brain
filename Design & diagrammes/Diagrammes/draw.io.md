@@ -23,7 +23,7 @@ url_repo: https://github.com/jgraph/drawio
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application JavaScript | open-source | Web, Windows, macOS, Linux | — | à jour · 2026-09-07 |
+| Application JavaScript | open-source | Web, Windows, macOS, Linux | — | à jour · 2026-12-23 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

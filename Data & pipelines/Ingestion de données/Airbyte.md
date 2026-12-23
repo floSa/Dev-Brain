@@ -24,7 +24,7 @@ url_repo: https://github.com/airbytehq/airbyte
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java, Kotlin, Python | source-available | self-hébergé ou managé · distribué | production | amont non sondé |
+| Plateforme Java, Kotlin, Python | source-available | self-hébergé ou managé · distribué | production | à jour · 2025-10-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -24,7 +24,7 @@ url_repo: https://github.com/MariaDB/server
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C/C++ | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-08-24 |
+| Plateforme C/C++ | open-source | self-hébergé ou managé · mono-nœud | production | à jour · 2026-11-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

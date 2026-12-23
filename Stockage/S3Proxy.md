@@ -24,7 +24,7 @@ url_repo: https://github.com/gaul/s3proxy
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Java | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Plateforme Java | open-source | self-hébergé · mono-nœud | production | à jour · 2026-11-29 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

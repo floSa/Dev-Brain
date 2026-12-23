@@ -23,7 +23,7 @@ url_repo: https://github.com/aaif-goose/goose
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Rust | open-source | Windows, macOS, Linux | — | amont non sondé |
+| Application Rust | open-source | Windows, macOS, Linux | — | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

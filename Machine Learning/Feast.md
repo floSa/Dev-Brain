@@ -24,7 +24,7 @@ url_repo: https://github.com/feast-dev/feast
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | open-source | self-hébergé · distribué | production | à jour · 2026-08-21 |
+| Plateforme Python | open-source | self-hébergé · distribué | production | à jour · 2026-12-04 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/DLR-RM/stable-baselines3
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-06-15 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-26 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

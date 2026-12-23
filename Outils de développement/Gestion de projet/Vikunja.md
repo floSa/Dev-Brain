@@ -25,7 +25,7 @@ url_repo: https://github.com/go-vikunja/vikunja
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Go | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Application Go | open-source | self-hébergé · mono-nœud | production | à jour · 2026-12-18 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -23,7 +23,7 @@ url_repo: https://github.com/louislam/uptime-kuma
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application JavaScript | open-source | self-hébergé | production | amont non sondé |
+| Application JavaScript | open-source | self-hébergé | production | à jour · 2026-12-01 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

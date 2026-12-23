@@ -21,7 +21,7 @@ url_repo: https://github.com/agentskills/agentskills
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Spécification | open-source | rien à exécuter | — | amont non sondé |
+| Spécification | open-source | rien à exécuter | — | à jour · 2026-11-04 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

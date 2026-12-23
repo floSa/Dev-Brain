@@ -22,7 +22,7 @@ url_repo: https://github.com/addyosmani/agent-skills
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension Markdown | open-source | dans le moteur hôte, rien à héberger | — | amont non sondé |
+| Extension Markdown | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

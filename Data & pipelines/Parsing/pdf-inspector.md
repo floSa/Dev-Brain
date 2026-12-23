@@ -22,7 +22,7 @@ url_repo: https://github.com/firecrawl/pdf-inspector
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Rust | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-09-08 |
+| Librairie Rust | open-source | en bibliothèque, rien à héberger | beta | à jour · 2026-12-03 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

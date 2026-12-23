@@ -22,7 +22,7 @@ url_repo: https://github.com/stan-dev/cmdstanpy
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie C++ / Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2025-10-20 |
+| Librairie C++ / Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-15 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

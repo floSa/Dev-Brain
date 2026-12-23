@@ -23,7 +23,7 @@ url_repo: https://github.com/bradautomates/claude-video
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Extension Python | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-07-01 |
+| Extension Python | open-source | dans le moteur hôte, rien à héberger | — | à jour · 2026-09-25 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

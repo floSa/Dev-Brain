@@ -22,7 +22,7 @@ url_repo: https://github.com/confident-ai/deepeval
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-06 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-01 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

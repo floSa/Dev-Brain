@@ -22,7 +22,7 @@ url_repo: https://github.com/opendataloader-project/opendataloader-pdf
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Java | open-core | en bibliothèque, rien à héberger | production | à jour · 2026-09-01 |
+| Librairie Java | open-core | en bibliothèque, rien à héberger | production | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

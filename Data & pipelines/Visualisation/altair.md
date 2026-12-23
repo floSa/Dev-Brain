@@ -22,7 +22,7 @@ url_repo: https://github.com/vega/altair
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-06-23 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-12-07 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

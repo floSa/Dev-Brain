@@ -22,7 +22,7 @@ url_repo: https://github.com/chroma-core/chroma
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Rust | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-09-03 |
+| Librairie Rust | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-10-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

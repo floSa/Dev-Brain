@@ -22,7 +22,7 @@ url_repo: https://github.com/adr/madr
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Spécification | open-source | rien à exécuter | production | amont non sondé |
+| Spécification | open-source | rien à exécuter | production | amont ancien · 2024-10-12 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

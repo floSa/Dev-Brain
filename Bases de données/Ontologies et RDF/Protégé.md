@@ -24,7 +24,7 @@ url_repo: https://github.com/protegeproject/protege
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application Java | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+| Application Java | open-source | self-hébergé · mono-nœud | production | à jour · 2026-09-28 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

@@ -22,7 +22,7 @@ url_repo: https://github.com/xhluca/bm25s
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-08-25 |
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | à jour · 2026-11-27 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

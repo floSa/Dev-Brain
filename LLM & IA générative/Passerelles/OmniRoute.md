@@ -24,7 +24,7 @@ url_repo: https://github.com/diegosouzapw/OmniRoute
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme TypeScript | open-source | self-hébergé · mono-nœud | beta | à jour · 2026-09-02 |
+| Plateforme TypeScript | open-source | self-hébergé · mono-nœud | beta | à jour · 2026-12-06 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

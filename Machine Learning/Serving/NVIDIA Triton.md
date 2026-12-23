@@ -24,7 +24,7 @@ url_repo: https://github.com/triton-inference-server/server
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | open-source | self-hébergé · distribué | production | à jour · 2026-08-31 |
+| Plateforme C++ | open-source | self-hébergé · distribué | production | à jour · 2026-12-22 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

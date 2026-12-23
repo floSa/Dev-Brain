@@ -24,7 +24,7 @@ url_repo: https://github.com/langgenius/dify
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Python | source-available | self-hébergé ou managé · mono-nœud | production | à jour · 2026-09-01 |
+| Plateforme Python | source-available | self-hébergé ou managé · mono-nœud | production | à jour · 2026-12-14 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

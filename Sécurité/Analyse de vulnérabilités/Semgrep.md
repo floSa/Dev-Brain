@@ -21,7 +21,7 @@ url_repo: https://github.com/semgrep/semgrep
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI | open-core | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI | open-core | en ligne de commande, rien à héberger | production | à jour · 2026-12-17 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
