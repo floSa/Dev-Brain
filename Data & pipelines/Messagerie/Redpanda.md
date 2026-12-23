@@ -2,10 +2,10 @@
 role: brique
 nom: Redpanda
 alias: [redpanda, Redpanda Data, Redpanda Console, Redpanda Connect]
-pitch: "Broker compatible avec le protocole Kafka, en un seul binaire C++ sans JVM ni ZooKeeper ; cœur sous licence BSL 1.1 (source-available : offrir Redpanda comme service de streaming ou de file est interdit) et fonctions Enterprise (audit, RBAC, tiered storage, rééquilibrage continu) sous licence commerciale."
+pitch: "Broker compatible avec le protocole Kafka, en un seul binaire C++ sans JVM ni ZooKeeper ; dépôt public archivé en novembre 2026, versions suivantes sous licence propriétaire : gratuit jusqu'à 50 cœurs par organisation, interdit de l'offrir comme service de streaming ou de file, fonctions Enterprise (audit, RBAC, tiered storage, rééquilibrage continu) payantes."
 categorie: data/messagerie
 famille: plateforme
-licence_type: source-available
+licence_type: proprietary
 hosted: [self, managed]
 maturite: production
 langage: C++
@@ -20,11 +20,11 @@ url_repo: https://github.com/redpanda-data/redpanda
 # Redpanda
 
 <!-- AUTO:BANDEAU:START -->
-> Broker compatible avec le protocole Kafka, en un seul binaire C++ sans JVM ni ZooKeeper ; cœur sous licence BSL 1.1 (source-available : offrir Redpanda comme service de streaming ou de file est interdit) et fonctions Enterprise (audit, RBAC, tiered storage, rééquilibrage continu) sous licence commerciale.
+> Broker compatible avec le protocole Kafka, en un seul binaire C++ sans JVM ni ZooKeeper ; dépôt public archivé en novembre 2026, versions suivantes sous licence propriétaire : gratuit jusqu'à 50 cœurs par organisation, interdit de l'offrir comme service de streaming ou de file, fonctions Enterprise (audit, RBAC, tiered storage, rééquilibrage continu) payantes.
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme C++ | source-available | self-hébergé ou managé · distribué | production | dépôt archivé · 2026-11-12 |
+| Plateforme C++ | propriétaire | self-hébergé ou managé · distribué | production | dépôt archivé · 2026-11-12 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
@@ -39,11 +39,16 @@ Relevé le 2026-09-30 : **v26.2.2** du 2026-08-22, environ 12 600 étoiles, dern
 branche `dev` lu au 2026-08-20. Console 3.12.0 (2026-09-16), Redpanda Connect 4.111.1
 (2026-09-30).
 
+**Changement de novembre 2026** : le dépôt public du broker est archivé et s'arrête à la
+série 26.2 ; le produit continue (26.3.2 lue le 2026-12-23), distribué en binaires et en images sous
+la *Redpanda Community Edition License*. Le broker n'est donc pas abandonné : c'est sa
+licence qui a changé.
+
 ## Prendre si / Écarter si
 
 | Prendre si | Écarter si |
 |---|---|
-| Le protocole Kafka est exigé (clients, Kafka Connect, outils existants) mais l'exploitation d'un cluster JVM avec contrôleurs séparés est de trop | La licence ne peut pas être source-available : [[Kafka]] est en Apache-2.0 |
+| Le protocole Kafka est exigé (clients, Kafka Connect, outils existants) mais l'exploitation d'un cluster JVM avec contrôleurs séparés est de trop | Une licence open source est exigée, ou plus de 50 cœurs sans payer : [[Kafka]] est en Apache-2.0 |
 | Un site où l'on veut peu de composants : un binaire, une console, un outil en ligne de commande (`rpk`) | Les fonctions d'exploitation d'un cluster critique — audit, RBAC, tiered storage, rééquilibrage continu, restauration de cluster — sont attendues gratuites : elles sont Enterprise |
 | Des NVMe dédiés et des nœuds à part, dont le débit par cœur compte | L'infrastructure est partagée, sur NFS ou avec peu de cœurs : le moteur suppose des ressources réservées |
 | Des métriques Prometheus natives, sans exporter à ajouter | Un usage qui revend Redpanda comme service à des tiers (voir *Licence*) |
@@ -58,9 +63,10 @@ branche `dev` lu au 2026-08-20. Console 3.12.0 (2026-09-16), Redpanda Connect 4.
 
 ## Licence et gouvernance
 
-- **Cœur : BSL 1.1** (Business Source License), dépôt `redpanda-data/redpanda`. Licence *source-available*, pas open source au sens de l'OSI. Ce qu'elle interdit, mot pour mot dans le fichier de licence : utiliser l'œuvre licenciée pour un *Streaming or Queuing Service*, défini comme une offre commerciale qui laisse des tiers (hors employés et sous-traitants individuels) accéder à ses fonctions en déclenchant, directement ou non, la création d'un topic. L'usage interne d'une entreprise n'est pas visé ; **une ESN qui héberge un cluster pour ses clients est un cas à faire valider**.
-- **Conversion en Apache-2.0** : le fichier de licence du dépôt dit quatre ans après la date de release de chaque version ; la page de licences de la documentation dit quatre ans après chaque fusion de code. Les deux formulations ne coïncident pas, et la date exacte de conversion d'une version donnée n'a pas été vérifiée.
-- **Fonctions Enterprise** (licence commerciale RCL, même binaire) : journal d'audit, RBAC et GBAC, OIDC, Kerberos, FIPS, autorisation du Schema Registry, tiered storage, Cloud Topics, restauration de cluster complet, remote read replicas, rééquilibrage continu, *leader pinning*, topics Iceberg. Un nouveau cluster reçoit un essai de 30 jours, prolongeable de 30 jours ; ensuite les fonctions actives passent en état restreint, et **les montées de version majeure sont bloquées** si des fonctions Enterprise sont actives sans licence. La *rack awareness* n'est pas dans le tableau des fonctions Enterprise de la page officielle.
+- **Depuis novembre 2026 : Redpanda Community Edition License** (texte du 2026-11-05), propriétaire. Usage interne gratuit, production comprise, jusqu'à **50 cœurs au total pour toute l'organisation**, tous clusters et environnements confondus ; au-delà, un abonnement. Offrir Redpanda à des tiers comme service de streaming ou de file reste interdit. Les fonctions Enterprise demandent une clé. Pas de support sans abonnement.
+- **Jusqu'à la série 26.2, cœur : BSL 1.1** (Business Source License), dépôt `redpanda-data/redpanda`. Licence *source-available*, pas open source au sens de l'OSI. Ce qu'elle interdit, mot pour mot dans le fichier de licence : utiliser l'œuvre licenciée pour un *Streaming or Queuing Service*, défini comme une offre commerciale qui laisse des tiers (hors employés et sous-traitants individuels) accéder à ses fonctions en déclenchant, directement ou non, la création d'un topic. L'usage interne d'une entreprise n'est pas visé ; **une ESN qui héberge un cluster pour ses clients est un cas à faire valider**.
+- **Conversion en Apache-2.0** (versions BSL seulement) : le fichier de licence du dépôt dit quatre ans après la date de release de chaque version ; la page de licences de la documentation dit quatre ans après chaque fusion de code. Les deux formulations ne coïncident pas, et la date exacte de conversion d'une version donnée n'a pas été vérifiée.
+- **Fonctions Enterprise** (même binaire, clé de licence ; relevé fait sur la série 26.2) : journal d'audit, RBAC et GBAC, OIDC, Kerberos, FIPS, autorisation du Schema Registry, tiered storage, Cloud Topics, restauration de cluster complet, remote read replicas, rééquilibrage continu, *leader pinning*, topics Iceberg. Un nouveau cluster reçoit un essai de 30 jours, prolongeable de 30 jours ; ensuite les fonctions actives passent en état restreint, et **les montées de version majeure sont bloquées** si des fonctions Enterprise sont actives sans licence. La *rack awareness* n'est pas dans le tableau des fonctions Enterprise de la page officielle.
 - **Autour du cœur** : Console et opérateur sont annoncés sous BSL et RCL par leurs README (texte de licence non relu) ; Redpanda Connect (ex-Benthos, racheté en mai 2024) est en Apache-2.0 pour l'essentiel, RCL pour ses fonctions Enterprise.
 - **Propriétaire** : Redpanda Data, société éditrice. Elle a racheté Benthos (2024) et Oxla (2025) ; aucun rachat de Redpanda trouvé.
 
@@ -88,7 +94,7 @@ branche `dev` lu au 2026-08-20. Console 3.12.0 (2026-09-16), Redpanda Connect 4.
 ## Ressources
 
 - Documentation — https://docs.redpanda.com/current/
-- Dépôt — https://github.com/redpanda-data/redpanda
+- Dépôt — https://github.com/redpanda-data/redpanda (archivé, s'arrête à la série 26.2)
 - Documentation — https://docs.redpanda.com/current/get-started/licensing/overview/ (licences)
 
 ## Voir aussi
