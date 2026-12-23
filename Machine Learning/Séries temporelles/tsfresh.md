@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: production
 langage: Python
-alternatives: []
+alternatives: ["[[Featuretools]]"]
 complements: ["[[sktime]]"]
 tags: [timeseries, feature-engineering, supervised]
 url_docs: https://tsfresh.readthedocs.io/
@@ -62,6 +62,7 @@ Version 0.21.2 publiée le 2026-05-31 ; dernier push du dépôt le 2026-07-06.
 
 ### Alternatives
 
+- [[Featuretools]] — Ingénierie de features automatisée par Deep Feature Synthesis : empile des primitives d'agrégation et de transformation sur des données relationnelles/temporelles pour générer des centaines de variables — dépôt archivé, plus maintenu par Alteryx.
 - voisin : [[aeon]] — la boîte à outils de séries temporelles compatible scikit-learn ; tsfresh figure parmi les extras optionnels de son installation complète.
 
 ### Compléments
