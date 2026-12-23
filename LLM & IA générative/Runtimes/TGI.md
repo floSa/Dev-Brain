@@ -2,12 +2,12 @@
 role: brique
 nom: TGI
 alias: [tgi, text-generation-inference]
-pitch: "Serveur d'inférence LLM de Hugging Face (Rust + Python) — production-grade : continuous batching, sharding multi-GPU, streaming ; moteur des Inference Endpoints HF."
+pitch: "Serveur d'inférence LLM de Hugging Face (Rust + Python) : continuous batching, sharding multi-GPU, streaming — dépôt archivé, plus maintenu ; Hugging Face renvoie vers vLLM et SGLang."
 categorie: llm/runtime
 famille: plateforme
 licence_type: open-source
 hosted: [self, managed]
-maturite: production
+maturite: deprecated
 langage: Rust/Python
 scaling: distributed
 alternatives: ["[[Ollama]]", "[[llama.cpp]]", "[[LM Studio]]", "[[text-generation-webui]]", "[[vLLM]]", "[[SGLang]]", "[[TensorRT-LLM]]"]
@@ -20,11 +20,11 @@ url_repo: https://github.com/huggingface/text-generation-inference
 # TGI
 
 <!-- AUTO:BANDEAU:START -->
-> Serveur d'inférence LLM de Hugging Face (Rust + Python) — production-grade : continuous batching, sharding multi-GPU, streaming ; moteur des Inference Endpoints HF.
+> Serveur d'inférence LLM de Hugging Face (Rust + Python) : continuous batching, sharding multi-GPU, streaming — dépôt archivé, plus maintenu ; Hugging Face renvoie vers vLLM et SGLang.
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Rust/Python | open-source | self-hébergé ou managé · distribué | production | dépôt archivé · 2026-03-21 |
+| Plateforme Rust/Python | open-source | self-hébergé ou managé · distribué | deprecated | dépôt archivé · 2026-03-21 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
@@ -34,17 +34,21 @@ est bicéphale : un **routeur Rust** encaisse les requêtes et compose les batch
 **workers Python** qui exécutent le modèle, les deux communiquant en gRPC. Il apporte le
 continuous batching, l'attention optimisée (Flash, Paged), le **streaming par SSE**, la
 quantization (bitsandbytes, GPTQ, AWQ, FP8) et le **sharding tensoriel multi-GPU** pour les
-gros modèles. C'est le moteur derrière les Inference Endpoints de Hugging Face : c'est cet
-ancrage écosystème qui le fait choisir, pas le débit brut.
+gros modèles. Il a été le moteur des Inference Endpoints de Hugging Face : c'est cet ancrage
+écosystème qui le faisait choisir, pas le débit brut.
+
+**Abandonné** : le dépôt est archivé (dernier push le 2026-03-21) et son README renvoie
+lui-même vers les moteurs qui ont pris la suite. **Où aller** : [[vLLM]] par défaut, [[SGLang]]
+quand beaucoup de requêtes partagent le même préfixe, [[llama.cpp]] sur un poste.
 
 ## Prendre si / Écarter si
 
 | Prendre si | Écarter si |
 |---|---|
-| Ancrage fort dans l'écosystème Hugging Face : hub, endpoints managés, mêmes formats | **Historique de licence** : de la v0.9.4 (mi-2023) à début 2024, TGI était sous licence restrictive HFOIL avant retour à Apache-2.0 — vérifier la version si la conformité compte |
-| Streaming robuste et batching continu sous charge | GPU NVIDIA comme cible principale, et image conteneur volumineuse |
-| Répartir un gros modèle sur plusieurs GPU par sharding | Le couple routeur Rust / workers Python complique le débogage bas niveau face à un serveur tout-Python |
-| Vouloir un serveur *production-grade* maintenu, sans tout assembler soi-même | |
+| Garder un déploiement existant le temps de migrer | **Tout nouveau projet** : dépôt archivé, plus de correctif → [[vLLM]] ou [[SGLang]] |
+| | **Historique de licence** : de la v0.9.4 (mi-2023) à début 2024, TGI était sous licence restrictive HFOIL avant retour à Apache-2.0 — vérifier la version si la conformité compte |
+| | GPU NVIDIA comme cible principale, et image conteneur volumineuse |
+| | Le couple routeur Rust / workers Python complique le débogage bas niveau face à un serveur tout-Python |
 
 ## Mise en œuvre
 
@@ -69,7 +73,7 @@ ancrage écosystème qui le fait choisir, pas le débit brut.
 ## Ressources
 
 - Documentation — https://huggingface.co/docs/text-generation-inference
-- Dépôt — https://github.com/huggingface/text-generation-inference
+- Dépôt — https://github.com/huggingface/text-generation-inference (archivé)
 
 ## Voir aussi
 
