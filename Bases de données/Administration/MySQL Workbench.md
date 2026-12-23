@@ -8,12 +8,12 @@ famille: application
 domaines: [data-eng]
 licence_type: open-source
 os: "Windows, macOS, Linux"
-langage: C++
+langage: "TypeScript, Python"
 alternatives: ["[[DBeaver]]", "[[HeidiSQL]]"]
 complements: ["[[MySQL]]"]
 tags: [db-client, relational]
 url_docs: https://dev.mysql.com/doc/workbench/en/
-url_repo: https://github.com/mysql/mysql-workbench
+url_repo: https://github.com/mysql/mysql-shell-plugins
 ---
 
 # MySQL Workbench
@@ -23,7 +23,7 @@ url_repo: https://github.com/mysql/mysql-workbench
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Application C++ | open-source | Windows, macOS, Linux | — | dépôt archivé · 2026-12-05 |
+| Application TypeScript, Python | open-source | Windows, macOS, Linux | — | à jour · 2026-11-13 |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
@@ -31,8 +31,13 @@ url_repo: https://github.com/mysql/mysql-workbench
 L'outil graphique officiel de MySQL, édité par Oracle. Il tient sur trois piliers : la
 **conception** — modélisation visuelle du schéma et reverse engineering en diagrammes ER —,
 le **développement** avec son éditeur SQL, et l'**administration** du serveur : configuration,
-utilisateurs, sauvegarde, suivi des performances. C'est une application native en C++, alignée
-sur les versions du serveur qu'elle accompagne.
+utilisateurs, sauvegarde, suivi des performances.
+
+**Deux générations à ne pas confondre.** Workbench **8.0**, l'application native en C++, est en fin
+de vie : son dépôt est archivé et ne recevra plus de version. Workbench **26**, qui la remplace, est
+une réécriture sur Electron et MySQL Shell, en développement actif (26.10 lue le 2026-12-23).
+Oracle prévient que toutes les fonctions de la 8.0 n'y sont pas encore : vérifier la
+modélisation ER avant de migrer.
 
 ## Prendre si / Écarter si
 
@@ -46,7 +51,7 @@ sur les versions du serveur qu'elle accompagne.
 
 - Installation — installeur Windows, macOS ou Linux
 - Point d'entrée — application de bureau : diagrammes ER, éditeur SQL, console d'administration
-- Prérequis — un serveur MySQL — MariaDB dans une certaine mesure ; application C++ native
+- Prérequis — un serveur MySQL — MariaDB dans une certaine mesure (constat fait sur la 8.0) ; prendre la version 26, pas la 8.0
 - Exécution — sur le poste de travail, aucun service à héberger
 - Coût — gratuit, licence GPLv2
 
@@ -64,6 +69,8 @@ sur les versions du serveur qu'elle accompagne.
 ## Ressources
 
 - Documentation — https://dev.mysql.com/doc/workbench/en/
+- Dépôt — https://github.com/mysql/mysql-shell-plugins
+- Article — https://blogs.oracle.com/mysql/introducing-mysql-workbench-26
 
 ## Voir aussi
 
