@@ -77,3 +77,8 @@ Interface de chat **auto-hébergée** qui se branche sur Ollama et sur tout serv
 - [[Comparatif - Plateformes LLM auto-hébergées]] — le comparatif qui la situe
 - [[Advanced RAG]] — la notion : ce que son pipeline de récupération met en œuvre
 - [[Assistants]] — le hub du dossier
+
+## Retours
+
+- 2026-11-13 — PDF scanné refusé à l'ajout dans une base, « The content provided is empty » : l'extraction par défaut ne lit pas les images, brancher Docling comme moteur d'extraction. (projet OpenWebUI-Test-Bench)
+- 2026-11-13 — « Accès au microphone refusé » : le navigateur n'ouvre le micro qu'en contexte sûr, passer par `127.0.0.1` ou un nom en `.localhost` (HTTPS non essayé). (projet OpenWebUI-Test-Bench)
