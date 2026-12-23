@@ -168,6 +168,8 @@ def cle(s: str) -> str:
 
 
 def projets_de(p: dict, usage: dict[str, set[str]]) -> list[str]:
+    if p.get("role") not in (None, "brique"):
+        return []      # une notion (« OCR ») n'est pas une dépendance, même si un service porte son nom
     noms = {cle(p.get("nom") or "")} | {cle(a) for a in (p.get("alias") or [])}
     return sorted(set().union(*(usage.get(n, set()) for n in noms)))
 
@@ -283,7 +285,9 @@ def cmd_projets(vault: Path, pages: list[dict], a) -> int:
     usage = projets(vault)
     if a.nom:
         p = trouve_page(pages, a.nom)
-        print(", ".join(projets_de(p, usage) if p else sorted(usage.get(cle(a.nom), []))) or "aucun projet")
+        l = projets_de(p, usage) if p else sorted(usage.get(cle(a.nom), []))
+        print(f"{a.nom} : " + (", ".join(l) if l else "aucun projet ne le déclare")
+              + (f"\nFiche : {p['path']}" if p else "\nPas de fiche à ce nom dans le DevBrain"))
         return 0
     l = sorted(((projets_de(p, usage), p["nom"]) for p in pages if p.get("role") == "brique"), key=lambda t: (-len(t[0]), t[1]))
     for u, nom in l:
