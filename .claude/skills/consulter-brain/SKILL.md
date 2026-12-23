@@ -1,12 +1,13 @@
 ---
 name: consulter-brain
 description: |
-  Interroge le DevBrain de floSa (outils, notions, comparatifs, règles, pièges vécus) depuis
-  n'importe quel projet, et y dépose un piège rencontré. À utiliser AVANT de choisir ou
-  d'ajouter une librairie, un service ou une architecture, quand l'utilisateur demande
-  « qu'est-ce que j'ai sur X », « que dit le brain », « quel outil pour Y », « on utilise déjà
-  quoi pour Z », et APRÈS avoir résolu un bug causé par un outil : « note ce piège », « retiens ça ».
-  Pour cadrer tout un projet : planifier-projet. Pour écrire une fiche : enrichir-brain.
+  À lancer EN PREMIER, avant tout grep dans les projets et toute recherche web, dès qu'il faut
+  choisir ou comparer un outil, une librairie, un service ou une architecture : « quel outil pour
+  X », « qu'est-ce que je devrais prendre », « est-ce que j'utilise déjà Y dans mes projets »,
+  « que dit le brain sur Z ». Une commande interroge le DevBrain (1 200 fiches : outils, notions,
+  comparatifs, pièges vécus) et liste les projets qui utilisent déjà chaque outil. Sert aussi après
+  un bug causé par un outil et résolu : « note ce piège », « retiens ça ». Cadrer tout un projet :
+  planifier-projet. Écrire une fiche : enrichir-brain.
 ---
 
 # consulter-brain
