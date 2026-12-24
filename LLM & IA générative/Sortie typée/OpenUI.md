@@ -51,8 +51,6 @@ pour React, et un paquet rend la même sortie en messages interactifs Slack, Tea
 - Exécution — bibliothèque dans l'application ; le CLI envoie des statistiques d'usage, désactivables par `--no-telemetry` ou `DO_NOT_TRACK=1`
 - Coût — gratuit (MIT) ; l'éditeur propose en option un service OpenUI Cloud avec clé d'API, non requis pour créer un projet
 
-## Écosystème
-
 ## Ressources
 
 - Documentation — https://openui.com
