@@ -78,7 +78,7 @@ keep_ours() { awk '/^<<<<<<< /{s=1;next} s==1&&/^=======$/{s=2;next} s==2&&/^>>>
 > **Ne pas résoudre un hub par `git checkout --ours -- <hub>`.** Il restitue le fichier
 > entier de la branche, et jette au passage les éditions de corps de l'autre côté que git
 > avait fusionnées sans conflit (mesuré : une ligne de corps ajoutée par l'autre conversation
-> disparaît). Pour les trois fichiers entièrement générés, c'est sans conséquence ; pour un
+> disparaît). Pour les fichiers entièrement générés, c'est sans conséquence ; pour un
 > hub, ça ne l'est pas. `keep_ours` ne retire que les blocs en conflit.
 
 **Vocabulaire et compteurs — les cinq pièges mesurés :**
@@ -98,7 +98,7 @@ keep_ours() { awk '/^<<<<<<< /{s=1;next} s==1&&/^=======$/{s=2;next} s==2&&/^>>>
 ### D. Régénérer, valider, commiter la fusion
 
 ```bash
-uv run AI/scripts/build_index.py ; uv run AI/scripts/build_mocs.py        # dans l'ordre de l'étape 1 : links en dernier
+uv run AI/scripts/build_index.py ; uv run AI/scripts/build_mocs.py        # dans l'ordre de l'étape 1 : links après mocs
 uv run AI/scripts/build_bandeau.py ; uv run AI/scripts/build_links.py ; uv run AI/scripts/build_carte.py
 git grep -nE '^(<<<<<<<|>>>>>>>) ' -- ':!*.base'                           # aucun marqueur de conflit restant
 git add -A

@@ -15,21 +15,15 @@ description: |
 
 # Skill — cloturer-brain
 
-Clôture mécanique du DevBrain v3. Extrait des étapes 8 à 11 du skill `enrichir-brain`, où
-elles étaient **dupliquées trois fois** (mode ciblé, mode mise à jour, mode balayage) —
-constat C7 de `AI/audit/rapports/axe-3-skills.md`.
-
-Ce skill ne comporte **aucun choix éditorial**. Il ne décide rien sur le contenu : il
-régénère, il valide, il intègre. C'est pour cela qu'il est isolé — la partie mécanisable
-d'une procédure ne doit pas être noyée dans la partie qui demande du jugement.
+Clôture mécanique du DevBrain v3, **sans aucun choix éditorial** : elle régénère, valide, intègre.
+Toutes les commandes se lancent depuis la racine du vault.
 
 ## Quand l'utiliser
 
 - **Après une capture** avec `enrichir-brain`, qui se termine en le nommant.
 - **Après toute écriture manuelle** dans une page du vault — l'arbre des 20 domaines,
   `Métiers/`, `Patterns/`, `Rules/` — y compris une modification faite
-  directement dans Obsidian, hors de toute session d'agent. C'est le cas qui n'était couvert
-  par rien : le vault pouvait rester des jours avec un index périmé.
+  directement dans Obsidian, hors de toute session d'agent.
 - **Après un correctif** appliqué par un agent, avant d'intégrer son travail.
 
 **Idempotent** : relançable autant de fois que voulu, sans dommage. En cas de doute sur
@@ -99,33 +93,11 @@ uv run AI/scripts/build_links.py     # carte des liens (AI/index/liens.md)
 uv run AI/scripts/build_carte.py     # carte de lecture (AI/index/carte.md + carte/<Dossier>.md)
 ```
 
-`build_carte` (ajouté le 2026-10-02) lit les **pages** et aucun artefact : il commute avec
-les trois premiers et ne dépend pas de `build_links`. Il passe en dernier par convention.
-Il extrait la description d'une ligne de chaque page (pitch, première puce d'Aperçu, ligne
-« On tranche sur », Contexte, Principe) : un pitch ou un Aperçu modifié change donc la carte,
-et c'est la raison de le relancer à chaque clôture.
+- **`build_links` passe après `build_mocs`** : il lit les liens que `build_mocs` écrit dans les hubs. C'est la seule contrainte d'ordre ; en cas de doute, relancer toute la suite une seconde fois.
+- **Un pitch ou un Aperçu modifié change aussi la carte** : relancer `build_carte` à chaque clôture.
+- **Le corps d'un hub, hors zone `<!-- AUTO -->`, est écrit à la main** : la régénération n'y touche pas, et ne le répare pas. La zone, elle, ne s'édite jamais à la main : elle serait écrasée.
 
-**L'ordre compte pour un seul couple, mesuré le 2026-10-01 sur 11 permutations des quatre
-scripts : `build_links` doit passer APRÈS `build_mocs`.** La carte des liens lit les
-wikilinks que `build_mocs` écrit dans les zones AUTO des hubs ; lancée avant, elle est
-composée sur des hubs périmés, et une passe laisse `liens.md` faux (les 4 permutations où
-links précède mocs donnent un état différent à l'octet ; les 7 autres, le même).
-`build_index`, `build_mocs` et `build_bandeau` sont interchangeables entre eux : même état
-final après une seule passe. L'ordre ci-dessus n'est donc pas une obligation
-d'index-d'abord — l'index n'est consommé par aucun des trois autres — mais il respecte la
-seule contrainte, et c'est celui à suivre. Un ordre défait se rattrape : relancer
-l'enchaînement une seconde fois converge toujours (mesuré), et `--check` en est le verdict.
-
-`build_bandeau.py` est entré dans cette liste au **lot 8**, et son absence était un trou :
-la règle 9 du §10 — « le bandeau concorde avec le frontmatter » — était déclarée durcissable
-et n'était exécutée par rien à la clôture. Un `licence_type:` modifié laissait le bandeau
-périmé sans qu'aucune étape ne le dise. Le bandeau est une zone générée, exactement comme la
-zone AUTO d'un hub : on le régénère, et la règle devient vraie par construction.
-
-`build_mocs.py` ne remplit plus de dossier `MOC/` — il n'en existe plus depuis la clôture du
-lot 4. Il écrit la zone `<!-- AUTO -->` de chaque page `role: hub` de l'arbre et les 6 hubs de
-`Métiers/` (depuis `domaines:`). Le **corps** d'un hub, hors zone AUTO, est écrit à la main :
-la régénération ne le touche pas, et ne le répare donc pas non plus.
+Le détail et les mesures : [`references/regenerer-valider.md`](references/regenerer-valider.md).
 
 Fin d'étape vérifiable : `build_links` annonce **0 lien non résolu**. Un lien non résolu à ce
 stade est un lien mort que l'étape 2 va confirmer.
@@ -170,13 +142,8 @@ Fin d'étape vérifiable : `OK — aucune violation dure`, `OK — chemin et cat
 concordent partout` **et** `OK — tous les bandeaux concordent avec leur frontmatter`, avec un
 code de retour 0 pour les trois ; et `build_carte.py --check` sort en 0.
 
-> **Les dix règles du §10 sont dures depuis le lot 8**, à trois exceptions écrites : la
-> règle 4 (voisinage déclaré, R20) reste un avertissement par conception ; la moitié
-> `Ressources` de la règle 7 (R23) attend un arbitrage de vocabulaire ; la règle 10 (R26)
-> n'est pas scriptable. Les motifs sont dans le code, à côté de chaque règle, et les mesures
-> dans `AI/migration/lot-8-durcissement.md`. Une violation dure nouvelle sous R15, R18, R19,
-> R21, R23 ou R24 n'est donc pas un faux positif à contourner : c'est une écriture
-> incomplète.
+Une violation dure n'est pas un faux positif à contourner : c'est une écriture incomplète. Les
+règles qui restent en avertissement, et pourquoi : `references/regenerer-valider.md`.
 
 ### 3. Vérifier que la base n'a pas divergé — avant tout commit
 
@@ -228,9 +195,8 @@ et la divergence vérifiée sont les conditions, et elles suffisent.
 réciprocité n'est pas complète (R12, R15) ; c'est attendu, et c'est exactement pourquoi ce
 n'est pas un motif de regrouper. Les hooks du dépôt ne lancent pas les validateurs : ils ne
 contrôlent que l'identité et le trailer. Les validateurs ne sont exigés que **sur le dernier
-commit de la série**, avant le push. Les conversations 1 à 81 ont écrit « si aucune page n'est
-verte seule, regroupe-les » et ont livré 1 à 3 commits par bloc : cette tolérance est
-**supprimée**, et le découpage a dû être refait après coup (`main` réécrit le 2026-10-01).
+commit de la série**, avant le push. « Aucune page n'est verte seule » ne justifie jamais de
+regrouper : cette tolérance est **supprimée** depuis le 2026-10-01.
 
 - `git add <fichiers du groupe>` puis `git commit -F` : **jamais `git add -A` tant qu'il reste un groupe à commiter.**
 - La série se **pousse en une fois**, à la fin, quand le dernier commit est vert : jamais un état intermédiaire rouge sur `main`.
@@ -246,6 +212,10 @@ git commit -F <message-page>
 git -C <vault-principal> merge --ff-only <branche-courante>
 git -C <vault-principal> push origin main
 ```
+
+`<vault-principal>` est le clone où `main` est extrait (`git worktree list` le montre en premier).
+Si le travail a été fait directement sur `main`, sans branche ni worktree : `git push origin main`
+suffit, il n'y a rien à fusionner.
 
 **Message par fichier (`-F`), pas par `-m`.** Un message multi-lignes passé en `-m` traverse
 le shell : les backticks y sont interprétés et remplacent silencieusement un morceau du texte
@@ -278,8 +248,7 @@ de `--force`. Le fichier couvre aussi les *Conversations parallèles*.
 Ce fichier est le **seul endroit** où la politique git du DevBrain est écrite, à la seule
 exception de la règle d'identité ci-dessus, dupliquée dans `CLAUDE.md` pour la raison qui y
 est donnée. Les consignes de `CLAUDE.md` et de `CLAUDE-build.md` renvoient ici au lieu de
-redire : trois formulations divergentes coexistaient auparavant, dont deux se contredisaient
-frontalement (constat C3 de l'axe 3).
+redire.
 
 - **Identité** : celle de la config locale du dépôt. Jamais `-c user.email`, jamais `--author`, jamais l'email du harnais. Hooks `.githooks/` activés par `core.hooksPath`.
 - Commit et push **d'office** après clôture verte, sans demander.
@@ -291,18 +260,9 @@ frontalement (constat C3 de l'axe 3).
 - **Une branche par conversation, un worktree par branche.** Plusieurs conversations peuvent vivre en parallèle, sur des domaines différents (*Conversations parallèles*). Les worktrees d'agents se nettoient après intégration.
 - **Un déplacement se fait par `git mv`**, qui conserve l'historique — jamais par `rm` + création. Une suppression se demande. L'interdiction absolue de tout `rm`, elle, valait pendant la migration v3, close le 2026-09-06.
 
-## Anti-patterns
+## Erreurs déjà faites, non couvertes plus haut
 
-- **Livrer un bloc en un ou deux gros commits** « parce que les pages se citent entre elles » : c'est la faute qui a coûté la réécriture de `main` le 2026-10-01. Un commit intermédiaire rouge est permis, un commit fourre-tout ne l'est pas.
-- Committer sans avoir lu la sortie des validateurs — un vert supposé n'est pas un vert.
-- **Ne lancer que `check_brain`** et croire le vault validé : `check_arbo` porte la règle du lot 3, et c'est elle qu'une page mal rangée viole.
-- Committer après un `git fetch` qui a échoué : la divergence n'a pas été vérifiée.
-- Passer un message de commit multi-lignes en `-m` : les backticks du texte sont exécutés par le shell, et la substitution est silencieuse.
-- Contourner un hook avec `--no-verify` au lieu de traiter ce qu'il signale.
-- Corriger un avertissement souple à la volée pour faire baisser le compteur, au lieu de le traiter comme un sujet — ou, symétriquement, ne pas voir que le compteur a **augmenté**.
-- Régénérer `build_links` **avant** `build_mocs` : la carte des liens lit les wikilinks que `build_mocs` écrit dans les hubs, et une passe laisse `liens.md` périmé (mesuré). L'ancienne justification — « `build_mocs` et `build_links` lisent l'index » — était fausse depuis le lot 9.
-- Après une divergence : commiter la fusion **sans régénérer** parce qu'elle s'est faite sans conflit (le compteur du catalogue sort faux, mesuré) ; résoudre un hub par `git checkout --ours -- <hub>` (les éditions de corps de l'autre côté disparaissent) ; annoncer le compte d'avertissements d'**avant** la fusion ; commiter un compteur fusionné sans avoir relu `git diff origin/main` ; forcer un push refusé au lieu de refaire un tour.
-- Éditer une zone `<!-- AUTO -->` de hub à la main : la régénération l'écrase. Le corps du hub, lui, ne se régénère pas — c'est l'inverse qui est vrai, et personne ne le réparera à votre place.
+- Committer sans avoir lu la sortie des validateurs : un vert supposé n'est pas un vert.
 - Utiliser `git checkout -- <fichier>` sur un fichier modifié mais non commité pour annuler une sonde : cela le ramène à `HEAD` et détruit le travail en cours. Défaire la sonde par l'édition inverse.
 - Oublier qu'un fichier **créé et non suivi** n'apparaît ni dans `git diff HEAD` ni dans un patch qui en dérive. À l'intégration, compter les trois natures : modifiés, non suivis, supprimés.
 
