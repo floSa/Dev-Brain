@@ -12,7 +12,8 @@ déjà poussé n'est jamais réécrit.
 
 **Interdits, ici comme partout** : `rebase`, `--force`, `--force-with-lease`, `--no-verify`,
 `-c user.email`, `--author`, un trailer `Co-Authored-By`. La fusion se fait **dans la branche
-de travail**, jamais dans le `main` du vault principal. Les hooks (`pre-commit`,
+de travail**, jamais dans le `main` du vault principal — sauf travail fait directement sur `main` :
+`main` est alors la branche de travail, on y fusionne, et §E se réduit à `git push origin main`. Les hooks (`pre-commit`,
 `commit-msg`) tournent sur un commit de fusion comme sur un autre — constaté par trace —
 et `pre-push` ne lit que les commits réellement poussés : aucun n'a besoin d'être
 contourné, et un refus se traite.

@@ -215,7 +215,7 @@ git -C <vault-principal> push origin main
 
 `<vault-principal>` est le clone où `main` est extrait (`git worktree list` le montre en premier).
 Si le travail a été fait directement sur `main`, sans branche ni worktree : `git push origin main`
-suffit, il n'y a rien à fusionner.
+suffit si `origin/main` n'a pas avancé ; sinon, *Clôture bloquée par une divergence*.
 
 **Message par fichier (`-F`), pas par `-m`.** Un message multi-lignes passé en `-m` traverse
 le shell : les backticks y sont interprétés et remplacent silencieusement un morceau du texte
