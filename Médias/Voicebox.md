@@ -13,7 +13,7 @@ scaling: single-node
 alternatives: ["[[Superwhisper]]"]
 complements: []
 tags: [speech, local-llm, mcp]
-url_docs: https://voicebox.sh
+url_docs: https://docs.voicebox.sh
 url_repo: https://github.com/jamiepine/voicebox
 ---
 
@@ -55,7 +55,7 @@ n'a pas de catégorie propre.
 
 ## Mise en œuvre
 
-- Installation — installeurs macOS et Windows, AppImage ou deb sous Linux, ou `docker compose up`
+- Installation — installeurs macOS et Windows, AppImage ou deb sous Linux, ou `docker compose up` depuis le dépôt ; la 0.7 est la dernière version pour Mac Intel
 - Point d'entrée — l'application ; API sur `http://127.0.0.1:17493`
 - Prérequis — téléchargement des modèles ; GPU facultatif (Metal, CUDA, ROCm)
 - Exécution — en local
@@ -69,7 +69,7 @@ n'a pas de catégorie propre.
 
 ## Ressources
 
-- Documentation — https://voicebox.sh
+- Documentation — https://docs.voicebox.sh
 - Dépôt — https://github.com/jamiepine/voicebox
 
 ## Voir aussi
