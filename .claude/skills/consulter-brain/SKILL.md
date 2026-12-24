@@ -33,7 +33,7 @@ DevBrain introuvable : demander son chemin, puis `--vault <chemin>` ou `DEVBRAIN
    le script a traduit une phrase courante : si elle est à côté, reformuler.
 2. Rien de pertinent : un second essai avec d'autres mots. Toujours rien : le dire, et marquer
    la réponse **hors DevBrain**. Ne jamais présenter une connaissance générale comme venant du brain.
-3. Pour un choix, ouvrir d'abord le **comparatif**, puis 2 ou 3 fiches au plus avec `voir`.
+3. Pour un choix, ouvrir d'abord le **comparatif** s'il en sort un, puis 2 ou 3 fiches au plus avec `voir`.
 4. Répondre court : le choix, la raison, la page citée. Signaler un outil **déjà dans ses
    projets** : à qualité égale, il passe devant. Ne pas proposer un outil `DÉPRÉCIÉ` sans le dire.
 
