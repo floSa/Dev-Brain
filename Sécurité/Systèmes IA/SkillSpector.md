@@ -7,7 +7,7 @@ categorie: security/ia
 famille: cli
 domaines: [ai-eng, infra-ops]
 licence_type: open-source
-maturite: production
+maturite: beta
 langage: Python
 alternatives: []
 complements: ["[[Cisco MCP Scanner]]"]
@@ -23,7 +23,7 @@ url_repo: https://github.com/NVIDIA/SkillSpector
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Python | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI Python | open-source | en ligne de commande, rien à héberger | beta | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
