@@ -5,16 +5,16 @@
 
 # LLM, agents, RAG
 agent oubli, bot oubli, oublie tout, se souv, souvien, retenir conversation, rappel conversation = agent memory mémoire pour agents
-invent, raconte n importe quoi, dit n importe quoi, bobard, reponses fausses = hallucinations LLM
+invent, raconte n importe quoi, dit n importe quoi, bobard, reponses fausses, repond n importe quoi = hallucinations LLM
 repond json, sort json, format fixe, toujours le meme format, reponse propre = structured outputs sortie structurée
 trouve pas document, mauvais passages, bons documents, bons passages, mauvais documents = reranking hybrid retrieval RAG
-question document, interroger mes documents, repond partir mes, chercher dans mes documents = RAG retrieval
+question document, interroger mes documents, repond partir mes, chercher dans mes documents, cite sources, citer sources = RAG retrieval
 couper texte, decouper texte, decouper document, morceaux texte = chunking strategies
-chatbot chez moi, sans envoyer donnees, modele chez moi, chatgpt maison, chatgpt chez, ia chez moi, ia en local, modele ma machine = plateformes LLM auto-hébergées serving LLM ollama
-trop gros carte graphique, tient pas memoire, rentre pas carte, tient pas carte, modele trop gros = quantification LLM dimensionner mémoire
+chatbot chez moi, sans envoyer donnees, modele chez moi, chatgpt maison, chatgpt chez, ia chez moi, ia en local, modele ma machine, modele langage mon pc, modele mon ordinateur, modele langage ordinateur, ia mon pc, ia mon ordinateur = plateformes LLM auto-hébergées serving LLM ollama
+trop gros carte graphique, tient pas memoire, rentre pas carte, tient pas carte, modele trop gros, tenir carte graphique, petite carte graphique, faible carte graphique, modele plus leger, alleger modele = quantification LLM dimensionner mémoire
 repond lentement, reponse lente, modele lent, met longtemps repondre = inference optimization LLM latence
 mots au fur, lettre par lettre, mot par mot, afficher au fur = streaming LLM server-sent events
-apprendre modele mon style, adapter modele mes donnees, specialiser modele, reentrainer modele langage = fine-tuning LLM LoRA
+apprendre modele mon style, adapter modele mes donnees, specialiser modele, reentrainer modele langage, apprendre modele ton, ecri comme nous, parle comme nous, ton entreprise, ton marque = fine-tuning LLM LoRA
 bien demander, formuler demande, ecrire consignes, bien parler ia = prompt engineering
 coute cher ia, facture ia, facture api, payer moins modele, coute cher modele = LLM caching routing cascading coût token
 plusieurs fournisseurs, changer de modele, un seul point entree modele = passerelle LLM LiteLLM
@@ -26,9 +26,9 @@ contenu choquant, reponses interdites, dire des betises, repondre hors sujet = g
 code dangereux, code ecrit par ia, executer code sans risque = sandboxing isolation d'exécution agent
 savoir si reponses bonnes, noter reponses, verifier reponses ia, qualite reponses = évaluation LLM eval metrics
 voir ce que fait agent, suivre appels modele, tracer agent = observabilité LLM
-question base donnees, parler base donnees, sans ecrire sql, sans savoir sql = text-to-SQL frameworks
+question base donnees, parler base donnees, sans ecrire sql, sans savoir sql, interroger base francais, base donnees francais, base sql francais = text-to-SQL frameworks
 assistant coder, ia code, ecrire code place, aide programmer = assistants de code IA
-brancher outils ia, connecter ia outils, donner acces outils = MCP protocol tool use
+brancher outils ia, connecter ia outils, donner acces outils, brancher assistant, connecter assistant, assistant acces, assistant outils internes = MCP protocol tool use
 
 # Documents, collecte
 document scann, papier scann, lire facture, texte image, texte photo, pdf scann, lire photo = OCR parsing de documents
@@ -37,7 +37,7 @@ coller pdf, fusionner pdf, signer pdf = Stirling PDF
 recuper site, aspir site, copier site, prix site, collecter page, recuper page = web scraping
 
 # Données
-excel lourd, excel trop, pandas rame, pandas lent, tableau enorme, fichier enorme, gros csv, csv enorme, tableau trop gros = manipulation de données dataframe polars
+excel lourd, excel trop, pandas rame, pandas lent, tableau enorme, fichier enorme, gros csv, csv enorme, tableau trop gros, fichier trop gros, fichier trop lourd, csv go, trop gros memoire = manipulation de données dataframe polars
 rentre pas memoire, plusieurs machines, repartir calcul, repartir travail = calcul distribué
 toutes les nuits, chaque nuit, tous les matins, tous les jours, chaque jour, chaque matin, planifier script, enchainer script, lancer automatiquement script = orchestrateurs data
 donnees fausses, donnees pourries, verifier donnees, donnees bizarres, controler donnees, donnees sales = qualité de données contrats de données
@@ -57,13 +57,13 @@ voir contenu base, ouvrir base, regarder dans base = clients de bases de donnée
 qui connait qui, relations entre personnes, relations entre gens, liens entre personnes = bases graphes
 mesures capteur, releves capteur, releve temperature = bases temporelles
 moteur recherche site, barre recherche, recherche rapide texte = moteurs de recherche
-chercher par sens, meme idee, textes proches, textes ressembl, sens similaire = recherche sémantique embeddings
+chercher par sens, meme idee, textes proches, textes ressembl, sens similaire, meme sujet, mots differents, mots sont pas les memes, autrement dit, dit autrement = recherche sémantique embeddings
 base sans serveur, base simple fichier, petite base = SQLite DuckDB
 requetes lentes, base lente, analyses lentes = bases colonnes OLAP
 
 # Machine learning
 prevoir vente, prevoir demande, prevoir mois, deviner vente, estimer vente, prevoir semaine, prochain mois = forecasting
-regrouper ressembl, groupes de clients, group semblable, clients ressembl, ranger par paquet, trouver groupe = clustering
+regrouper ressembl, groupes de clients, group semblable, clients ressembl, ranger par paquet, trouver groupe, regrouper client, regrouper gens, regrouper profil, groupe parmi, faire des groupes, profils clients = clustering
 pourquoi modele decision, pourquoi modele choisi, expliquer decision, expliquer modele, comprendre modele, boite noire = explicabilité des modèles SHAP
 marchait bien, se degrade, trompe de plus en plus, moins bon avant, moins bon temps = data drift monitoring de modèle
 apprend par coeur, bon entrainement mauvais, trop beau vrai, trop beau etre = compromis biais-variance data leakage validation croisée
@@ -76,6 +76,7 @@ recommand produit, proposer produit, suggerer, aimer aussi, plaire = systèmes d
 trop de colonnes, colonnes utiles, colonnes inutiles = sélection de variables réduction de dimension
 comportement bizarre, truc bizarre, choses bizarres, anormal, sort ordinaire, inhabituel, valeurs etranges = détection d'anomalies
 bientot casser, va casser, tomber en panne machine, panne avance, avant panne, avant casse, machine lache, use machine = maintenance prédictive RUL
+client partir, utilisateurs partir, clients partent, vont partir, clients quitt, utilisateurs quitt, resili, abonnes perdus, perdre clients = attrition churn classification tabulaire analyse de survie
 moteur vibre, vibration, bruit machine, bruit moteur = analyse vibratoire surveillance conditionnelle
 trier mail, trier message, classer texte, classer mail, ranger mail, avis positif, avis negatif = classification de texte
 trouver noms texte, reperer noms, noms personnes texte = NER étiquetage de séquence
@@ -84,11 +85,12 @@ sans partager donnees, donnees restent chez = apprentissage fédéré
 
 # Image, son
 piece abim, piece defectu, defaut photo, defaut piece, rayure, produit abim = détection d'anomalies visuelle inspection visuelle
-compter photo, compter objet, compter personne, reperer objet, trouver objet image, compter voiture = détection d'objets
+compter photo, compter objet, compter personne, reperer objet, trouver objet image, compter voiture, detecter objet, reperer sur image = détection d'objets
 suivre video, suivre personne, suivre voiture = suivi d'objets
 detourer, contour objet, enlever fond = segmentation
 reconnaitre meme personne, retrouver meme personne = metric learning ré-identification
 position corps, mouvement corps, posture = estimation de pose
+lire voix haute, parler application, faire parler, parler voix haute, voix artificielle, texte en voix = synthèse vocale TTS speech models
 transcri, voix texte, parole texte, dicter, dictee = speech models
 
 # Statistiques, décision
@@ -101,14 +103,14 @@ trajet camion, trajet livraison, livreur, tournee, itineraire = tournées de vé
 combien stock, rupture stock, garder en stock, jamais manquer, manquer produit = stock de sécurité réapprovisionnement
 combien commander, quand commander = quantité économique de commande réapprovisionnement
 planning equipe, planning employe, horaires equipe, emploi du temps, qui travaille quand = plannings de personnel
-ordre fabrication, quelle machine d abord, ordre des taches atelier = ordonnancement d'atelier
-meilleure combinaison, meilleur choix sous, repartir budget, repartir au mieux = optimisation sous contrainte solveurs
+ordre fabrication, quelle machine d abord, ordre des taches atelier, planifier production, planning production, planifier usine, planning atelier = ordonnancement d'atelier
+meilleure combinaison, meilleur choix sous, repartir budget, repartir au mieux, combien fabriquer, combien produire = optimisation sous contrainte solveurs
 
 # Serveurs, sécurité
 serveur tombe, serveur panne, serveur plante, site tombe, site marche encore, site repond plus, serveur va bien, etat serveur, serveur vivant = supervision uptime métriques monitoring serveur
 relire erreurs, messages erreur, comprendre plante = logs journalisation structurée
 gros fichier amazon, comme amazon, fichiers comme s3, stocker fichiers, stocker photo, stocker video, stocker image = stockage objet
-mot de passe code, mots de passe code, cacher mot passe, cle api code, cacher cle, ranger mot passe, stocker mot passe = gestion des secrets
+mot de passe code, mots de passe code, cacher mot passe, cle api code, cacher cle, ranger mot passe, stocker mot passe, cacher mot de passe, mot passe projet, cle dans git, cles git, mot passe git = gestion des secrets
 connecter une seule fois, seul mot de passe, meme compte, seul compte, seule connexion, page connexion = fournisseurs d'identité OAuth2
 marche chez moi pas, marche sur ma machine, marche pas chez, memes versions, installer pareil = Docker packaging environnements reproductibles
 plusieurs conteneurs, demarrer tout ensemble, lancer tout ensemble = Docker Compose

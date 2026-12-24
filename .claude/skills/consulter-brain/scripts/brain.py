@@ -128,7 +128,7 @@ def lexique() -> list[tuple[list[list[str]], str]]:
 def traduit(question: str) -> list[str]:
     """Les termes techniques que la question décrit sans les nommer."""
     lus = re.findall(r"[a-z0-9]+", plat(question))
-    present = lambda d: any(m == d or (len(d) >= 4 and m.startswith(d)) for m in lus)
+    present = lambda d: any(m in (d, d + "s") or (len(d) >= 4 and m.startswith(d)) for m in lus)
     return [t.strip() for groupes, t in lexique() if any(all(map(present, g)) for g in groupes)]
 
 
