@@ -49,13 +49,14 @@ Lire le message de l'utilisateur. Relever en silence : le type de projet (voir `
 
 Parcourir `generiques` dans l'ordre. Pour chaque question : la sauter si son `saute_si` apparaît dans le message, ou si son `si` n'est pas vrai. La question `git` ne se saute jamais.
 
-À la question `machine_finale`, lancer d'abord :
+Avant la première question, dans tous les cas (même si `machine_finale` se saute) :
 
 ```bash
 python3 S/scripts/sonde.py
 ```
 
-Montrer le résumé en trois ou quatre lignes, puis poser la question. Si la machine n'est pas la machine finale, poser les questions de la machine cible : GPU, mémoire, accès réseau. Sous WSL sans GPU détecté, demander si un GPU existe côté Windows.
+Montrer le résumé en trois ou quatre lignes à la question `machine_finale`, ou avec la première
+question si elle se saute. Si la machine n'est pas la machine finale, poser les questions de la machine cible : GPU, mémoire, accès réseau. Sous WSL sans GPU détecté, demander si un GPU existe côté Windows.
 
 Les services déjà en place (vLLM, Postgres, Docker, Redis…) sont des contraintes : ne pas proposer leur doublon.
 
@@ -127,7 +128,8 @@ Puis :
    `bash S/scripts/garde_fous.sh <projet> "<nom>" "<adresse>"`
    Le dossier doit déjà être un dépôt (`git init -b main <projet>`). Le script s'arrête sans rien
    changer si le projet a déjà ses propres contrôles. Il utilise `core.hooksPath` : si le projet
-   prend `pre-commit` ou Lefthook, appeler l'outil depuis `.githooks/pre-commit`.
+   prend `pre-commit` ou Lefthook, appeler l'outil depuis `.githooks/pre-commit`. Commiter
+   `.githooks/` ; dans un autre clone, `git config core.hooksPath .githooks` les réactive.
 2. Proposer le journal : une page `Projects/<projet>.md` dans le DevBrain (modèle `modeles/journal-projet.md`). **Seulement si l'utilisateur dit oui.** C'est la seule écriture permise dans le DevBrain, et elle se clôt avec `cloturer-brain`.
 3. Proposer le dépôt GitHub, **privé par défaut**, et son inscription dans le registre `floSa` (`setup/projets.json`). Créer et pousser **seulement sur un oui** : c'est visible de l'extérieur.
 4. Dire en trois lignes ce qui a été écrit et où, puis la suite : `cartographier-projet` et `generer-documentation` quand il y aura du code ; `consulter-brain` avant d'ajouter un outil, et pour noter un piège.
