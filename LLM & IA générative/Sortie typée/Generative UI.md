@@ -18,7 +18,7 @@ tags: [llm, structured-output, agents, streaming]
 
 ### Trois degrés de liberté
 - **Brancher un outil sur un composant** : le modèle appelle un outil, et le résultat est rendu par un composant écrit à l'avance. C'est la définition de l'AI SDK de Vercel.
-- **Composer depuis un catalogue** : le modèle émet une description de l'interface (JSON ou langage dédié) limitée aux composants déclarés, et un moteur de rendu l'affiche — A2UI (projet ouvert, dépôt `google/A2UI`), [[OpenUI]].
+- **Composer depuis un catalogue** : le modèle émet une description de l'interface (JSON ou langage dédié) limitée aux composants déclarés, et un moteur de rendu l'affiche — A2UI (projet ouvert, dépôt `a2ui-project/a2ui`, né chez Google), [[OpenUI]].
 - **Écrire le code** : le modèle produit HTML, CSS et JavaScript sur mesure (Leviathan et al., Google).
 
 ### Le flux
@@ -34,7 +34,7 @@ tags: [llm, structured-output, agents, streaming]
 - Valider la description avant de l'afficher, comme toute [[Structured outputs|sortie structurée]] : composant inconnu, propriété manquante, action non autorisée.
 - Le code généré est du code **non fiable** : bac à sable obligatoire.
 - Coût : la description de l'interface consomme des tokens de sortie, et le catalogue des composants des tokens d'entrée.
-- Limites mesurées par Google sur la génération libre : une minute ou plus par réponse parfois, des inexactitudes, et des pages faites par des experts humains restent préférées.
+- Limites relevées par Leviathan et al. sur la génération libre : souvent une minute ou deux par réponse, des erreurs JavaScript, CSS ou HTML occasionnelles, et un résultat en moyenne moins bon que celui d'experts humains, mais au moins comparable dans la moitié des cas.
 
 ## Approches voisines & alternatives
 
