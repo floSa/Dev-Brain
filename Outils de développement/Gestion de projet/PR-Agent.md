@@ -9,7 +9,7 @@ domaines: [ai-eng]
 licence_type: open-source
 maturite: beta
 langage: Python
-alternatives: []
+alternatives: ["[[Open Code Review]]"]
 complements: []
 tags: [code-review, llm, self-hosted]
 url_docs: https://docs.pr-agent.ai/
@@ -55,6 +55,7 @@ Outil de revue de code qui lit une pull request et répond par des commentaires,
 
 - voisin : [[Ollama]] — le serveur de modèles locaux que PR-Agent atteint par LiteLLM ; il garde le diff sur le réseau interne.
 - voisin : Kodus — autre revue de code par IA, cité en texte simple, non fiché dans le brain. Les offres propriétaires de revue, dont Qodo, sont hors du périmètre (règle 15).
+- [[Open Code Review]] — Outil de revue de code en ligne de commande d'Alibaba (Apache-2.0, Go) — des étapes déterministes choisissent les fichiers, les regroupent et leur associent des règles, puis un agent LLM produit des commentaires placés à la ligne, sur un diff Git ou des fichiers entiers, avec un modèle au choix ou celui de l'agent de code hôte. — revue du diff en local ou en CI, avec sélection des fichiers et placement des commentaires hors du modèle.
 
 ## Ressources
 
