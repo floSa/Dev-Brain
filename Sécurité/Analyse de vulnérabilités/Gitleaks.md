@@ -80,3 +80,4 @@ Outil en ligne de commande qui cherche des **secrets en dur** — mots de passe,
 - [[Supply chain logicielle et SBOM]] — la notion : ce qu'un scanner voit et ne voit pas
 - [[Comparatif - Scanners de sécurité]] — Trivy, Grype, Gitleaks, Semgrep et Dependency-Track par usage
 - [[Gestion des secrets]] — la notion voisine : que faire d'un secret détecté, où le ranger ensuite
+- [[Honeytokens]] — les faux secrets posés en leurre, qu'un scan relèvera comme les vrais
