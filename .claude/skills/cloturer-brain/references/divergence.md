@@ -56,7 +56,7 @@ Le critère n'est pas « ce qui a l'air facile », c'est **qui écrit le fichier
 
 | Famille | Fichiers | Qui l'écrit | Résolution |
 |---|---|---|---|
-| Entièrement générés | `AI/index/brain-index.json`, `brain-index.md`, `liens.md`, `carte.md`, `carte/*.md` | `build_index`, `build_links`, `build_carte` | garder un côté (n'importe lequel), **puis régénérer** |
+| Entièrement générés | `AI/index/brain-index.json`, `brain-index.md`, `liens.md`, `carte.md`, `carte/*.md` | `build_index`, `build_links`, `build_carte` | garder un côté (`git checkout --ours -- <fichier>`), **puis régénérer** |
 | Zones générées d'un fichier écrit à la main | zone `<!-- AUTO -->` des hubs (hub de chaque dossier, `Métiers/*`, `Comparatifs/Comparatifs.md`) ; zone `<!-- AUTO:BANDEAU -->` des briques ; zone `/* AUTO */` de `.obsidian/snippets/roles.css` | `build_mocs`, `build_bandeau`, `build_couleurs` | **si tous les marqueurs tombent entre les balises** : garder un côté des seuls blocs en conflit, **puis régénérer**. Un marqueur hors balises = corps écrit à la main → dernière ligne du tableau |
 | Vocabulaire et compteurs, écrits à la main | `brain.yml`, `Documentation/general/taxonomie.md`, `Documentation/general/tags.md`, `Home.md` | personne d'autre que les conversations | **garder les ajouts des deux côtés**, selon les règles ci-dessous |
 | Tout le reste, écrit à la main | corps d'un hub (hors zone), briques, notions, patterns, règles, tout autre fichier de `Documentation/`, `AI/index/fraicheur.json` (écrit par `sonder_amont.py`, hors clôture : rien ne le régénère ici) | — | **s'arrêter et demander** : `git merge --abort` |
@@ -130,7 +130,7 @@ serait annoncer un état faux. Quatre relevés, aucun recopié d'un message de c
 |---|---|---|
 | `N_base` | la base de la branche, avant d'écrire | déjà relevé au début du travail (étape 2) |
 | `N_branche` | la branche, après ses écritures, **avant** la fusion | déjà relevé à l'étape 2 |
-| `N_origin` | `origin/main` | checkout jetable : `git worktree add --detach <dossier-jetable> origin/main`, lancer `check_brain.py` dedans, puis `git worktree remove --force <dossier-jetable>` (27 s mesurés) |
+| `N_origin` | `origin/main` | checkout jetable : `d=$(mktemp -d)/base ; git worktree add --detach "$d" origin/main`, lancer `check_brain.py` dedans, puis `git worktree remove "$d"` (27 s mesurés) |
 | `N_fusion` | l'état fusionné, **après** régénération | `uv run AI/scripts/check_brain.py 2>&1 \| tail -1`, **c'est le seul compte qui s'annonce** |
 
 Verdict : `N_fusion ≤ N_origin + (N_branche − N_base)`. Mesuré : base 152, A seul 154, B
