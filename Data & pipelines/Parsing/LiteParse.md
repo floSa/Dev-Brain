@@ -6,7 +6,7 @@ pitch: "Parseur de documents local de LlamaIndex (Apache-2.0, cœur Rust) : text
 categorie: data/parsing
 famille: paquet
 licence_type: open-source
-maturite: production
+maturite: beta
 langage: Rust
 alternatives: ["[[LlamaParse]]", "[[Docling]]", "[[pdf-inspector]]"]
 complements: []
@@ -22,7 +22,7 @@ url_repo: https://github.com/run-llama/liteparse
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Librairie Rust | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+| Librairie Rust | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
