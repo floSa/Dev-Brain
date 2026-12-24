@@ -253,6 +253,9 @@ ne l'est pas : proposer, et attendre.
 
    Confronter les deux listes, et **rendre compte des trois cas** :
 
+   Chercher aussi les pages qui citaient l'outil en texte simple (`grep -rnw "<X>" --include="*.md"
+   --exclude-dir=.claude --exclude-dir=AI .`) : « <X> (hors brain) » devient un lien (dans une notion : le proposer).
+
    | Cas | Ce qu'on en fait |
    |---|---|
    | Fichier du dossier **touché** | normal, il est dans le rayon |
