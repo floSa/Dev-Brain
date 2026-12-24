@@ -59,7 +59,7 @@ Le critère n'est pas « ce qui a l'air facile », c'est **qui écrit le fichier
 | Entièrement générés | `AI/index/brain-index.json`, `brain-index.md`, `liens.md`, `carte.md`, `carte/*.md` | `build_index`, `build_links`, `build_carte` | garder un côté (n'importe lequel), **puis régénérer** |
 | Zones générées d'un fichier écrit à la main | zone `<!-- AUTO -->` des hubs (hub de chaque dossier, `Métiers/*`, `Comparatifs/Comparatifs.md`) ; zone `<!-- AUTO:BANDEAU -->` des briques ; zone `/* AUTO */` de `.obsidian/snippets/roles.css` | `build_mocs`, `build_bandeau`, `build_couleurs` | **si tous les marqueurs tombent entre les balises** : garder un côté des seuls blocs en conflit, **puis régénérer**. Un marqueur hors balises = corps écrit à la main → dernière ligne du tableau |
 | Vocabulaire et compteurs, écrits à la main | `brain.yml`, `Documentation/general/taxonomie.md`, `Documentation/general/tags.md`, `Home.md` | personne d'autre que les conversations | **garder les ajouts des deux côtés**, selon les règles ci-dessous |
-| Tout le reste, écrit à la main | corps d'un hub (hors zone), briques, notions, patterns, règles, tout autre fichier de `Documentation/`, `AI/index/fraicheur.json` (écrit par `verifier_fraicheur.py`, hors clôture : rien ne le régénère ici) | — | **s'arrêter et demander** : `git merge --abort` |
+| Tout le reste, écrit à la main | corps d'un hub (hors zone), briques, notions, patterns, règles, tout autre fichier de `Documentation/`, `AI/index/fraicheur.json` (écrit par `sonder_amont.py`, hors clôture : rien ne le régénère ici) | — | **s'arrêter et demander** : `git merge --abort` |
 
 **Distinguer zone et corps** — à lancer sur chaque fichier de la deuxième ligne, avant de toucher à quoi que ce soit :
 
