@@ -1,7 +1,7 @@
 ---
 role: notion
 nom: Perceptron et MLP
-alias: [Perceptron, MLP, Multi-Layer Perceptron, Perceptron multicouche, Réseau de neurones, Feedforward network, MLPClassifier, Fonctions d'activation, Fonction d'activation, ReLU, GELU, SwiGLU]
+alias: [Perceptron, MLP, Multi-Layer Perceptron, Perceptron multicouche, Réseau de neurones, Feedforward network, MLPClassifier]
 categorie: ml/socle
 domaines: [data-sci, ml-eng]
 tags: [supervised, deep-learning, classification, regression]
@@ -25,13 +25,9 @@ tags: [supervised, deep-learning, classification, regression]
 - C'est le renversement fondamental face aux modèles classiques : on ne conçoit plus les variables ([[Ingénierie des caractéristiques]]), on les laisse émerger.
 
 ### Les fonctions d'activation
-- **Sigmoïde** $1/(1+e^{-z})$, sortie dans $]0,1[$, et **tanh**, sortie dans $]-1,1[$ — historiques. Elles saturent aux extrêmes : la dérivée tend vers 0 et le gradient s'éteint à travers les couches.
-- **ReLU** $\max(0, z)$ — le défaut d'un MLP. Calcul trivial, dérivée égale à 1 côté positif. Revers : un neurone dont l'entrée reste négative ne reçoit plus aucun gradient (« neurone mort »).
-- **Leaky ReLU** — $z$ si $z>0$, sinon $\alpha z$ avec $\alpha$ petit : un filet de gradient subsiste côté négatif.
-- **GELU** $z\,\Phi(z)$, avec $\Phi$ la fonction de répartition de la loi normale centrée réduite — une ReLU lisse, qui pondère l'entrée par sa valeur au lieu de la couper sur son signe (Hendrycks et Gimpel, 2016).
-- **SwiGLU** $\mathrm{Swish}(xW) \odot xV$, avec $\mathrm{Swish}(z) = z\,\sigma(\beta z)$ — pas une fonction terme à terme : une **couche à porte**, deux projections linéaires dont l'une module l'autre. Shazeer (2020) mesure que des variantes de ce type, dans le bloc feed-forward d'un [[Transformer architectures|Transformer]], améliorent parfois la qualité face à ReLU et GELU.
-- **Softmax** $e^{z_i}/\sum_j e^{z_j}$ — transforme un vecteur de scores en probabilités qui somment à 1. Elle porte sur toute la couche, pas sur un neurone.
-- **Choisir** : en couche cachée, ReLU par défaut, Leaky ReLU ou GELU si des neurones meurent ; en sortie, rien (régression), sigmoïde (binaire ou multi-étiquette), softmax (multiclasse, une seule classe).
+- **ReLU** $\max(0, z)$ — le défaut. Simple, gradient qui ne s'évanouit pas côté positif. Risque de « neurones morts » (bloqués à 0), d'où LeakyReLU / GELU.
+- **Sigmoïde / tanh** — historiques, saturent aux extrêmes et tuent le gradient dans les réseaux profonds. À réserver aux couches de sortie.
+- **Couche de sortie** : rien (régression), sigmoïde (binaire), softmax (multiclasse).
 
 ### La rétropropagation
 - Le réseau apprend par [[Gradient descent|descente de gradient]]. La rétropropagation n'est que la règle de dérivation des fonctions composées appliquée efficacement, de la sortie vers l'entrée, en réutilisant les calculs intermédiaires.
@@ -76,12 +72,9 @@ tags: [supervised, deep-learning, classification, regression]
 - [[Types de données et choix de modèle]] — quand un réseau se justifie.
 - [[Rétropropagation et différentiation automatique]] — comment le gradient d'un MLP se calcule, couche par couche.
 - [[Histoire de l'IA (1943-2026)]] — le perceptron de 1957-1958, le livre de 1969, la rétropropagation de 1986 et leurs prétendants.
-- [[Grokking]] — la généralisation qui arrive longtemps après que le réseau a mémorisé ses données.
 
 ## Pour aller plus loin
 
 - Rosenblatt (1958) — *The Perceptron* ; Minsky & Papert (1969) — *Perceptrons* : le livre qui montra la limite du XOR et gela le domaine.
 - Rumelhart, Hinton, Williams (1986) — *Learning representations by back-propagating errors*.
-- Hendrycks et Gimpel (2016) — *Gaussian Error Linear Units (GELUs)* : https://arxiv.org/abs/1606.08415
-- Shazeer (2020) — *GLU Variants Improve Transformer* : https://arxiv.org/abs/2002.05202
 - Goodfellow, Bengio, Courville — *Deep Learning*, ch. 6 (Deep Feedforward Networks).

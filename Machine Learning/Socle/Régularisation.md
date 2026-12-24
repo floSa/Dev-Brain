@@ -58,7 +58,6 @@ tags: [regularization, linear-model, supervised]
 - AIC/BIC, réduction de dimension ([[PCA]]) — autres parades à la sur-dimension.
 - [[Double descente et généralisation des grands modèles]] — la régularisation efface-t-elle la double descente ? Ridge optimale monotone en régression linéaire isotrope (Nakkiran et al. 2021).
 - Voir aussi : [[Méthodes à noyau]]
-- [[Grokking]] — quand la pénalité sur les poids et la durée d'entraînement font apparaître la généralisation bien après la mémorisation.
 
 ## Pour aller plus loin
 
