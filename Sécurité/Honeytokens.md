@@ -23,12 +23,10 @@ tags: [secrets-management, self-hosted]
 ### L'alerte
 - Le leurre renvoie vers un service qui prévient à l'usage (courriel ou webhook). Pour des clés AWS, l'alerte passe par la journalisation d'Amazon et peut arriver 2 à 30 minutes après.
 
+- La valeur du signal vient d'un usage légitime nul : très peu de fausses alertes, tant que les outils et les collègues ne touchent pas au leurre.
+
 ### Où les poser
 - Là où seul un intrus fouillerait : dépôt privé, poste de développeur, partage de fichiers, coffre.
-
-## Les maths, simplement
-
-- Pas de formule : la valeur du signal vient d'un taux d'usage légitime nul, donc de très peu de fausses alertes, tant que les outils et les collègues ne touchent pas au leurre.
 
 ## En pratique
 
@@ -36,7 +34,7 @@ tags: [secrets-management, self-hosted]
 - Un leurre doit être crédible et ne donner **aucun droit réel**.
 - Un scanner comme [[Gitleaks]] ou un antivirus peut le lever : prévoir l'exception, sans commentaire qui le désigne comme leurre dans le dépôt.
 - D3FEND recommande de les entretenir et de les intégrer à un environnement leurre surveillé.
-- Sur site, Canarytokens s'auto-héberge (Docker, GPL-3.0 avec clauses ajoutées par l'éditeur) ; le service public canarytokens.org est gratuit.
+- Canarytokens s'auto-héberge (Docker, GPL-3.0 avec clauses ajoutées par l'éditeur), mais demande un nom de domaine et un hôte joignable depuis Internet ; les leurres de clés AWS y sont désactivés sans une infrastructure AWS dédiée. Le service public canarytokens.org est gratuit.
 - Détecter n'est pas répondre : il faut décider d'avance qui reçoit l'alerte et quoi couper.
 
 ## Approches voisines & alternatives
