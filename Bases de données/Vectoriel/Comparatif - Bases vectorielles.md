@@ -21,6 +21,7 @@ tags: [vector-db]
 - [[LanceDB]] — embarquée sur le format colonnaire Lance : vecteurs et données multimodales dans la même table, sur stockage objet.
 - [[Chroma]] — embarquée elle aussi, mais textuelle : collections, métadonnées et persistance en API minimale, et elle monte mal en charge.
 - [[Faiss]] — pas un serveur : index en mémoire in-process, sans métadonnées ni filtrage, mais le plus large choix de familles d'index et le GPU.
+- [[LEANN]] — ne **stocke pas les vecteurs** : il les recalcule à la recherche, pour un index bien plus petit au prix de la latence.
 - [[hnswlib]] — HNSW nu, header-only, sans dépendance hors C++11, index incrémental.
 - [[ScaNN]] — quantification anisotrope pour le produit scalaire (MIPS), au prix d'une optimisation x86/AVX.
 - [[Annoy]] — index mmap partageable entre process, mais immuable après `build()` et en mode maintenance.

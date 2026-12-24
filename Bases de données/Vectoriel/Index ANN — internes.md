@@ -58,6 +58,7 @@ tags: [ann, vector-db, embeddings]
 - [[Bases de données vectorielles]] — le concept englobant ; ces index sont son moteur de recherche.
 - [[Faiss]] — la boîte à outils de référence (HNSW, IVF, PQ, OPQ, GPU).
 - [[hnswlib]] — HNSW « nu », minimal et incrémental.
+- [[LEANN]] — graphe élagué sans vecteurs stockés, recalculés pendant le parcours : l'arbitrage stockage contre calcul.
 - [[ScaNN]] — quantification anisotrope, état de l'art sur le produit scalaire.
 - [[embeddings]] — les vecteurs que ces index organisent et recherchent.
 - Alternative : k-NN **exact** (force brute / `IndexFlat`) — rappel parfait, viable seulement à petit volume.

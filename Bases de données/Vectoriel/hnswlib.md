@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: production
 langage: C++
-alternatives: ["[[Faiss]]", "[[Annoy]]", "[[ScaNN]]", "[[Chroma]]"]
+alternatives: ["[[Faiss]]", "[[Annoy]]", "[[ScaNN]]", "[[Chroma]]", "[[LEANN]]"]
 complements: []
 tags: [vector-db, ann, embedded, in-memory]
 url_docs: https://pypi.org/project/hnswlib/
@@ -60,6 +60,7 @@ exposés directement.
 - [[ScaNN]] — Bibliothèque ANN de Google à quantification anisotrope — débit/rappel à l'état de l'art sur gros volumes.
 - [[Chroma]] — Base vectorielle légère et embarquée, du notebook au serveur — l'option la plus simple pour prototyper un RAG.
 - [[Lucene]] — voisin : bibliothèque de recherche plein texte qui embarque sa propre implémentation HNSW, quand l'index vectoriel doit vivre à côté d'un index inversé.
+- [[LEANN]] — Index vectoriel en bibliothèque Python qui ne stocke pas les embeddings mais les recalcule à la recherche sur un graphe élagué : un index bien plus petit pour du RAG sur poste personnel ; MIT.
 
 ## Ressources
 

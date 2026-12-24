@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: production
 langage: C++
-alternatives: ["[[hnswlib]]", "[[Annoy]]", "[[ScaNN]]", "[[Chroma]]"]
+alternatives: ["[[hnswlib]]", "[[Annoy]]", "[[ScaNN]]", "[[Chroma]]", "[[LEANN]]"]
 complements: []
 tags: [vector-db, ann, embedded, in-memory]
 url_docs: https://faiss.ai
@@ -60,6 +60,7 @@ fin : mal posé, il rend le rappel ou la latence catastrophiques.
 - [[Annoy]] — Bibliothèque ANN de Spotify, index sur disque mmap — simple et stable, désormais en mode maintenance.
 - [[ScaNN]] — Bibliothèque ANN de Google à quantification anisotrope — débit/rappel à l'état de l'art sur gros volumes.
 - [[Chroma]] — Base vectorielle légère et embarquée, du notebook au serveur — l'option la plus simple pour prototyper un RAG.
+- [[LEANN]] — Index vectoriel en bibliothèque Python qui ne stocke pas les embeddings mais les recalcule à la recherche sur un graphe élagué : un index bien plus petit pour du RAG sur poste personnel ; MIT.
 
 ## Ressources
 
