@@ -12,8 +12,8 @@ langage: Python
 alternatives: []
 complements: []
 tags: [generative-model, diffusion, gpu, self-hosted]
-url_docs: https://github.com/ace-step/ACE-Step-1.5
-url_repo: https://github.com/ace-step/ACE-Step-1.5
+url_docs: https://github.com/ACE-Music/ACE-Step-1.5
+url_repo: https://github.com/ACE-Music/ACE-Step-1.5
 ---
 
 # ACE-Step
@@ -49,7 +49,7 @@ de 4 milliards de paramètres est sortie en avril 2026.
 
 ## Ressources
 
-- Dépôt — https://github.com/ace-step/ACE-Step-1.5
+- Dépôt — https://github.com/ACE-Music/ACE-Step-1.5
 - Papier — https://arxiv.org/abs/2602.00744 (ACE-Step 1.5: Pushing the Boundaries of Open-Source Music Generation)
 
 ## Voir aussi
