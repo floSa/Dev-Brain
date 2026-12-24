@@ -24,6 +24,19 @@ git -C "$projet" rev-parse --git-dir >/dev/null 2>&1 || {
   exit 1
 }
 
+# Des contrôles déjà en place ne sont jamais écrasés ni débranchés en silence.
+chemin="$(git -C "$projet" config core.hooksPath || true)"
+if [ -n "$chemin" ] && [ "$chemin" != ".githooks" ]; then
+  echo "core.hooksPath vaut déjà « $chemin ». Rien n'est changé : fusionner à la main." >&2
+  exit 1
+fi
+for h in "$projet/.githooks/commit-msg" "$projet/.githooks/pre-commit"; do
+  if [ -e "$h" ] && ! grep -qE "^# Refuse (tout trailer|un commit dont)" "$h"; then
+    echo "$h existe déjà. Rien n'est changé : fusionner à la main." >&2
+    exit 1
+  fi
+done
+
 git -C "$projet" config --local user.name "$nom"
 git -C "$projet" config --local user.email "$adresse"
 
