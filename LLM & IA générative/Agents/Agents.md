@@ -29,6 +29,7 @@ tags: [agents, multi-agent, tool-use, agent-memory, llm]
 - Des sorties typées et validées, une base de code Python déjà typée → [[PydanticAI]].
 - Le minimum viable, agnostique du fournisseur, tracing inclus → [[OpenAI Agents SDK]].
 - Une boucle courte à lire en entier, l'action écrite en Python → [[smolagents]], avec sandbox.
+- Trop d'outils ou de résultats intermédiaires dans le contexte → [[Code Mode]] : le modèle écrit un script qui les appelle, dans un bac à sable.
 - Une tâche longue qui déborde la fenêtre, avec fichiers et sous-agents déjà câblés, sur le modèle de son choix → [[Deep Agents]].
 - Le même harnais que Claude Code, embarqué dans mon application, sur Claude uniquement → [[Claude Agent SDK]].
 - Un agent de recherche approfondie à étudier de bout en bout → [[open_deep_research]], en sachant que son dépôt est archivé ; pour construire, partir de [[Deep Agents]].

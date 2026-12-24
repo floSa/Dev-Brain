@@ -74,6 +74,7 @@ local, fournisseurs du Hub, OpenAI et Anthropic via [[LiteLLM]]) et compatible M
 - [[Agent patterns]] — patrons d'architecture d'agents
 - [[agent-loops]] — la boucle perception / action d'un agent
 - [[Tool use patterns]] — patrons d'appel d'outils
+- [[Code Mode]] — la notion : le modèle écrit un script qui appelle les outils
 - [[Multi-agent systems]] — systèmes à plusieurs agents coopérants
 - [[Agent memory]] — mémoire persistante d'agent
 - [[Sandboxing de code généré]] — isoler l'exécution du code produit par un LLM
