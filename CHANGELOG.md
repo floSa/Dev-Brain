@@ -17,8 +17,9 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/).
 
 ### 2026-12-24 — Se repérer dans le brain
 - `AI/scripts/build_couleurs.py` : l'arborescence Obsidian est colorée par `role:`. L'extrait `roles.css` visait encore `Dev/` et `Wiki/`, supprimés en v3 : plus rien n'était coloré.
-- `Explorer.md` et `Explorer.base` : outils au hasard, par rayon, wiki, comparatifs, abandonnés.
+- `Explorer.md` et `Explorer.base` : outils au hasard, par dossier, wiki, comparatifs, abandonnés.
 - `Autour.base` : dans le panneau de droite, les pages liées à la page ouverte.
+- `docs/guide-obsidian.md` : mode d'emploi de la fenêtre, avec captures.
 - `planifier-projet` : `version_python.py` choisit la version de Python la plus récente que tous les packages acceptent.
 
 ### 2026-12-23 — Le brain se lit et apprend depuis les projets

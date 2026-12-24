@@ -30,6 +30,7 @@ git clone https://github.com/floSa/DevBrain.git ~/DevBrain
 | Guide | Pour quoi |
 |---|---|
 | [Manuel d'utilisateur](docs/manuel-utilisateur.md) | ce que tu as sous les yeux : les six rôles, la dérivation du chemin, comment lire une fiche et un comparatif |
+| [Se repérer dans Obsidian](docs/guide-obsidian.md) | les trois zones de la fenêtre, les couleurs, comment retrouver un outil oublié |
 | [Enrichir le brain](docs/guide-enrichissement.md) | ajouter une techno, et ce que ça déclenche autour — une page ne s'ajoute jamais seule |
 | [S'en servir depuis un projet](docs/guide-projet.md) | contraindre l'IA qui code avec ce que tu as déjà évalué |
 

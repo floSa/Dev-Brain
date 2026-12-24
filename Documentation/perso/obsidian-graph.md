@@ -7,14 +7,8 @@ tags: [meta, perso, obsidian]
 
 # Explorer le brain dans Obsidian
 
-## 0. L'installation qui marche (2026-12-24, Obsidian 1.16, aucun plugin)
-
-- **Gauche — l'arborescence en couleurs.** Réglages → Apparence → Extraits CSS → activer `roles`. Bleu = outil, vert = wiki, rouge = comparatif, orange = hub, barré = abandonné. La liste est générée par `AI/scripts/build_couleurs.py`.
-- **Centre — la page.** Pour redécouvrir : [[Explorer]].
-- **Droite — `Autour.base`**, glissé dans le panneau latéral : la liste des pages liées à celle du centre, avec leur résumé. Elle suit la page ouverte. Deux vues : *Pages liées*, *Même dossier*.
-- **Droite, dessous — le graphe local** (commande « Ouvrir le graphe local »), à la place du graphe global. Ses groupes de couleurs sont vides au départ : il ne reprend pas ceux du graphe global.
-
-Le graphe global sert à voir la forme du brain, pas à y chercher une page.
+Mode d'emploi de la fenêtre, avec captures : [[guide-obsidian|se repérer dans Obsidian]]. Cette page-ci
+détaille le code couleur du graphe.
 
 But : naviguer du général au précis (domaine → sous-domaine → fiche), et repérer les niveaux à la couleur.
 
