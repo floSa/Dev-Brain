@@ -64,3 +64,4 @@ Un moteur de navigateur indépendant, et non une surcouche de Chrome : mise en p
 - [[Web scraping]] — la notion
 - [[Scraping]] — le hub du dossier
 - [[Comparatif - Scraping]] — ce qui départage les briques du dossier
+- [[Agents de navigation web]] — la notion : comment un agent pilote un navigateur

@@ -78,3 +78,4 @@ framework de tests E2E.
 
 - [[Web scraping]] — la notion du dossier : rendu navigateur contre HTTP statique
 - [[Comparatif - Scraping]] — ce qui départage les outils du dossier
+- [[Agents de navigation web]] — quand un agent pilote le navigateur à la place d'un script

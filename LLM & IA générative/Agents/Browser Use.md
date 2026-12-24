@@ -73,3 +73,4 @@ défaut (`ANONYMIZED_TELEMETRY=false` la coupe).
 - [[Tool use patterns]] — la notion : comment un agent appelle des outils en boucle
 - [[Prompt injection]] — une page web lue par l'agent est une entrée non fiable
 - [[Web scraping]] — rendu navigateur contre HTTP statique
+- [[Agents de navigation web]] — la notion : ce que l'agent voit de la page, fiabilité, coût, injection

@@ -29,3 +29,4 @@ tags: [web-scraping, document-parsing, low-code]
 ## Voir aussi
 
 - [[Comparatifs]] — le hub qui réunit tous les comparatifs du brain, groupés par domaine.
+- [[Agents de navigation web]] — quand le parcours n'est pas connu d'avance et qu'un script ne suffit plus.
