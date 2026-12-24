@@ -118,8 +118,8 @@ ne l'est pas : proposer, et attendre.
 - `Documentation/general/taxonomie.md` — les **deux axes** de rangement : `categorie:` (le domaine, arbre D1→D14 ; le nombre de valeurs est en tête du fichier, ne pas le recopier) et `famille:` (la nature technique, 9 valeurs fermées, arbre F1→F9). Les deux se **dérivent** par arbre de décision, ils ne se choisissent pas à l'intuition. La section *Axe `role:`* y donne le vocabulaire des rôles. **C'est de la documentation, plus la source machine** : `brain.yml` déclare `vocabulaires.taxonomie.genere: true`, le validateur ne la relit pas. Une valeur ajoutée ici et pas dans `brain.yml` est refusée en dur ; une valeur ajoutée dans `brain.yml` et pas ici passe le validateur et laisse la documentation mentir (cf. *Procédure — nouvelle valeur de catégorie*).
 - `Documentation/general/tags.md` — vocabulaire de tags **fermé**. Piocher ici, ne jamais inventer.
 - `Documentation/general/themes.md` — vocabulaire `domaines:`.
-- `Templates/Service-Dev.md` (brique), `Templates/Concept-Wiki.md` (notion), `Templates/Pattern.md`, `Templates/Rule.md` — gabarits stricts.
-- `AI/design/brain-v3.md` §5 à §9 — les gabarits de page par `role:` ; `CLAUDE-build.md` pour les champs du frontmatter.
+- Brique : `AI/design/brain-v3.md` §6 (le corps) et `CLAUDE-build.md`, *Champs du frontmatter*. **Pas `Templates/Service-Dev.md`** : il porte encore l'ancien découpage.
+- `Templates/Concept-Wiki.md` (notion), `Templates/Pattern.md`, `Templates/Rule.md` ; `brain-v3.md` §5 à §9 pour les autres rôles.
 
 ## Conventions v3 non négociables
 
