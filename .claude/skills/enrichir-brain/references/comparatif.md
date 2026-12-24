@@ -28,6 +28,7 @@
   `Comparatifs/Comparatifs.md`, qui les réunit tous et n'est dans le rayon d'aucune
   insertion, puisqu'il vit à la racine.
 
+  - **`Home.md`** — son compte « N comparatifs » est écrit à la main : l'augmenter.
   - **Le hub — généré.** Sa zone AUTO se remplit depuis `role: comparatif` : `cloturer-brain`
     la régénère, rien à écrire à la main. Une liste tenue à la main mentirait dès ce
     comparatif-ci.
