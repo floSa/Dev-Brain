@@ -6,9 +6,15 @@
 ## Quand l'insertion promeut un dossier
 
 Quand l'issue est **FRANCHIT LE SEUIL** : l'insertion fait passer un sous-domaine à 5 pages
-pesantes et **promeut** un dossier. Ce n'est plus une insertion, c'est une réorganisation : le
-dossier se crée, ses pages y descendent par `git mv`, il prend un hub à son nom (`<Libellé>.md`,
-nom unique dans le vault). Le libellé est déjà lu dans `brain.yml`,
+pesantes et **promeut** un dossier. Ce n'est plus une insertion, c'est une réorganisation :
+
+1. toutes les pages de la valeur descendent dans le dossier par `git mv`, **comparatif et `.base` compris** ;
+2. il prend un hub `<Libellé>.md` (nom unique dans le vault), sur le modèle d'un hub voisin, qui se termine
+   par les deux lignes `<!-- AUTO:START -->` et `<!-- AUTO:END -->` : sans elles le hub reste vide, et ni
+   `check_brain` ni `check_arbo` ne le voient ;
+3. à la main : le corps du hub parent, et la ligne du domaine dans `Home.md` (compte et sous-domaine).
+
+Le libellé est déjà lu dans `brain.yml`,
 `axes.rangement.prefixes[<préfixe>].sous.<valeur>.libelle` — **il ne se cherche plus dans
 `SUB_LABEL`, qui n'existe plus**. **Le signaler à floSa avant de le faire.** Le plafond
 (`plafond_promotion`) est déjà appliqué par le script : un sous-domaine ne se promeut pas s'il
