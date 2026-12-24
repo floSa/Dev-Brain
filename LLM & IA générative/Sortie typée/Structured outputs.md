@@ -50,6 +50,7 @@ tags: [structured-output, llm, tool-use, data-validation]
 - [[PydanticAI]] — Framework d'agents typés de l'équipe Pydantic — agents model-agnostic à sorties structurées validées, injection de dépendances et type-safety Python ; pensé pour des apps LLM de production (Logfire, MCP, durable execution).
 - [[Outlines]] / [[Guidance]] — réalisent la sortie structurée par [[Constrained decoding|décodage contraint]] (validité garantie par construction, modèle sous contrôle).
 - [[Modèle de décision]] — un quatrième mécanisme : le modèle ne génère pas, il rend une probabilité par option déclarée à l'appel (type garanti, réponse non garantie).
+- [[Generative UI]] — le schéma décrit des composants d'interface : le modèle répond par un écran plutôt que par des données.
 
 ## Pour aller plus loin
 
