@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: production
 langage: Python
-alternatives: ["[[Unstructured]]", "[[LlamaParse]]", "[[Marker]]", "[[pdf-inspector]]", "[[OpenDataLoader PDF]]", "[[MinerU]]", "[[olmOCR]]"]
+alternatives: ["[[Unstructured]]", "[[LlamaParse]]", "[[Marker]]", "[[pdf-inspector]]", "[[OpenDataLoader PDF]]", "[[MinerU]]", "[[olmOCR]]", "[[LiteParse]]"]
 complements: ["[[PyMuPDF]]", "[[pdfplumber]]", "[[Tesseract]]", "[[EasyOCR]]", "[[Open WebUI]]", "[[RAGFlow]]", "[[Cognee]]"]
 tags: [document-parsing, rag, table-extraction, layout-analysis]
 url_docs: https://docling-project.github.io/docling/
@@ -64,6 +64,7 @@ natives LangChain et LlamaIndex pour le RAG.
 - [[OpenDataLoader PDF]] — Parseur PDF Java sous Apache 2.0 orienté données AI-ready : sortie déterministe en JSON à bounding boxes, Markdown et HTML avec ordre de lecture XY-Cut++, plus l'auto-tagging d'un PDF non balisé en Tagged PDF ; mode hybride optionnel qui route les pages complexes vers un backend IA.
 - [[MinerU]] — Extracteur de documents d'OpenDataLab vers Markdown, HTML, LaTeX et JSON : quatre niveaux de qualité, du traitement natif sur CPU jusqu'à un modèle vision-langage de 1,2 milliard de paramètres ; licence propre (Apache 2.0 plus conditions, seuils à 100 M d'utilisateurs ou 20 M$ de revenu mensuel), version 4.0 incompatible avec la 3.x.
 - [[olmOCR]] — Toolkit d'Ai2 qui convertit PDF et images en Markdown avec un modèle vision-langage de 7 milliards de paramètres affiné pour l'OCR : tableaux, équations et ordre de lecture, traitement en lot sur GPU via vLLM ; code et poids Apache 2.0, GPU obligatoire.
+- [[LiteParse]] — Parseur de documents local de LlamaIndex (Apache-2.0, cœur Rust) : texte positionné, Markdown et JSON à boîtes englobantes depuis PDF, Office et images, OCR sélectif sur CPU ; liaisons Python, Node et WASM.
 
 ### Compléments
 

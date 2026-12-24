@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: beta
 langage: Rust
-alternatives: ["[[PyMuPDF]]", "[[pdfplumber]]", "[[Docling]]", "[[Marker]]", "[[OpenDataLoader PDF]]"]
+alternatives: ["[[PyMuPDF]]", "[[pdfplumber]]", "[[Docling]]", "[[Marker]]", "[[OpenDataLoader PDF]]", "[[LiteParse]]"]
 complements: []
 tags: [pdf, document-parsing, ocr, markdown-conversion, layout-analysis]
 url_docs: https://firecrawl.github.io/pdf-inspector/
@@ -66,6 +66,7 @@ Type0/Identity-H.
 - [[Docling]] — Bibliothèque de conversion de documents d'IBM Research : compréhension fine de la mise en page et des tableaux (PDF, DOCX, PPTX…), export Markdown / HTML / JSON et intégrations gen AI ; modèles légers exécutables en local.
 - [[Marker]] — Convertisseur PDF (et Office, images) → Markdown / JSON / HTML rapide et précis, bâti sur les modèles OCR Surya ; pipeline vision multi-étapes orienté RAG, code GPL et poids de modèles à licence restreinte.
 - [[OpenDataLoader PDF]] — Parseur PDF Java sous Apache 2.0 orienté données AI-ready : sortie déterministe en JSON à bounding boxes, Markdown et HTML avec ordre de lecture XY-Cut++, plus l'auto-tagging d'un PDF non balisé en Tagged PDF ; mode hybride optionnel qui route les pages complexes vers un backend IA.
+- [[LiteParse]] — Parseur de documents local de LlamaIndex (Apache-2.0, cœur Rust) : texte positionné, Markdown et JSON à boîtes englobantes depuis PDF, Office et images, OCR sélectif sur CPU ; liaisons Python, Node et WASM.
 
 ## Ressources
 

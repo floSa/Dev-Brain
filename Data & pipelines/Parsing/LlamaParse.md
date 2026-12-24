@@ -10,7 +10,7 @@ hosted: [managed]
 maturite: production
 langage: Python
 scaling: serverless
-alternatives: ["[[Unstructured]]", "[[Docling]]", "[[Marker]]"]
+alternatives: ["[[Unstructured]]", "[[Docling]]", "[[Marker]]", "[[LiteParse]]"]
 complements: []
 tags: [document-parsing, rag, ocr]
 url_docs: https://docs.cloud.llamaindex.ai/
@@ -61,6 +61,7 @@ privé** existe en entreprise.
 - [[Unstructured]] — Boîte à outils ETL open-source pour documents : partitionne plus de 60 formats (PDF, Office, HTML, e-mails, images) en éléments structurés et typés (titres, paragraphes, tableaux, listes) prêts à chunker et embarquer pour le RAG.
 - [[Docling]] — Bibliothèque de conversion de documents d'IBM Research : compréhension fine de la mise en page et des tableaux (PDF, DOCX, PPTX…), export Markdown / HTML / JSON et intégrations gen AI ; modèles légers exécutables en local.
 - [[Marker]] — Convertisseur PDF (et Office, images) → Markdown / JSON / HTML rapide et précis, bâti sur les modèles OCR Surya ; pipeline vision multi-étapes orienté RAG, code GPL et poids de modèles à licence restreinte.
+- [[LiteParse]] — Parseur de documents local de LlamaIndex (Apache-2.0, cœur Rust) : texte positionné, Markdown et JSON à boîtes englobantes depuis PDF, Office et images, OCR sélectif sur CPU ; liaisons Python, Node et WASM. — le parseur local du même éditeur.
 
 ## Ressources
 
