@@ -320,7 +320,7 @@ def cmd_chercher(vault: Path, pages: list[dict], a) -> int:
     for s, p in res[: a.max]:
         u, r = projets_de(p, usage), lit_retours(vault, p["nom"])
         plus = "".join([" | DÉPRÉCIÉ" if p.get("maturite") == "deprecated" else "",
-                        f" | déjà dans : {', '.join(u[:4])}" if u else "", f" | {len(r)} retour(s)" if r else ""])
+                        f" | déjà dans : {', '.join(u[:4])}{f' (+{len(u) - 4})' if len(u) > 4 else ''}" if u else "", f" | {len(r)} retour(s)" if r else ""])
         pitch = resume(vault, p)
         print(f"- [{p['role']}] {p['nom']}{plus}\n  {pitch[:170]}{'…' if len(pitch) > 170 else ''}\n  {p['path']}")
     return 0
