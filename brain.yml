@@ -1618,6 +1618,22 @@ axes:
               (executer les pipelines qui lancent ces outils), de devops/conteneur
               (executer et orchestrer des conteneurs, heberger leurs images) et de
               security/secrets (chiffrer les secrets que ces fichiers referencent).
+          sauvegarde:
+            libelle: "Sauvegarde et restauration"
+            motif: >
+              Ouvert le 2026-12-24, accord de floSa sur la categorie. Rangee sous
+              devops/ et non sous storage/ : storage/sauvegarde aurait leve le
+              plafond de promotion de « Stockage » et deplace ses 14 pages.
+              Libelle « Sauvegarde et restauration » et non « Sauvegarde » seul :
+              une copie qu on ne sait pas relire ne protege de rien.
+            frontiere: >
+              Copier des donnees ou une machine pour les retrouver apres une
+              panne, une erreur ou une attaque : regles de copie, versions, copie
+              hors ligne, test de restauration, outils qui le font. Distinct de
+              storage/objet (l endroit ou une copie peut atterrir), de
+              data/fiabilite (versionner un jeu de donnees pour rejouer un
+              traitement) et de devops/infrastructure (reconstruire une machine
+              depuis des fichiers, sans ses donnees).
 
       - cle: observability
         dossier: "Observabilité"

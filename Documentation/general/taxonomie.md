@@ -12,7 +12,7 @@ Une page du brain est rangée sur **deux axes indépendants**, tous deux à voca
 
 | Axe | Question à laquelle il répond | Valeurs |
 |-----|-------------------------------|---------|
-| `categorie:` | **De quoi ça parle** — le domaine, le sujet | 122 valeurs sous le bloc `domaine`, plus 6 sous `skill/*` — cf. section *Axe `categorie:`* |
+| `categorie:` | **De quoi ça parle** — le domaine, le sujet | 123 valeurs sous le bloc `domaine`, plus 6 sous `skill/*` — cf. section *Axe `categorie:`* |
 | `famille:` | **Ce que c'est** — la nature de la chose | 9 valeurs, cf. section *Axe `famille:`* |
 
 `famille:` porte la **NATURE**, `categorie:` porte le **DOMAINE**. Les deux sont contrôlés par
@@ -170,7 +170,7 @@ Motif du refus de l'exonération : `categorie:` est un champ requis contrôlé (
 R7 (toute page atteignable depuis un MOC). Une exonération pour 2 pages sur 336 serait une
 exception que personne ne retient, au prix d'une page injoignable.
 
-## Axe `categorie:` — le domaine (122 valeurs, 20 préfixes de tête)
+## Axe `categorie:` — le domaine (123 valeurs, 20 préfixes de tête)
 
 `categorie:` répond à **une seule** question : *de quoi la page parle-t-elle ?* Elle ne dit
 rien de la nature de l'objet — c'est `famille:` qui la porte. Le vocabulaire est **fermé** et
@@ -201,7 +201,7 @@ web/{backend, frontend, api, proxy}
 ui/{data-app}
 network/{acces-distant, analyse, transfert}
 security/{recon, auth, secrets, analyse, ia}
-devops/{ci, conteneur, infrastructure}
+devops/{ci, conteneur, infrastructure, sauvegarde}
 observability/{supervision}
 automation/{no-code}
 docs/{capture, pdf}
@@ -677,6 +677,15 @@ valeurs disparues et ne sont pas reconduites.
   référencent) et de `devtools/config` (configuration **applicative**, pas celle d'un serveur).
   Libellé du dossier : « Infrastructure as code ». Sous le seuil de promotion à l'ouverture : les pages
   restent dans `DevOps/`.
+- `devops/sauvegarde` — **ouvert le 2026-12-24**, accord de floSa. Copier des données ou une machine
+  pour les **retrouver** après une panne, une erreur ou une attaque : règles de copie, versions, copie
+  hors ligne, test de restauration, et les outils qui le font. Rangé sous `devops/` par D10
+  (l'exploitation), et non sous `storage/` : D6 vise ce qui **fournit** du stockage, et une seconde
+  valeur sous `storage/` aurait déplacé les 14 pages de `Stockage/`. Distinct de `storage/objet`
+  (l'endroit où une copie peut atterrir), de `data/fiabilite` (versionner un jeu de données pour
+  rejouer un traitement) et de `devops/infrastructure` (reconstruire une machine depuis des fichiers,
+  sans ses données). Libellé du dossier : « Sauvegarde et restauration », sous le seuil de promotion à
+  l'ouverture : les pages restent dans `DevOps/`.
 - `observability/supervision` — surveiller du logiciel **déployé** : métriques, journaux, état
   des machines et des conteneurs, tableaux de bord, alertes. L'ancien découpage
   `log` / `metric` / `trace` / `infra` n'a jamais dépassé une page par valeur ; il est fusionné.
