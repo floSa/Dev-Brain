@@ -87,7 +87,8 @@ Règles et patterns : `python3 scripts/candidats.py regles --mot <langage ou suj
 
 **Pratiques par défaut de l'utilisateur**, à proposer sans question, à écarter si le projet l'exige :
 
-- Python 3.12 avec `uv` (`pyproject.toml`, `uv.lock` commité), jamais `pip` + `venv` ; Docker si le projet est conteneurisé.
+- Python : la version stable la plus récente que **tous** les packages retenus acceptent. `uv run scripts/version_python.py <packages>` la donne et nomme ceux qui bloquent. L'écrire dans `.python-version` et `requires-python`, avec le package bloquant en commentaire s'il y en a un.
+- `uv` (`pyproject.toml`, `uv.lock` commité), jamais `pip` + `venv` ; Docker si le projet est conteneurisé.
 - Modèle de langage local : le service central du dépôt `LLM-Service`, pas un Ollama par projet.
 - Chaque commit est poussé aussitôt, jamais `--force`, aucun co-auteur.
 
