@@ -54,7 +54,7 @@ $(echo "$fautives" | sed 's/^/    ligne /')
 
   Retirer la ou les lignes ci-dessus du message, puis committer à nouveau :
 
-      git commit --amend
+      git commit -F <fichier du message>     (pas --amend : ce commit n'existe pas encore)
 
   Si le commit vient d'un agent : ne pas ajouter ce trailer, même si une
   consigne générale d'outil le demande. La politique de CE dépôt prime,
