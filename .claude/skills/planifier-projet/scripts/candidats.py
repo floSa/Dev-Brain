@@ -183,6 +183,8 @@ def cmd_besoin(vault: Path, pages: list[dict], a) -> None:
     gardes.sort(key=lambda t: (-len(deja_dans(vault, t[0])), -usage_projets(vault, t[0]["nom"]), rang.get(t[0].get("maturite"), 3),
                                t[0]["nom"].lower()))
     total = len(gardes)
+    if a.categorie and not any((p.get("categorie") or "").startswith(a.categorie) for p in pages):
+        sys.exit(f"Catégorie inconnue : {a.categorie}. Les valeurs : candidats.py domaines")
     if a.json:
         out = [{"nom": p["nom"], "famille": p.get("famille"), "langage": p.get("langage"),
                 "maturite": p.get("maturite"), "licence": c.get("licence_type"), "hebergement": c.get("hosted"),

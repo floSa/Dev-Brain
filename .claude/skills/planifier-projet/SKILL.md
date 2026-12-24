@@ -28,7 +28,8 @@ Cadrer, choisir, initialiser. Dans cet ordre. Rien n'est écrit avant la validat
 - **Arrêt des questions** : quand la réponse suivante est prévisible, ou après 10 questions.
 - **Challenger une fois.** Si l'utilisateur choisit autre chose que ce que le DevBrain indique : une phrase (« Le brain donne Y pour ce cas : <raison>. Raison de X ? »), noter la réponse, puis suivre son choix. Jamais de débat en boucle.
 
-Fichiers de ce skill, à côté de ce fichier :
+Dans les commandes ci-dessous, remplacer `S` par le dossier de ce fichier (sous Windows, `python`
+au lieu de `python3`). Fichiers de ce skill :
 `questions.json` (la banque de questions), `scripts/sonde.py`, `scripts/candidats.py`,
 `scripts/garde_fous.sh`, `modeles/`. Le DevBrain se trouve par `--vault`, sinon
 `DEVBRAIN_PATH`, sinon le dossier parent si le skill y est, sinon les emplacements habituels
@@ -51,7 +52,7 @@ Parcourir `generiques` dans l'ordre. Pour chaque question : la sauter si son `sa
 À la question `machine_finale`, lancer d'abord :
 
 ```bash
-python3 scripts/sonde.py
+python3 S/scripts/sonde.py
 ```
 
 Montrer le résumé en trois ou quatre lignes, puis poser la question. Si la machine n'est pas la machine finale, poser les questions de la machine cible : GPU, mémoire, accès réseau. Sous WSL sans GPU détecté, demander si un GPU existe côté Windows.
@@ -69,11 +70,13 @@ C'est ici, et seulement ici, qu'on interroge le DevBrain. Procéder besoin par b
 1. Si le domaine est incertain, chercher en 2 à 4 termes techniques, avec le script du DevBrain :
    `python3 <vault>/.claude/skills/consulter-brain/scripts/brain.py chercher "<termes>"`.
    Sinon lire `AI/index/carte.md` (9 Ko) et le hub du domaine.
+   `<domaine>` ci-dessous est une valeur de `categorie:`, entière ou son début (`database/vecteur`,
+   `llm`) : `python3 S/scripts/candidats.py domaines` les liste.
 2. Lire le comparatif du domaine, s'il existe :
-   `python3 scripts/candidats.py comparatif --categorie <domaine>`
+   `python3 S/scripts/candidats.py comparatif --categorie <domaine>`
 3. Lister les candidats, filtrés par les réponses :
-   `python3 scripts/candidats.py besoin --categorie <domaine> --commercial <oui|non> --sur-site`
-   Ajouter `--langage`, `--famille`, `--exclure <déjà en place>` si utile.
+   `python3 S/scripts/candidats.py besoin --categorie <domaine> --commercial <oui|non> [--sur-site]`
+   `--sur-site` seulement si le cloud est exclu. Ajouter `--langage`, `--famille`, `--exclure <déjà en place>` si utile.
 4. Retenir 2 ou 3 candidats. N'ouvrir que leurs pages, et seulement les sections « Prendre si / Écarter si », « Limites à connaître » et « Retours » (`brain.py voir <nom>` les extrait).
 5. Vérifier la fraîcheur des deux finalistes : activité récente du dépôt, pas archivé. Si le réseau manque, le dire.
 6. Écarter ce qui est déjà en place, ce que la licence interdit, ce qui est déprécié. Dire pourquoi.
@@ -83,11 +86,11 @@ C'est ici, et seulement ici, qu'on interroge le DevBrain. Procéder besoin par b
 
 Proposer aussi 2 à 4 notions du DevBrain à relire avant de partir, prises dans le même dossier que les briques retenues. Seulement si elles aident.
 
-Règles et patterns : `python3 scripts/candidats.py regles --mot <langage ou sujet>`. Lire les lignes `MUST` des règles pertinentes.
+Règles et patterns : `python3 S/scripts/candidats.py regles [--mot <langage ou sujet>]` (sans `--mot`, toutes). Lire les lignes `MUST` des règles pertinentes.
 
 **Pratiques par défaut de l'utilisateur**, à proposer sans question, à écarter si le projet l'exige :
 
-- Python : la version stable la plus récente que **tous** les packages retenus acceptent. `uv run scripts/version_python.py <packages>` la donne et nomme ceux qui bloquent. L'écrire dans `.python-version` et `requires-python`, avec le package bloquant en commentaire s'il y en a un.
+- Python : la version stable la plus récente que **tous** les packages retenus acceptent. `uv run S/scripts/version_python.py <packages>` la donne et nomme ceux qui bloquent. L'écrire dans `.python-version` et `requires-python`, avec le package bloquant en commentaire s'il y en a un.
 - `uv` (`pyproject.toml`, `uv.lock` commité), jamais `pip` + `venv` ; Docker si le projet est conteneurisé.
 - Modèle de langage local : le service central du dépôt `LLM-Service`, pas un Ollama par projet.
 - Chaque commit est poussé aussitôt, jamais `--force`, aucun co-auteur.
@@ -121,7 +124,10 @@ Un choix technique (« base de données : Postgres ») va dans `documentation/de
 Puis :
 
 1. Régler l'identité git et installer les contrôles de commit (refus de tout co-auteur, refus de la mauvaise identité), avec l'accord de l'utilisateur :
-   `bash scripts/garde_fous.sh <projet> "<nom>" "<adresse>"`
+   `bash S/scripts/garde_fous.sh <projet> "<nom>" "<adresse>"`
+   Le dossier doit déjà être un dépôt (`git init -b main <projet>`). Le script s'arrête sans rien
+   changer si le projet a déjà ses propres contrôles. Il utilise `core.hooksPath` : si le projet
+   prend `pre-commit` ou Lefthook, appeler l'outil depuis `.githooks/pre-commit`.
 2. Proposer le journal : une page `Projects/<projet>.md` dans le DevBrain (modèle `modeles/journal-projet.md`). **Seulement si l'utilisateur dit oui.** C'est la seule écriture permise dans le DevBrain, et elle se clôt avec `cloturer-brain`.
 3. Proposer le dépôt GitHub, **privé par défaut**, et son inscription dans le registre `floSa` (`setup/projets.json`). Créer et pousser **seulement sur un oui** : c'est visible de l'extérieur.
 4. Dire en trois lignes ce qui a été écrit et où, puis la suite : `cartographier-projet` et `generer-documentation` quand il y aura du code ; `consulter-brain` avant d'ajouter un outil, et pour noter un piège.
