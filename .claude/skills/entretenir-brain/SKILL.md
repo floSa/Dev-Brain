@@ -40,7 +40,8 @@ uv run AI/scripts/check_brain.py --regle amont_concorde
 ```
 
 Lister les outils **archivés ou abandonnés dont la fiche dit encore `production`**, ceux que
-floSa utilise d'abord (`brain.py projets <nom>`). Proposer pour chacun : `deprecated` et son
+floSa utilise d'abord
+(`python3 .claude/skills/consulter-brain/scripts/brain.py projets <nom>`). Proposer pour chacun : `deprecated` et son
 remplaçant. `maturite:` appartient à floSa : ne la changer que sur son accord, par
 *mode mise à jour* d'`enrichir-brain`.
 
