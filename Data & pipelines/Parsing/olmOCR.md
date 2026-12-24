@@ -8,7 +8,7 @@ famille: cli
 licence_type: open-source
 maturite: beta
 langage: Python
-alternatives: ["[[MinerU]]", "[[Marker]]", "[[Docling]]", "[[PaddleOCR]]", "[[Surya]]", "[[Unlimited-OCR]]"]
+alternatives: ["[[MinerU]]", "[[Marker]]", "[[Docling]]", "[[PaddleOCR]]", "[[Surya]]"]
 complements: []
 tags: [ocr, document-parsing, pdf, markdown-conversion, vision-language, gpu, self-hosted]
 url_docs: https://github.com/allenai/olmocr
@@ -70,7 +70,6 @@ release depuis six mois.
 - [[Docling]] — Bibliothèque de conversion de documents d'IBM Research : compréhension fine de la mise en page et des tableaux (PDF, DOCX, PPTX…), export Markdown / HTML / JSON et intégrations gen AI ; modèles légers exécutables en local.
 - [[PaddleOCR]] — Boîte à outils OCR et parsing de documents de Baidu (PaddlePaddle) : pipeline détection-reconnaissance PP-OCRv6 sur des dizaines de langues, PP-StructureV3 pour tableaux, formules et mise en page, et modèle vision-langage PaddleOCR-VL de 0,9 milliard de paramètres ; Apache 2.0, CPU ou GPU.
 - [[Surya]] — Boîte à outils OCR de Datalab à base d'un modèle vision-langage de 650 millions de paramètres : texte, mise en page avec ordre de lecture et tableaux d'une page en plus de 90 langues ; code Apache-2.0, poids sous OpenRAIL-M modifiée (gratuit sous 5 M$ de revenu ou de financement), servi par vLLM ou llama.cpp.
-- [[Unlimited-OCR]] — Modèle vision-langage OCR de Baidu (environ 3,3 milliards de paramètres pour la version 2) qui lit toutes les pages d'un long document en une seule requête, en gardant un coût d'attention borné ; code et poids MIT, GPU NVIDIA.
 
 ## Ressources
 

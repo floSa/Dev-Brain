@@ -53,7 +53,6 @@ tags: [small-language-model, scaling-laws, llm, local-llm]
 - Modèle spécialisé pour l'edge : needle — 45 M paramètres en 2 bits, dédié à l'appel d'outils et à l'extraction structurée.
 - Choix du modèle selon la machine : [[llmfit]] — classe les modèles par tenue en mémoire, vitesse estimée, qualité et contexte, sur le matériel réellement disponible.
 - Voir aussi : [[Licences de modèles open weights]], Comparatif - Modèles de langage open weights, Gemma, Mistral, Qwen.
-- [[MiniMind]] — un très petit modèle à entraîner soi-même, pour étudier la chaîne complète.
 
 ## Pour aller plus loin
 

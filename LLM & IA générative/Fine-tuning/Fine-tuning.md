@@ -27,7 +27,6 @@ tags: [fine-tuning, alignment, reinforcement-learning, quantization, synthetic-d
 - Écrire ma boucle de post-training en Python, sur l'écosystème Hugging Face → [[TRL]].
 - La même chose sur TPU, en JAX → [[Tunix]].
 - Un fine-tune sans écrire de code d'entraînement, tout en YAML → [[Axolotl]].
-- Entraîner un petit modèle de zéro pour comprendre la chaîne → [[MiniMind]].
 - Couvrir beaucoup de modèles et de méthodes, avec une interface web → [[LLaMA-Factory]].
 - Tenir sur un seul GPU grand public, ou aller plus vite à matériel constant → [[Unsloth]].
 - Apprendre un format ou un ton → [[SFT]] ; aligner sur des préférences → [[RLHF and DPO]] ; optimiser un signal vérifiable → [[GRPO]].
