@@ -16,6 +16,7 @@ domaines: [data-eng, ai-eng]
 - Le **filtrage par métadonnées** est le vrai discriminant en production : filtrer *pendant* la recherche ou *après* ne donne pas les mêmes résultats à $k$ fixé.
 - **Ce qui ordonne le choix en production est ce que l'équipe devra exploiter** — sauvegarde, mise à jour, reconstruction d'index, supervision, incidents, coût — plus que la vitesse brute, et aucune mesure indépendante lue ne classe ces bases sur un même protocole ; [[Comparatif - Bases vectorielles]] en donne les axes. Le filtre d'accès, lui, est détaillé dans [[Droits d'accès dans un RAG]] : avec pgvector, 40 candidats et un filtre à 10 % laissent en moyenne 4 résultats.
 - Deux notions tiennent la théorie du dossier, à deux étages. [[Bases de données vectorielles]] décrit ce qu'un moteur fait — embeddings, ANN, filtrage, métadonnées ; [[Index ANN — internes]] décrit ce qui tourne dessous — HNSW, IVF, PQ et leurs réglages. Lire la première pour choisir une brique, la seconde pour régler celle qu'on a choisie.
+- Compresser les vecteurs stockés est un levier à part : [[TurboQuant]] code chaque coordonnée sur quelques bits sans apprentissage préalable.
 
 ## Choisir
 
