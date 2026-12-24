@@ -102,6 +102,9 @@ Distinct de :
 
 ## Pré-requis
 
+Le vault est le dépôt qui contient ce skill (`readlink -f` de ce dossier, trois niveaux au-dessus) :
+depuis un autre projet, s'y placer et lire son `CLAUDE.md` (quelles solutions entrent, pas de modèles).
+
 Mode **brain** (cf. `CLAUDE.md`). Le réservoir v1 est **hors du vault** depuis le lot 3
 (cf. `Documentation/perso/reservoir-v1.md`) — s'il réapparaît sous une forme ou une autre,
 c'est de la référence en lecture seule.
