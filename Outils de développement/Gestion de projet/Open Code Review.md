@@ -12,7 +12,7 @@ langage: Go
 alternatives: ["[[PR-Agent]]"]
 complements: []
 tags: [code-review, llm, agents]
-url_docs: https://open-codereview.ai/docs
+url_docs: https://open-codereview.ai
 url_repo: https://github.com/alibaba/open-code-review
 ---
 
@@ -55,7 +55,7 @@ La commande `ocr` lit un diff Git (espace de travail, branche, commit) et rend d
 
 ## Ressources
 
-- Documentation — https://open-codereview.ai/docs
+- Documentation — https://open-codereview.ai (menu Docs)
 - Dépôt — https://github.com/alibaba/open-code-review
 
 ## Voir aussi
