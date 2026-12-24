@@ -76,3 +76,4 @@ l'interface bridge de l'hôte, jamais sur l'interface physique.
 - [[Réseau]] — le hub du domaine
 - [[Web-Check]] — l'angle inverse : ce qu'un service expose, vu de l'extérieur
 - [[Docker]] — pour observer le trafic d'un conteneur, capturer sur l'interface bridge de l'hôte
+- [[Analyse du trafic réseau]] — la notion : paquets ou flux, où écouter, ce que le chiffrement laisse voir

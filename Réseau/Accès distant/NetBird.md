@@ -69,3 +69,4 @@ les groupes et le SSO.
 
 - [[Accès distant derrière un NAT]] — la notion du sujet
 - [[Comparatif - Accès distant]] — ce qui départage les outils
+- [[Segmentation réseau et confiance zéro]] — à quoi chacun a droit une fois connecté

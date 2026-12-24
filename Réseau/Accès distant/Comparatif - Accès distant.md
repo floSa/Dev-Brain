@@ -20,3 +20,4 @@ tags: [vpn]
 ## Voir aussi
 
 - [[Comparatifs]] — le hub qui réunit tous les comparatifs du brain, groupés par domaine.
+- [[Segmentation réseau et confiance zéro]] — découper le réseau et décider qui accède à quoi.

@@ -75,3 +75,4 @@ aussi. `editcap --discard-process-info` les retire avant de partager une capture
 ## Voir aussi
 
 - [[Réseau]] — le hub du domaine
+- [[Analyse du trafic réseau]] — la notion : paquets ou flux, où écouter, ce que le chiffrement laisse voir

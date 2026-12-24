@@ -70,3 +70,4 @@ DERP. Un seul réseau privé par serveur, pensé pour un usage personnel ou une 
 
 - [[Accès distant derrière un NAT]] — la notion du sujet
 - [[Comparatif - Accès distant]] — ce qui départage les outils
+- [[Segmentation réseau et confiance zéro]] — à quoi chacun a droit une fois connecté
