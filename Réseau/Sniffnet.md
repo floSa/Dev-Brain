@@ -9,7 +9,7 @@ domaines: [infra-ops]
 licence_type: open-source
 os: "Windows, macOS, Linux"
 langage: Rust
-alternatives: []
+alternatives: ["[[Wireshark]]"]
 complements: []
 tags: [networking, traffic-analysis]
 url_docs: https://github.com/GyulyVGC/sniffnet/wiki
@@ -43,7 +43,7 @@ l'interface bridge de l'hôte, jamais sur l'interface physique.
 
 | Prendre si | Écarter si |
 |---|---|
-| Vérifier ce qu'un service auto-hébergé émet réellement vers l'extérieur, avant une mise en production en réseau contraint | Dissection protocolaire fine, reconstruction de session, filtres BPF complexes : c'est le domaine de Wireshark et `tshark` (hors brain) |
+| Vérifier ce qu'un service auto-hébergé émet réellement vers l'extérieur, avant une mise en production en réseau contraint | Dissection protocolaire fine, reconstruction de session, filtres BPF complexes : c'est le domaine de [[Wireshark]] et de `tshark` |
 | Identifier le processus qui consomme la bande passante sur un poste ou un serveur à accès graphique | Supervision continue et centralisée d'un parc : c'est une application locale, sans agent ni base historisée → [[Beszel]] |
 | Confirmer qu'un traitement supposé hors ligne — modèle local, batch — ne fait aucun appel sortant | Serveur sans affichage : l'interface est graphique, il n'existe pas de mode terminal — sur une machine en SSH seul, l'outil ne s'utilise pas |
 | Relire un PCAP fourni par une équipe réseau, sans monter Wireshark | Analyse de contenu chiffré : les métadonnées de flux sont visibles, les charges utiles TLS ne le sont pas |
@@ -62,7 +62,8 @@ l'interface bridge de l'hôte, jamais sur l'interface physique.
 
 ### Alternatives
 
-- *Aucune alternative déclarée : première entrée en `network/analyse`. Hors brain : Wireshark (dissection experte), `iftop`, `nethogs` et `bandwhich` (terminal, sans historique ni géolocalisation), ntopng (supervision réseau centralisée, bien plus lourde).*
+- [[Wireshark]] — Analyseur de paquets de référence (GPL-2.0, C) : capture en direct ou lecture de fichiers, dissection protocole par protocole, filtres d'affichage et statistiques, avec TShark en ligne de commande. — la dissection paquet par paquet.
+- voisin : `iftop`, `nethogs` et `bandwhich` (terminal, sans historique ni géolocalisation) et ntopng (supervision réseau centralisée, bien plus lourde), hors brain.
 
 ## Ressources
 
