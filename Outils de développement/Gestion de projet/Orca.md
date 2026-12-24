@@ -39,13 +39,13 @@ Orca n'est pas un agent : il lance ceux qui tournent en terminal (Claude Code, C
 |---|---|
 | Plusieurs agents en parallèle sur le même dépôt, avec une interface plutôt que tmux | Un seul agent à la fois dans un terminal : rien à gagner |
 | Suivre et relancer les agents depuis un téléphone | Besoin d'un modèle : Orca n'en fournit pas, les agents s'installent et se paient à part |
-| Faire tourner les agents sur une autre machine (SSH ou serveur Orca distant) | Un poste sans interface graphique, sans machine de bureau pour l'appairer |
+| Faire tourner les agents sur une autre machine (SSH ou serveur Orca distant) | Travailler seulement en terminal : `orca serve` tourne sans écran, mais il se pilote depuis un client de bureau, web ou mobile → [[Claude Squad]] |
 | Garder ses abonnements et ses agents existants | Un projet qui exige des versions stables dans le temps : des releases sortent tous les jours |
 
 ## Mise en œuvre
 
 - Installation — Installeur sur orca.dev ou releases GitHub ; `brew install --cask stablyai/orca/orca` sur macOS ; `yay -S stably-orca-bin` sur Arch
-- Point d'entrée — Application de bureau, application mobile, commande `orca` utilisable par les agents
+- Point d'entrée — Application de bureau, application mobile, commande `orca` (`orca-ide` sous Linux) utilisable par les agents
 - Prérequis — Git et au moins un agent de code en CLI déjà authentifié
 - Exécution — Sur le poste ou sur une machine distante à soi. Télémétrie d'usage active par défaut, coupée par `DO_NOT_TRACK=1` ou dans les réglages
 - Coût — Gratuit ; le coût est celui des abonnements des agents
