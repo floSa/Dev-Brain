@@ -41,7 +41,7 @@ tags: [inference-optimization, inference, llm, gpu]
 
 ## En pratique
 
-- Ne pas réimplémenter : utiliser un runtime qui intègre déjà ces optimisations — [[vLLM]], [[SGLang]], [[TGI]].
+- Ne pas réimplémenter : utiliser un runtime qui intègre déjà ces optimisations — [[vLLM]], [[SGLang]], [[TensorRT-LLM]].
 - Mesurer les **deux** métriques : *time-to-first-token* (dominé par le prefill) et débit / *inter-token latency* (dominé par le decode).
 - Activer le **prefix caching** quand un long system prompt est partagé entre requêtes (gros gain à peu de frais).
 - Surveiller la VRAM : le KV-cache, pas les poids, est souvent ce qui plafonne la concurrence atteignable.
@@ -57,7 +57,7 @@ tags: [inference-optimization, inference, llm, gpu]
 - [[Multi-head Latent Attention]] — compresse le KV-cache par projection latente de rang faible, là où MQA/GQA le compressent en partageant les têtes.
 - [[Architectures hybrides LLM]] — attaque le même goulot à l'**architecture** : la majorité des couches ne portent plus de cache croissant.
 - [[Calculs adaptatifs]] — moduler la profondeur traversée selon la difficulté ; prometteur mais peu déployé (variance de latence).
-- Runtimes qui implémentent tout ceci : [[vLLM]] (PagedAttention), [[SGLang]] (RadixAttention), [[TGI]] (continuous batching), [[TensorRT-LLM]].
+- Runtimes qui implémentent tout ceci : [[vLLM]] (PagedAttention, continuous batching), [[SGLang]] (RadixAttention), [[TensorRT-LLM]].
 - [[Quantification des LLM - GGUF, AWQ, GPTQ]] — formats, matériel et pièges de la quantification pour servir un LLM
 - [[Contexte long]] — le coût mémoire du cache KV selon la longueur et ce que valent les longueurs annoncées
 - [[Plafond de débit d'un GPU (roofline)]] — pourquoi le decode attend la mémoire, et ce que chaque levier attaque.
