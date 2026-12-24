@@ -37,6 +37,7 @@ tags: [code-assistant, agents, code-generation]
 - [[Skills de Matt Pocock]] — des skills **petits et composables** qui commencent par un interrogatoire (`grill-me`, `grill-with-docs`) avant spécification, tickets et TDD ; il refuse explicitement les méthodes qui possèdent le processus. Trois skills ciblent l'écosystème TypeScript de l'auteur, et `git-guardrails-claude-code` bloque aussi `git push`.
 - [[Ponytail]] — l'inverse d'un cycle : **une seule discipline**, descendre l'échelle « faut-il l'écrire, existe-t-il déjà, la bibliothèque standard le fait-elle » avant de coder, plus des commandes de revue et d'audit de la sur-ingénierie. Les gains annoncés (−54 % de code) sont ceux de l'auteur, mesurés sur un seul modèle.
 - [[pm-skills]] — l'**amont du code** : découverte, hypothèses, PRD, histoires, sprints, notes de version, plus un plugin d'audit statique d'application écrite par IA. Pensé pour un rôle de produit ; les commandes ne tournent que sous Claude Code.
+- [[skills CLI]] — n'écrit aucun code : il **distribue** les skills (recherche, installation dans des dizaines d'agents, fichier de verrouillage), là où les jeux de skills en sont le contenu. Télémétrie active par défaut.
 
 ## Voir aussi
 

@@ -8,7 +8,7 @@ famille: specification
 domaines: [ai-eng]
 licence_type: open-source
 alternatives: []
-complements: ["[[AGENTS.md - le format]]", "[[Skills d'Anthropic]]"]
+complements: ["[[AGENTS.md - le format]]", "[[Skills d'Anthropic]]", "[[skills CLI]]"]
 tags: [agent-skill, skills, agents, context-engineering]
 url_docs: https://agentskills.io
 url_repo: https://github.com/agentskills/agentskills
@@ -77,6 +77,7 @@ Le site liste **46 produits** compatibles au 2026-10-07, dont Claude et Claude C
 
 - [[AGENTS.md - le format]] — Format ouvert (MIT) d'un fichier Markdown AGENTS.md à la racine d'un dépôt, qui donne aux agents de code les commandes et les conventions du projet : aucun champ obligatoire, le fichier le plus proche du code l'emporte — une spécification, pas un outil, rien à installer. — le contexte toujours chargé ; un skill est la procédure chargée à la demande.
 - [[Skills d'Anthropic]] — Dépôt GitHub d'Anthropic de 19 skills d'exemple, sans licence à la racine : 14 sous Apache-2.0, 4 de documents source-available, 1 sans licence — un annuaire à lire, dont on ne reprend que les skills libres, pas un outil à installer en bloc. — le dépôt officiel d'exemples qui suit ce format.
+- [[skills CLI]] — CLI open-source de Vercel (MIT, TypeScript) : `npx skills` cherche, installe, verrouille et met à jour des skills d'agents depuis un dépôt Git, une URL ou un dossier local, pour Claude Code, Codex, Cursor, OpenCode et des dizaines d'autres. — l'outil qui les installe et les met à jour.
 
 ## Ressources
 

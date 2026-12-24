@@ -46,6 +46,7 @@ tags: [code-assistant, code-generation, agents, agent-skill, mcp]
 - Quelques skills courts et modifiables, qui commencent par interroger → [[Skills de Matt Pocock]].
 - Que l'agent écrive moins de code, et relire un diff pour y chasser la sur-ingénierie → [[Ponytail]].
 - Cadrer le produit avant de spécifier : hypothèses, PRD, histoires, sprints → [[pm-skills]].
+- Chercher, installer et verrouiller des skills dans un ou plusieurs agents → [[skills CLI]].
 - Savoir quel skill lancer à quelle étape → [[Quel skill pour quelle étape]].
 - Donner à l'agent la structure du dépôt avant qu'il ne cherche → [[Graphify]].
 - Retrouver le contexte d'une session à l'autre, ou d'un agent à l'autre → [[ai-memory]].
