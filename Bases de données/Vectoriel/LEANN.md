@@ -45,10 +45,10 @@ documents, courriels, historiques et code.
 
 ## Mise en œuvre
 
-- Installation — `uv pip install leann` (extra `cpu` sous Linux sans GPU) ; depuis les sources pour le backend DiskANN
+- Installation — `uv pip install leann` (extra `cpu` sous Linux sans GPU), backends HNSW (par défaut) et DiskANN compris
 - Point d'entrée — `LeannBuilder` en Python, ou `leann build` puis `leann search` en commande
 - Prérequis — un modèle d'embeddings disponible à la recherche ; sous macOS, roues pour la version 15 au minimum après la 0.3.9
-- Exécution — dans le process, index en fichiers ; génération de réponse par défaut via l'API OpenAI, à remplacer par [[Ollama]] pour rester local
+- Exécution — dans le process, index en fichiers ; `leann ask` génère la réponse avec [[Ollama]] par défaut, mais `LeannChat` en Python et les exemples du dépôt appellent l'API OpenAI si rien n'est précisé
 - Coût — gratuit (MIT) ; le stockage économisé se paie en calcul à chaque requête
 
 ## Écosystème
