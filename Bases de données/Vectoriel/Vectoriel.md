@@ -24,6 +24,7 @@ domaines: [data-eng, ai-eng]
 - Production self-hébergée avec filtrage exigeant → [[Qdrant]]. Gros volumes distribués → [[Milvus]]. Recherche hybride dense + BM25 → [[Weaviate]].
 - Zéro infra à gérer, budget disponible → [[Pinecone]], managé et propriétaire.
 - Besoin de l'index seul, à embarquer dans une application → [[Faiss]] ou [[hnswlib]].
+- Beaucoup de texte sur un poste personnel et un index trop lourd → [[LEANN]], qui recalcule les vecteurs au lieu de les stocker.
 
 <!-- AUTO:START -->
 ### Notions

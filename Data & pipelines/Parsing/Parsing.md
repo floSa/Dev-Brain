@@ -44,6 +44,7 @@ tags: [document-parsing, pdf, ocr, markdown-conversion]
 - Sortie déterministe à bounding boxes, ou PDF à baliser pour l'accessibilité, sous Apache 2.0 → [[OpenDataLoader PDF]].
 - Texte positionné et Markdown en local, sans GPU, depuis Python, Node ou le navigateur, sous Apache-2.0 → [[LiteParse]].
 - Rien à héberger, PDF complexes, budget par crédits → [[LlamaParse]].
+- Long document à lire en une requête par un modèle vision-langage, GPU disponible → [[Unlimited-OCR]].
 
 <!-- AUTO:START -->
 ### Notions
