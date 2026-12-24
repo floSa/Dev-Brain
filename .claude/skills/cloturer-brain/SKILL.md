@@ -80,6 +80,15 @@ reste de la politique git n'est écrit qu'**ici**.
 
 ---
 
+## Reprendre une clôture interrompue
+
+`git status`, puis `git log origin/main..HEAD --stat`. Une page neuve sans son câblage (pairs,
+comparatif, hubs, `Home.md`) est une **capture inachevée**, même validateurs verts : la finir
+d'abord par le contrôle final d'`enrichir-brain` (étape 8). Le compte d'avertissements de départ
+se mesure sur `origin/main`, dans un checkout jetable (`references/divergence.md` §D, `N_origin`).
+
+---
+
 ## Procédure — quatre étapes, dans cet ordre
 
 ### 1. Régénérer les artefacts dérivés
