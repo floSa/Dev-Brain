@@ -9,7 +9,7 @@ licence_type: open-source
 maturite: production
 langage: Python
 alternatives: []
-complements: ["[[sandbox-runtime]]"]
+complements: ["[[sandbox-runtime]]", "[[SkillSpector]]"]
 tags: [ai-security, mcp, supply-chain]
 url_docs: https://github.com/cisco-ai-defense/mcp-scanner#readme
 url_repo: https://github.com/cisco-ai-defense/mcp-scanner
@@ -68,6 +68,7 @@ Trois moteurs, utilisables ensemble ou seuls (README) :
 ### Compléments
 
 - [[sandbox-runtime]] — Outil en ligne de commande et bibliothèque de bac à sable léger d'Anthropic (Apache-2.0, préversion bêta) — restrictions de fichiers et de réseau au niveau du système d'exploitation, sans conteneur : Seatbelt sur macOS, bubblewrap sur Linux, proxy HTTP et SOCKS5 à liste de domaines ; Windows en alpha. — le scanner juge un serveur avant son branchement ; le bac à sable borne ses dégâts s'il est piégé malgré tout.
+- [[SkillSpector]] — Scanner de skills d'agent de NVIDIA (Apache-2.0, Python) — avant installation, cherche injections de prompt, exfiltration, code dangereux et risques de chaîne d'approvisionnement, par analyse statique puis, en option, par un LLM, avec un score de 0 à 100 et des rapports JSON ou SARIF. — contrôle les skills, que Cisco MCP Scanner ne vise pas.
 
 ## Ressources
 

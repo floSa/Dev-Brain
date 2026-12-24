@@ -33,7 +33,7 @@ tags: [ai-security, prompt-injection, jailbreak, guardrails]
 - L'agent exécute du code qu'il a écrit → [[Sandboxing de code généré]].
 - Savoir ce qu'un agent peut faire et ce qui l'en empêche vraiment, hors de son prompt → [[Garde-fous hors modèle]] ; auditer son pouvoir (fonctions, permissions, autonomie, ou données privées avec contenu non fiable et canal sortant) → [[Excessive agency et lethal trifecta]].
 - Confiner un agent par une politique déclarative (fichiers, appels système, réseau, identifiants) → [[Isolation par politique déclarative]] : [[OpenShell]] pour un runtime à gateway et à politiques inspectant méthode et chemin, [[sandbox-runtime]] pour confiner un processus local, [[bubblewrap]] pour la brique Linux sous-jacente quand on compose soi-même ses arguments, [[gVisor]] pour durcir des conteneurs déjà en place (noyau en espace utilisateur) ; les comparer aux microVM → [[Comparatif - Isolation d'exécution d'un agent]].
-- Brancher des serveurs MCP ou des skills de tiers à un agent → [[Chaîne d'approvisionnement des serveurs MCP et des skills]] ; contrôler un serveur avant de le brancher → [[Cisco MCP Scanner]].
+- Brancher des serveurs MCP ou des skills de tiers à un agent → [[Chaîne d'approvisionnement des serveurs MCP et des skills]] ; contrôler un serveur avant de le brancher → [[Cisco MCP Scanner]] ; contrôler un skill avant de l'installer → [[SkillSpector]].
 - Cadrer les risques d'un projet d'agent avec un vocabulaire que d'autres reconnaissent (Top 10 agentique d'OWASP, matrice MITRE ATLAS) → [[Référentiels de risques (OWASP, MITRE ATLAS)]].
 - Inspecter une cible de l'extérieur, sans modèle en jeu → [[Sécurité]], au niveau du domaine.
 
