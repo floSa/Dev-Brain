@@ -97,6 +97,8 @@ Templates/                   ← gabarits (Service-Dev, Outil-Dev, Concept-Wiki,
                                les dossiers correspondants n'existent plus
 Projects/                    ← log des projets en cours (scaffold, vide pour l'instant)
 Home.md                      ← porte d'entrée du vault : l'arbre, les métiers, le reste
+Explorer.md + Explorer.base  ← vues pour parcourir : outils au hasard, par rayon, wiki, comparatifs
+Autour.base                  ← panneau de droite d'Obsidian : les pages liées à celle qui est ouverte
 
 AI/                          ← TON espace agent
 ├── design/brain-v3.md        (spec de référence ; brain-v2.md pour ce qui reste vrai)
@@ -116,7 +118,7 @@ AI/                          ← TON espace agent
 **Frontières fermes** — la première se lit sur un **chemin**, la seconde sur un **champ** :
 - **L'arbre des domaines**, `Patterns/`, `Rules/`, `Comparatifs/` → modifiables en mode brain seulement (selon `CLAUDE-build.md`). Depuis un projet, **aucune écriture**.
 - **Les pages `role: notion`** → création libre en mode brain ; **modification d'une notion existante sur demande explicite** (cf. section dédiée). **Aucun dossier ne les rassemble** : elles sont dispersées dans l'arbre, mêlées aux briques. Cette frontière ne se déduit donc jamais d'un chemin — elle se lit dans le frontmatter, page par page, avant d'écrire.
-- **Les zones `<!-- AUTO -->` des hubs**, `Métiers/`, `Comparatifs/`, `AI/index/` → générés par script, ne pas éditer à la main (relancer `AI/scripts/build_index.py`, `build_mocs.py`, `build_bandeau.py` puis `build_links.py`). Le **corps** d'un hub, hors zone AUTO, s'écrit à la main.
+- **Les zones `<!-- AUTO -->` des hubs**, `Métiers/`, `Comparatifs/`, `AI/index/` → générés par script, ne pas éditer à la main (relancer `AI/scripts/build_index.py`, `build_mocs.py`, `build_bandeau.py`, `build_couleurs.py` puis `build_links.py`). Le **corps** d'un hub, hors zone AUTO, s'écrit à la main.
 - `AI/` (hors index/) → ton espace, tu peux y écrire librement.
 - `Documentation/` → modifiable en mode brain, toujours avec prudence (c'est la gouvernance du brain).
 - `Inbox.md` → modifiable dans les deux modes (écriture par l'utilisateur seulement)
