@@ -46,7 +46,7 @@ configuration est hors du protocole : elles s'échangent à la main, comme des c
 - Installation — paquet `wireguard-tools` de la distribution, ou installeur officiel
 - Point d'entrée — commandes `wg` et `wg-quick`
 - Prérequis — échange préalable des clés publiques ; `PersistentKeepalive` pour une machine derrière un NAT
-- Exécution — module du noyau sous Linux, `wireguard-go` ailleurs
+- Exécution — dans le noyau sous Linux, Windows, FreeBSD et OpenBSD ; en espace utilisateur ailleurs (`wireguard-go`)
 - Coût — gratuit ; noyau en GPL-2.0, autres implémentations sous licences libres diverses
 
 ## Écosystème
