@@ -43,6 +43,7 @@ tags: [generative-model, video-generation, diffusion, multimodal]
 - [[Diffusion models]] — socle génératif, étendu à l'axe temporel.
 - [[Image generation]] — cas dégénéré ($T=1$) ; partage les encodeurs de texte et les techniques de guidance.
 - [[Transformer architectures]] — l'attention spatio-temporelle qui porte la cohérence du mouvement.
+- [[Wan 2.2]] — modèles ouverts texte ou image vers vidéo, à faire tourner sur ses propres GPU.
 
 ## Pour aller plus loin
 
