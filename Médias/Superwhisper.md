@@ -9,7 +9,7 @@ domaines: [ai-eng]
 licence_type: proprietary
 os: "macOS, Windows, iOS"
 langage: 
-alternatives: []
+alternatives: ["[[Voicebox]]"]
 complements: []
 tags: [speech, multimodal, local-llm]
 url_docs: https://superwhisper.com/docs/models/
@@ -90,7 +90,7 @@ distincts, même base ggml.
 
 ### Alternatives
 
-<!-- Aucune : les concurrents (MacWhisper, Wispr Flow, VoiceInk) ne sont pas fichés dans le brain. -->
+- [[Voicebox]] — Studio vocal local open-source (code MIT) : clonage et synthèse par plusieurs moteurs, dictée par raccourci avec Whisper, API REST et serveur MCP pour donner une voix à un agent ; macOS, Windows, Linux, Docker. — la synthèse et le clonage en plus, en libre.
 
 ## Ressources
 

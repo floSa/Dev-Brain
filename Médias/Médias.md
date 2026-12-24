@@ -14,13 +14,14 @@ tags: [video-editing, media-player, speech, multimodal]
 ## Ce qu'il faut comprendre
 
 - Le domaine est un petit ensemble d'**applications de bout en bout**, pas une pile technique. Aucune de ces briques ne s'importe dans un pipeline : on les installe et on les utilise.
-- Deux usages s'y croisent, et c'est le second qui intéresse un profil data. **Consommer ou produire** un média ([[OpenCut]], [[SmartTube]]) est de l'outillage personnel. **Faire entrer un média dans une chaîne de traitement** ([[Superwhisper]] pour la parole, [[Claude Video]] pour la vidéo) est de l'ingestion multimodale : le média devient du texte, donc de la donnée exploitable.
+- Deux usages s'y croisent, et c'est le second qui intéresse un profil data. **Consommer ou produire** un média ([[OpenCut]], [[SmartTube]]) est de l'outillage personnel. **Faire entrer un média dans une chaîne de traitement** ([[Superwhisper]] et [[Voicebox]] pour la parole, [[Claude Video]] pour la vidéo) est de l'ingestion multimodale : le média devient du texte, donc de la donnée exploitable.
 - La transcription **locale** est le point technique du domaine. Whisper tournant sur la machine, la parole devient une entrée utilisable sans qu'aucun audio ne sorte — ce qui la rend acceptable là où l'API ne l'est pas.
 
 ## Choisir
 
 - Dicter du texte plutôt que le taper, sans envoyer l'audio ailleurs → [[Superwhisper]].
 - Donner à un agent la capacité de regarder une vidéo et d'en parler → [[Claude Video]].
+- Cloner une voix, générer de la parole ou faire parler un agent, en local → [[Voicebox]].
 - Monter une vidéo sans dépendre d'un éditeur propriétaire → [[OpenCut]].
 - Regarder YouTube sur une box Android TV, sans publicité ni services Google → [[SmartTube]].
 
