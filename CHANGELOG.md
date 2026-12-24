@@ -20,6 +20,7 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/).
 - `Explorer.md` et `Explorer.base` : outils au hasard, par dossier, wiki, comparatifs, abandonnés.
 - `Autour.base` : dans le panneau de droite, les pages liées à la page ouverte.
 - `docs/guide-obsidian.md` : mode d'emploi de la fenêtre, avec captures.
+- `INSTALL.md` : réécrit sans plugin ni MCP, avec le branchement des agents.
 - `planifier-projet` : `version_python.py` choisit la version de Python la plus récente que tous les packages acceptent.
 
 ### 2026-12-23 — Le brain se lit et apprend depuis les projets

@@ -16,11 +16,11 @@ Il est fait pour être utilisé avec [Claude Code](https://docs.claude.com/en/do
 
 Deux choses, pas plus :
 
-1. **Le vault** : cloner ce repo et l'ouvrir comme coffre Obsidian (+ 4 plugins : Local REST API, Templater, Dataview, File Hider).
+1. **Le vault** : cloner ce repo et l'ouvrir comme coffre Obsidian. Aucun plugin.
 2. **Les skills** : rien à faire dans le vault, ils sont dans `.claude/skills/`. Pour les avoir dans tous les projets et tous les agents (Claude Code, Antigravity, OpenCode) : « mets à jour mes projets ».
 
 ```bash
-git clone https://github.com/floSa/DevBrain.git ~/DevBrain
+git clone https://github.com/floSa/Dev-Brain.git ~/mes_projets/Productivite/Dev-Brain
 ```
 
 **Guide pas à pas complet (avec captures d'écran) :** [INSTALL.md](INSTALL.md).
@@ -34,7 +34,7 @@ git clone https://github.com/floSa/DevBrain.git ~/DevBrain
 | [Enrichir le brain](docs/guide-enrichissement.md) | ajouter une techno, et ce que ça déclenche autour — une page ne s'ajoute jamais seule |
 | [S'en servir depuis un projet](docs/guide-projet.md) | contraindre l'IA qui code avec ce que tu as déjà évalué |
 
-Pré-requis : Obsidian, Git, Node.js ≥ 18, Python ≥ 3.10, [`uv`](https://docs.astral.sh/uv/), Claude Code.
+Pré-requis : Git, [`uv`](https://docs.astral.sh/uv/) et un agent de code. Obsidian pour lire le vault.
 
 ## Comment on l'alimente, comment on l'utilise
 
@@ -75,7 +75,7 @@ DevBrain/
 ├── Comparatifs/                  ← Comparatifs.md (role: hub) et rien d'autre :
 │                                   il réunit les 47 comparatifs de l'arbre
 ├── Documentation/                ← gouvernance (tags, taxonomie, conventions perso)
-├── Templates/                    ← gabarits Templater
+├── Templates/                    ← gabarits de page
 ├── Projects/                     ← log des projets en cours (scaffold, vide)
 ├── AI/                           ← espace agent (design, index généré, sessions, scripts)
 └── .claude/skills/               ← consulter-, planifier-projet, enrichir-, cloturer-, entretenir-brain

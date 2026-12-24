@@ -31,7 +31,7 @@ et `MOC/Types/` n'existent plus depuis le lot 3.
 | `Rules/` | brain | `Rule - <nom>.md` (`role: rule`) — idem | éditeur direct |
 | `Documentation/` | brain | Gouvernance : tags, taxonomie, thèmes, conventions perso | éditeur direct |
 | `Projects/` | brain (log) | Suivi des projets actifs — scaffold vide aujourd'hui | éditeur direct |
-| `Templates/` | brain | Gabarits Templater | éditeur direct |
+| `Templates/` | brain | Gabarits de page | éditeur direct |
 | `AI/` | agent | Espace de l'agent : design, migration, index généré, sessions, scripts, backlog | agent uniquement |
 | `.claude/` | tous | Config Claude Code + skills custom (`consulter-brain`, `planifier-projet`, `enrichir-brain`, `cloturer-brain`, `entretenir-brain`) | éditeur, voir `.claude/README.md` |
 | `.githooks/` | tous | Hooks git versionnés — garde-fous d'identité **et** de trailer `Co-Authored-By` (cf. *Commits*) | éditeur, activation dans `INSTALL.md` §3.5 |
@@ -171,25 +171,13 @@ morceau du message.
 - Push direct sur `main` avec `--force` (sauf cas exceptionnel discuté). Réécriture d'historique : décision de floSa, jamais d'un agent.
 - Trailer `Co-Authored-By` : les commits sont à floSa seul. **Tenu par hook** depuis le
   lot 8 — `.githooks/commit-msg` au commit, `.githooks/pre-push` au push.
-- Commit des fichiers `.obsidian/plugins/`, `.obsidian/community-plugins.json`, `.obsidian/graph.json` (déjà gitignorés).
+- Commit des fichiers `.obsidian/plugins/`, `.obsidian/community-plugins.json` (déjà gitignorés).
 - Commit de secrets, clés API, URLs avec tokens (cf. `.gitignore`).
 
-## MCP Obsidian — convention d'utilisation
+## Lire et écrire le vault depuis un agent
 
-Quand le MCP `devbrain` (instance de `mcp-obsidian`) est connecté (`claude mcp list` →
-`✓ Connected`), les skills qui touchent au vault **préfèrent les outils `mcp__devbrain__*` aux
-outils standard** :
-
-- `mcp__devbrain__read_file_content` au lieu de `Read` pour les .md du vault
-- `mcp__devbrain__create_file` / `patch_content` / `append_to_file` au lieu de `Write` / `Edit`
-- `mcp__devbrain__search_files` au lieu de `Grep` pour la recherche full-text
-- `mcp__devbrain__list_files_in_dir` au lieu de `Glob`
-
-Raison : le MCP respecte le format Obsidian (frontmatter, wikilinks, properties typées) et
-déclenche la ré-indexation du vault (Bases mises à jour, backlinks recalculés).
-
-**Fallback** sur les outils standard si Obsidian n'est pas ouvert ou MCP non configuré — cas
-dégradé mais fonctionnel.
+Les agents lisent et écrivent les fichiers directement. Aucun serveur MCP n'est nécessaire : la recherche
+passe par `consulter-brain`, l'écriture par `enrichir-brain`, la clôture par `cloturer-brain`.
 
 ## Setup local
 
