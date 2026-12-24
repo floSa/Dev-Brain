@@ -7,7 +7,7 @@ categorie: security/analyse
 famille: cli
 domaines: [ai-eng, infra-ops]
 licence_type: open-source
-maturite: production
+maturite: beta
 langage: Python
 alternatives: []
 complements: ["[[Semgrep]]"]
@@ -23,12 +23,12 @@ url_repo: https://github.com/usestrix/strix
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| CLI Python | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+| CLI Python | open-source | en ligne de commande, rien à héberger | beta | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
 
-Des agents se partagent la reconnaissance, l'exploitation et la validation, avec un proxy d'interception HTTP (Caido), un navigateur, un terminal et un environnement Python. À la différence d'un scanner statique, Strix **exécute** l'application et cherche à prouver chaque faille par un essai d'attaque. La cible est un dossier de code, un dépôt, une URL ou un fichier OpenAPI. En mode sans interface (`-n`), le code de sortie est non nul quand une faille est trouvée. Version 1.8.1 du 2026-12-11, licence Apache-2.0 ; l'éditeur vend à côté une plateforme Cloud et une offre Enterprise.
+Des agents se partagent la reconnaissance, l'exploitation et la validation, avec un proxy d'interception HTTP (Caido), un navigateur, un terminal et un environnement Python. À la différence d'un scanner statique, Strix **exécute** l'application et cherche à prouver chaque faille par un essai d'attaque. La cible est un dossier de code, un dépôt, une URL ou un fichier OpenAPI. En mode sans interface (`-n`), le code de sortie vaut 2 quand une faille est trouvée, 1 en cas d'erreur. Version 1.8.1 du 2026-12-11, licence Apache-2.0 ; l'éditeur vend à côté une plateforme Cloud et une offre Enterprise.
 
 ## Prendre si / Écarter si
 
