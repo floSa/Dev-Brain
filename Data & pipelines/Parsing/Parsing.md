@@ -42,6 +42,7 @@ tags: [document-parsing, pdf, ocr, markdown-conversion]
 - Mise en page et tableaux complexes, exécution locale, Apache/MIT → [[Docling]].
 - Markdown de haute qualité, GPU disponible, licence GPL acceptée → [[Marker]].
 - Sortie déterministe à bounding boxes, ou PDF à baliser pour l'accessibilité, sous Apache 2.0 → [[OpenDataLoader PDF]].
+- Texte positionné et Markdown en local, sans GPU, depuis Python, Node ou le navigateur, sous Apache-2.0 → [[LiteParse]].
 - Rien à héberger, PDF complexes, budget par crédits → [[LlamaParse]].
 
 <!-- AUTO:START -->
