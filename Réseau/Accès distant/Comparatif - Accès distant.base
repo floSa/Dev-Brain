@@ -1,0 +1,16 @@
+filters:
+  and:
+    - role == "brique"
+    - categorie == "network/acces-distant"
+views:
+  - type: table
+    name: Accès distant
+    order:
+      - file.name
+      - pitch
+      - langage
+      - licence_type
+      - maturite
+    sort:
+      - property: file.name
+        direction: asc
