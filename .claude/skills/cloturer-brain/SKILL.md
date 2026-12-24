@@ -99,8 +99,8 @@ uv run AI/scripts/build_carte.py     # carte de lecture (AI/index/carte.md + car
 
 Le détail et les mesures : [`references/regenerer-valider.md`](references/regenerer-valider.md).
 
-Fin d'étape vérifiable : `build_links` annonce **0 lien non résolu**. Un lien non résolu à ce
-stade est un lien mort que l'étape 2 va confirmer.
+Fin d'étape vérifiable : `grep -A1 'Liens non résolus' AI/index/liens.md` répond **aucun** (la
+sortie de `build_links` n'en dit rien). Sinon, c'est un lien mort que l'étape 2 va confirmer.
 
 ### 2. Valider — les DEUX validateurs, et corriger jusqu'au vert
 
