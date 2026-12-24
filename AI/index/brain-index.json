@@ -8392,7 +8392,7 @@
         "[[E2B]]"
       ],
       "complements": [],
-      "maturite": "production"
+      "maturite": "beta"
     },
     {
       "path": "Calcul distribué/Ray.md",
@@ -11003,7 +11003,7 @@
         "[[pdf-inspector]]"
       ],
       "complements": [],
-      "maturite": "production"
+      "maturite": "beta"
     },
     {
       "path": "Data & pipelines/Parsing/LlamaParse.md",
@@ -39034,7 +39034,7 @@
       "complements": [
         "[[Semgrep]]"
       ],
-      "maturite": "production"
+      "maturite": "beta"
     },
     {
       "path": "Sécurité/Analyse de vulnérabilités/Supply chain logicielle et SBOM.md",
@@ -39953,7 +39953,7 @@
       "complements": [
         "[[Cisco MCP Scanner]]"
       ],
-      "maturite": "production"
+      "maturite": "beta"
     },
     {
       "path": "Sécurité/Systèmes IA/Systèmes IA.md",
