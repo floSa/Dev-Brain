@@ -173,6 +173,8 @@ ne l'est pas : proposer, et attendre.
    consommateurs). Vérifier aussi l'**unicité du nom de fichier** dans tout le vault :
    ```bash
    find . -iname "<X>.md" -not -path "./.git/*" -not -path "./.claude/*"   # .claude/worktrees = copies complètes du vault
+   python3 .claude/skills/consulter-brain/scripts/brain.py voir "<X>"       # tirets et espaces indifférents
+   grep -rli "url_repo:.*<propriétaire>/<dépôt>" --include="*.md" .          # le même outil sous un autre nom
    ```
 
 3. **Dériver la catégorie, la famille, puis le dossier.** Dans cet ordre — le dossier est une
@@ -251,10 +253,10 @@ ne l'est pas : proposer, et attendre.
    ls -1 "$D"                                # ce qui aurait dû être considéré
    ```
 
-   Confronter les deux listes, et **rendre compte des trois cas** :
-
    Chercher aussi les pages qui citaient l'outil en texte simple (`grep -rnw "<X>" --include="*.md"
    --exclude-dir=.claude --exclude-dir=AI .`) : « <X> (hors brain) » devient un lien (dans une notion : le proposer).
+
+   Confronter les deux listes, et **rendre compte des trois cas** :
 
    | Cas | Ce qu'on en fait |
    |---|---|
@@ -291,7 +293,9 @@ d'expérience daté* (une ligne datée dans `## Retours`, aucune propagation).
 Déclencheurs : « fais-moi les pages sur les statistiques », « ajoute le sujet RAG », ou en
 fin de conversation « mets à jour DevBrain ».
 
-1. **Cadrer le périmètre** → dresser la liste des pages candidates : notion(s) + briques /
+1. **Cadrer le périmètre** → écarter d'abord, en disant pourquoi, ce que `CLAUDE.md` n'admet pas
+   (payant, service cloud seul, modèle), et les doublons sous un autre nom (étape 2 de la procédure
+   ciblée). Puis dresser la liste des pages candidates : notion(s) + briques /
    patterns. Pour chacune : nom, `role:`, `categorie:` pressentie, **dossier d'accueil
    dérivé**, tags pressentis (du vocabulaire), alternatives pressenties, et si elle existe
    déjà (`query_index.py`). **Grouper la liste par dossier d'accueil** : c'est le rayon
