@@ -22,6 +22,7 @@ tags: [web-scraping, data-pipeline]
 
 - Page statique, gros volume, priorité à la vitesse → [[selectolax]].
 - Page rendue en JavaScript, ou session à authentifier → [[Playwright]].
+- Beaucoup de pages à JavaScript, ou un agent à doter d'un navigateur léger → [[Obscura]].
 - Bloqué par un filtrage d'empreinte TLS / JA3 → [[curl_cffi]].
 - Bloqué par la page « I'm Under Attack » de Cloudflare → [[cloudscraper]].
 - Crawl structuré à grande échelle, en production → [[Scrapy]].

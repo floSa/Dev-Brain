@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: production
 langage: Python
-alternatives: ["[[curl_cffi]]", "[[cloudscraper]]", "[[Crawlee]]", "[[Scrapling]]"]
+alternatives: ["[[curl_cffi]]", "[[cloudscraper]]", "[[Crawlee]]", "[[Scrapling]]", "[[Obscura]]"]
 complements: ["[[selectolax]]", "[[Scrapy]]"]
 tags: [web-scraping]
 url_docs: https://playwright.dev/python/
@@ -61,6 +61,7 @@ framework de tests E2E.
 - [[cloudscraper]] — Module Python qui contourne la page anti-bot « I'm Under Attack » de Cloudflare en résolvant ses défis JavaScript, par-dessus l'API de requests.
 - [[Crawlee]] — Framework de crawling d'Apify (Node.js et Python) à API unifiée HTTP + navigateur (Playwright/Puppeteer) : rotation de proxys, anti-fingerprint, autoscaling et file d'URLs persistante.
 - [[Scrapling]] — Framework de scraping Python adaptatif et furtif : les sélecteurs se re-localisent seuls quand la page change, fetchers anti-bot intégrés (Cloudflare) et API façon BeautifulSoup.
+- [[Obscura]] — Navigateur headless écrit en Rust (Apache-2.0) pour agents et extraction web — exécute le JavaScript avec V8, sans processus Chromium, et se pilote par Puppeteer, Playwright (CDP), en ligne de commande ou en serveur MCP. — moteur à part, piloté par le même protocole CDP ; plus léger, moins fidèle.
 
 ### Compléments
 
