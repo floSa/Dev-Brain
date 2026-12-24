@@ -28,7 +28,7 @@ Un dossier par domaine, à la racine ; sa page `role: hub` porte son nom.
 - [[Interfaces & apps data]] — 4 briques
 - [[Sécurité]] — 25 briques, 3 sous-domaines
 - [[Observabilité]] — 13 briques
-- [[Réseau]] — 3 briques
+- [[Réseau]] — 7 briques, 1 sous-domaine : [[Accès distant]]
 - [[Documents]] — 2 briques
 - [[DevOps]] — 16 briques, 2 sous-domaines
 
@@ -50,7 +50,7 @@ Le seul axe qui traverse l'arbre technique : il se lit dans le champ `domaines:`
 
 ## Réunis par `role:` — les comparatifs
 
-- [[Comparatifs]] — 79 comparatifs, groupés par domaine. Eux, une `categorie:` les range :
+- [[Comparatifs]] — 80 comparatifs, groupés par domaine. Eux, une `categorie:` les range :
   chacun reste dans le dossier des briques qu'il départage, et ne déménage pas. Ce hub ne
   contient donc aucune page — il est la seule qui les réunisse toutes.
 
