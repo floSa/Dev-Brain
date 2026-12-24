@@ -30,7 +30,7 @@ url_repo: https://github.com/vercel-labs/skills
 Gestionnaire de paquets pour les skills d'agents. `npx skills add <source>` copie un skill
 depuis un dépôt Git, une URL ou un chemin local dans le dossier de l'agent visé, par défaut par
 lien symbolique vers une copie unique dans `.agents/skills/`. `skills-lock.json` garde une
-empreinte et le commit de chaque skill, ce qui permet de restaurer le même état et de repérer les
+empreinte de chaque skill, et son commit s'il vient d'un dépôt Git, ce qui permet de restaurer le même état et de repérer les
 modifications locales. `find` cherche dans l'annuaire [skills.sh](https://skills.sh), `use`
 exécute un skill sans l'installer, `init` crée un squelette `SKILL.md`.
 
@@ -48,11 +48,8 @@ exécute un skill sans l'installer, `init` crée un squelette `SKILL.md`.
 - Installation — rien à installer : `npx skills` (Node.js 22.20 ou plus)
 - Point d'entrée — `npx skills add <propriétaire>/<dépôt>` dans le projet, `-g` pour tout l'utilisateur, `--skill` et `-a` pour viser un skill et un agent
 - Prérequis — Git ; un agent qui lit les skills
-- Exécution — en ligne de commande, en local
+- Exécution — en ligne de commande, en local ; `DISABLE_TELEMETRY=1` ou `DO_NOT_TRACK=1` coupent la télémétrie, mais aussi les audits de sécurité de skills.sh, consultés pour les dépôts GitHub publics
 - Coût — gratuit, MIT
-
-`DISABLE_TELEMETRY=1` ou `DO_NOT_TRACK=1` coupent la télémétrie, mais aussi les **audits de
-sécurité** de skills.sh, interrogés pour les dépôts GitHub publics avant une mise à jour.
 
 ## Écosystème
 
