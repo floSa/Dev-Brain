@@ -4,9 +4,7 @@ description: |
   Use this skill to capture knowledge into the DevBrain v3 (the tree of 20 domain
   folders at the vault root). Triggers: "ajoute <techno/sujet> au brain",
   "documente <X>", "ajoute la brique Y", "ajoute le concept Z", or, at the end of a
-  conversation, "mets a jour DevBrain" / "enrichis le brain" (sweep mode). Carries
-  the v3 PROPAGATION RULE: the radius of an insertion is the destination folder plus
-  its parent hubs — the neighbourhood of a page is `ls` of its folder, never a guess.
+  conversation, "mets a jour DevBrain" / "enrichis le brain" (sweep mode).
   Creates the requested page AND updates the folder's comparatif, notion and peer
   bricks, wires links both ways, keeps alternatives and pitches in sync. CAPTURE
   ONLY: closing the write (regenerate, validate, commit) belongs to the companion
