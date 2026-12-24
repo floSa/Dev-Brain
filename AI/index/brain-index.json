@@ -27,7 +27,7 @@
     "Web & API"
   ],
   "scope": "v2-only (réservoir v1 exclu)",
-  "count": 1281,
+  "count": 1282,
   "tags_index": {
     "ab-testing": [
       "A/B testing",
@@ -4223,6 +4223,7 @@
       "Redmine",
       "Redpanda",
       "Reverse proxy et TLS",
+      "Sauvegarde 3-2-1",
       "Segmentation réseau et confiance zéro",
       "Stirling PDF",
       "Stockage",
@@ -13521,6 +13522,33 @@
         "[[Harbor]]"
       ],
       "maturite": "production"
+    },
+    {
+      "path": "DevOps/Sauvegarde 3-2-1.md",
+      "nom": "Sauvegarde 3-2-1",
+      "alias": [
+        "règle 3-2-1",
+        "sauvegarde",
+        "sauvegardes",
+        "backup",
+        "3-2-1-1-0",
+        "copie hors ligne",
+        "test de restauration"
+      ],
+      "role": "notion",
+      "categorie": "devops/sauvegarde",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": null,
+      "tags": [
+        "self-hosted"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
     },
     {
       "path": "Documents/Documents.md",

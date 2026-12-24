@@ -1,7 +1,7 @@
 # Carte — DevBrain
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 1182 pages décrites dans 22 dossiers. À lire d'abord : le fichier du dossier voulu détaille chaque page.
+> 1183 pages décrites dans 22 dossiers. À lire d'abord : le fichier du dossier voulu détaille chaque page.
 
 - **Automatisation no-code** — 5 briques · 1 comparatif → [détail](carte/Automatisation%20no-code.md)
 - **Bases de données** — 72 briques · 18 notions · 12 comparatifs → [détail](carte/Bases%20de%20donn%C3%A9es.md)
@@ -25,7 +25,7 @@
   - Visualisation — 5 briques · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%202%20sur%202.md)
 - **Design & diagrammes** — 12 briques · 2 comparatifs → [détail](carte/Design%20%26%20diagrammes.md)
   - Diagrammes — 10 briques · 1 comparatif
-- **DevOps** — 16 briques · 3 notions · 3 comparatifs → [détail](carte/DevOps.md)
+- **DevOps** — 16 briques · 4 notions · 3 comparatifs → [détail](carte/DevOps.md)
   - Conteneurs & orchestration — 8 briques · 1 notion · 2 comparatifs
   - Forges & CI-CD — 6 briques · 1 notion · 1 comparatif
 - **Documents** — 2 briques → [détail](carte/Documents.md)

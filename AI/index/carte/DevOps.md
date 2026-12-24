@@ -1,13 +1,14 @@
 # DevOps — carte
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 22 pages, chacune avec son chemin et une ligne.
+> 23 pages, chacune avec son chemin et une ligne.
 > Couvre : Conteneurs & orchestration, Forges & CI-CD.
 
 ## Au niveau du dossier
 - [[Ansible]] · brique · `DevOps/Ansible.md` — Gestion de configuration sans agent (ansible-core en GPL-3.0-or-later, Python, Red Hat/IBM) : des playbooks YAML exécutés depuis un nœud de contrôle par SSH…
 - [[OpenTofu]] · brique · `DevOps/OpenTofu.md` — Provisionnement d'infrastructure déclaratif avec un état (MPL-2.0, Go, fork de Terraform 1.5 sous la Linux Foundation, CNCF sandbox) : des fichiers HCL, un…
 - [[Infrastructure as code — configuration, provisionnement et idempotence]] · notion · `DevOps/Infrastructure as code — configuration, provisionnement et idempotence.md` — Décrire une infrastructure en fichiers versionnés plutôt que par des gestes à la main : ce qui est écrit peut être relu, rejoué, comparé et refait chez un…
+- [[Sauvegarde 3-2-1]] · notion · `DevOps/Sauvegarde 3-2-1.md` — La règle 3-2-1 : garder 3 copies des données (l'original et deux sauvegardes), sur 2 types de supports différents, dont 1 copie ailleurs.
 
 ## Conteneurs & orchestration
 - [[Docker]] · brique · `DevOps/Conteneurs & orchestration/Docker.md` — Conteneurisation standard : packaging d'applications en images OCI reproductibles, isolées et portables d'un environnement à l'autre.

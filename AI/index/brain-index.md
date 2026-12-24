@@ -1,7 +1,7 @@
 # Index — DevBrain
 
 > Document généré par `AI/scripts/build_index.py`. Ne pas éditer à la main.
-> 1281 pages actives. Réservoir v1 (0 pages Wiki) : référence, non indexé.
+> 1282 pages actives. Réservoir v1 (0 pages Wiki) : référence, non indexé.
 
 ## Briques — ce qu'on déploie ou importe
 
@@ -912,6 +912,9 @@
 
 ### devops/infrastructure
 - **Infrastructure as code — configuration, provisionnement et idempotence** — domaines : infra-ops, mlops · alias : {'Infrastructure as code': 'configuration'}, provisionnement et idempotence, infrastructure as code, iac, idempotence, dérive de configuration, provisionnement et configuration
+
+### devops/sauvegarde
+- **Sauvegarde 3-2-1** — domaines : infra-ops · alias : règle 3-2-1, sauvegarde, sauvegardes, backup, 3-2-1-1-0, copie hors ligne, test de restauration
 
 ### devtools/documentation
 - **Diátaxis et docs-as-code** — domaines : ai-eng, mlops, data-eng · alias : Diátaxis, Diataxis, docs as code, documentation as code, docs-as-code, documentation dans le dépôt, quatre types de documentation

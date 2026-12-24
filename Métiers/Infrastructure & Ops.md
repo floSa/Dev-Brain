@@ -11,7 +11,7 @@ Axe métier **Infrastructure & Ops** (`infra-ops`) — explorer par sous-domaine
 
 - [[Sécurité]] — 14 page(s)
 - [[Réseau]] — 10 page(s)
-- [[DevOps]] — 3 page(s)
+- [[DevOps]] — 4 page(s)
 - [[Observabilité]] — 3 page(s)
 - [[Data & pipelines]] — 2 page(s)
 - [[Machine Learning]] — 2 page(s)

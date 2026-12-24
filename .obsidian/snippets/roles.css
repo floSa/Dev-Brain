@@ -812,7 +812,7 @@
   [data-path="Web & API/public-apis.md"]
 ) { --role-color: var(--role-brique); }
 
-/* notion : 489 */
+/* notion : 490 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Bases de données/Bases de graphes/Bases graphe — modèles et langages de requête.md"],
   [data-path="Bases de données/Migrations de schéma.md"],
@@ -857,6 +857,7 @@
   [data-path="DevOps/Conteneurs & orchestration/Du Compose à Kubernetes — quand changer d'échelle.md"],
   [data-path="DevOps/Forges & CI-CD/Pipelines CI-CD on-prem — runners, secrets et artefacts.md"],
   [data-path="DevOps/Infrastructure as code — configuration, provisionnement et idempotence.md"],
+  [data-path="DevOps/Sauvegarde 3-2-1.md"],
   [data-path="LLM & IA générative/Agents de code/BMAD - la méthode.md"],
   [data-path="LLM & IA générative/Agents de code/BMAD - tour complet des skills.md"],
   [data-path="LLM & IA générative/Agents/Agent patterns.md"],
