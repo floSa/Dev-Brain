@@ -107,7 +107,7 @@ git add -A
 uv run AI/scripts/check_brain.py 2>&1 | tail -1
 uv run AI/scripts/check_arbo.py 2>&1 | tail -1
 uv run AI/scripts/build_bandeau.py --check 2>&1 | tail -1
-uv run AI/scripts/build_couleurs.py --check ; uv run AI/scripts/build_carte.py --check   # tous verts, comme à l'étape 2
+uv run AI/scripts/build_mocs.py --check ; uv run AI/scripts/build_couleurs.py --check ; uv run AI/scripts/build_carte.py --check   # tous verts, comme à l'étape 2
 ```
 
 On **régénère toujours après la fusion**, conflit ou non (§B). Les zones générées d'un fichier

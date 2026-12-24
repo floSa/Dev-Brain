@@ -107,6 +107,7 @@ sortie de `build_links` n'en dit rien). Sinon, c'est un lien mort que l'étape 2
 ```bash
 uv run AI/scripts/check_brain.py            # le contenu : frontmatter, enums, réciprocité, pitchs, liens
 uv run AI/scripts/check_arbo.py             # la structure : chemin ↔ categorie, seuil, un hub par dossier
+uv run AI/scripts/build_mocs.py --check     # les zones AUTO des hubs (sort 1 sur un hub sans zone)
 uv run AI/scripts/build_couleurs.py --check # les couleurs de l'arborescence (sort 2 sinon)
 uv run AI/scripts/build_bandeau.py --check  # les bandeaux : concordance avec le frontmatter (sort 2 sinon)
 uv run AI/scripts/build_carte.py --check    # la carte de lecture : concordance avec les pages (sort 2 sinon)
@@ -138,9 +139,8 @@ Quand la clôture passe par une fusion d'`origin/main`, le compte **mesuré avan
 n'est plus la référence de ce qu'on annonce : voir *Clôture bloquée par une divergence*,
 §D — le compte s'annonce sur l'état fusionné, avec un plafond calculé.
 
-Fin d'étape vérifiable : `OK — aucune violation dure`, `OK — chemin et catégorie
-concordent partout` **et** `OK — tous les bandeaux concordent avec leur frontmatter`, avec un
-code de retour 0 pour les trois ; et `build_carte.py --check` sort en 0.
+Fin d'étape vérifiable : `OK — aucune violation dure` et `OK — chemin et catégorie
+concordent partout`, et les six commandes sortent avec le code 0.
 
 Une violation dure n'est pas un faux positif à contourner : c'est une écriture incomplète. Les
 règles qui restent en avertissement, et pourquoi : `references/regenerer-valider.md`.
