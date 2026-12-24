@@ -1,0 +1,134 @@
+# Mots du langage courant -> termes du DevBrain. Lu par brain.py, une règle par ligne :
+#   déclencheur, autre déclencheur = termes techniques cherchés en plus
+# Un déclencheur est un ou plusieurs débuts de mots (4 lettres au moins, sinon mot entier), sans
+# accent, tous présents dans la question. N'y mettre que des mots courants, jamais un terme technique.
+
+# LLM, agents, RAG
+agent oubli, bot oubli, oublie tout, se souv, souvien, retenir conversation, rappel conversation = agent memory mémoire pour agents
+invent, raconte n importe quoi, dit n importe quoi, bobard, reponses fausses = hallucinations LLM
+repond json, sort json, format fixe, toujours le meme format, reponse propre = structured outputs sortie structurée
+trouve pas document, mauvais passages, bons documents, bons passages, mauvais documents = reranking hybrid retrieval RAG
+question document, interroger mes documents, repond partir mes, chercher dans mes documents = RAG retrieval
+couper texte, decouper texte, decouper document, morceaux texte = chunking strategies
+chatbot chez moi, sans envoyer donnees, modele chez moi, chatgpt maison, chatgpt chez, ia chez moi, ia en local, modele ma machine = plateformes LLM auto-hébergées serving LLM ollama
+trop gros carte graphique, tient pas memoire, rentre pas carte, tient pas carte, modele trop gros = quantification LLM dimensionner mémoire
+repond lentement, reponse lente, modele lent, met longtemps repondre = inference optimization LLM latence
+mots au fur, lettre par lettre, mot par mot, afficher au fur = streaming LLM server-sent events
+apprendre modele mon style, adapter modele mes donnees, specialiser modele, reentrainer modele langage = fine-tuning LLM LoRA
+bien demander, formuler demande, ecrire consignes, bien parler ia = prompt engineering
+coute cher ia, facture ia, facture api, payer moins modele, coute cher modele = LLM caching routing cascading coût token
+plusieurs fournisseurs, changer de modele, un seul point entree modele = passerelle LLM LiteLLM
+plusieurs agents, agents ensemble, agents se parlent = multi-agent systems
+agent tourne en rond, agent boucle sans fin, agent bloque = agent patterns harnais d'agent
+valider avant, demander mon accord, humain verifie = human-in-the-loop
+pirat agent, pieg agent, mail piege, manipuler agent, detourn agent, pieger ia = prompt injection AI security
+contenu choquant, reponses interdites, dire des betises, repondre hors sujet = guardrails garde-fous LLM
+code dangereux, code ecrit par ia, executer code sans risque = sandboxing isolation d'exécution agent
+savoir si reponses bonnes, noter reponses, verifier reponses ia, qualite reponses = évaluation LLM eval metrics
+voir ce que fait agent, suivre appels modele, tracer agent = observabilité LLM
+question base donnees, parler base donnees, sans ecrire sql, sans savoir sql = text-to-SQL frameworks
+assistant coder, ia code, ecrire code place, aide programmer = assistants de code IA
+brancher outils ia, connecter ia outils, donner acces outils = MCP protocol tool use
+
+# Documents, collecte
+document scann, papier scann, lire facture, texte image, texte photo, pdf scann, lire photo = OCR parsing de documents
+sortir texte pdf, extraire pdf, lire pdf, tableaux pdf, recuperer pdf = parsing de documents PDF
+coller pdf, fusionner pdf, signer pdf = Stirling PDF
+recuper site, aspir site, copier site, prix site, collecter page, recuper page = web scraping
+
+# Données
+excel lourd, excel trop, pandas rame, pandas lent, tableau enorme, fichier enorme, gros csv, csv enorme, tableau trop gros = manipulation de données dataframe polars
+rentre pas memoire, plusieurs machines, repartir calcul, repartir travail = calcul distribué
+toutes les nuits, chaque nuit, tous les matins, tous les jours, chaque jour, chaque matin, planifier script, enchainer script, lancer automatiquement script = orchestrateurs data
+donnees fausses, donnees pourries, verifier donnees, donnees bizarres, controler donnees, donnees sales = qualité de données contrats de données
+revenir en arriere donnees, ancienne version donnees, historique donnees = versionnage de données
+d ou vien donnee, d ou viennent donnees, qui utilise table, retrouver table = catalogue de données lignage
+copier base, synchron base, recopier base, base autre base = change data capture ingestion de données
+file attente, taches arriere plan, travail arriere plan, applications se parlent, services se parlent = brokers de messages
+temps reel donnees, donnees continu, flux continu = stream processing
+fausses donnees, donnees inventees, donnees fictives, faux clients, donnees bidon = données synthétiques Faker
+faire graphique, tracer graphique, joli graphique, tracer courbe, faire courbe, dessiner donnees, camembert = visualisation
+tableau de bord, chiffres direction, chiffres chef = BI auto-hébergée
+premier coup oeil donnees, decouvrir donnees, resume donnees = EDA automatisée profiling
+manque valeurs, valeurs manquent, cases vides, trous donnees, cellules vides, trous tableau = imputation des valeurs manquantes
+doublon, mal orthograph, faute frappe, noms ressembl, ecrit differemment = fuzzy matching similarité de chaînes
+changer structure base, ajouter colonne base, modifier table = migrations de schéma
+voir contenu base, ouvrir base, regarder dans base = clients de bases de données
+qui connait qui, relations entre personnes, relations entre gens, liens entre personnes = bases graphes
+mesures capteur, releves capteur, releve temperature = bases temporelles
+moteur recherche site, barre recherche, recherche rapide texte = moteurs de recherche
+chercher par sens, meme idee, textes proches, textes ressembl, sens similaire = recherche sémantique embeddings
+base sans serveur, base simple fichier, petite base = SQLite DuckDB
+requetes lentes, base lente, analyses lentes = bases colonnes OLAP
+
+# Machine learning
+prevoir vente, prevoir demande, prevoir mois, deviner vente, estimer vente, prevoir semaine, prochain mois = forecasting
+regrouper ressembl, groupes de clients, group semblable, clients ressembl, ranger par paquet, trouver groupe = clustering
+pourquoi modele decision, pourquoi modele choisi, expliquer decision, expliquer modele, comprendre modele, boite noire = explicabilité des modèles SHAP
+marchait bien, se degrade, trompe de plus en plus, moins bon avant, moins bon temps = data drift monitoring de modèle
+apprend par coeur, bon entrainement mauvais, trop beau vrai, trop beau etre = compromis biais-variance data leakage validation croisée
+tres peu exemple, cas rares, presque pas exemple, classe rare, une fraude pour = imbalanced classification
+meilleurs reglages, bons reglages, regler modele, trouver reglages = optimisation d'hyperparamètres
+retrouver essai, quel essai, noter essais, comparer essais, suivre essais = suivi d'expériences ML
+mettre modele ligne, modele accessible, modele en service, modele disponible = serving de modèles déploiement
+etiquet image, etiquet donnees, marquer image, etiqueter = annotation de données
+recommand produit, proposer produit, suggerer, aimer aussi, plaire = systèmes de recommandation
+trop de colonnes, colonnes utiles, colonnes inutiles = sélection de variables réduction de dimension
+comportement bizarre, truc bizarre, choses bizarres, anormal, sort ordinaire, inhabituel, valeurs etranges = détection d'anomalies
+bientot casser, va casser, tomber en panne machine, panne avance, avant panne, avant casse, machine lache, use machine = maintenance prédictive RUL
+moteur vibre, vibration, bruit machine, bruit moteur = analyse vibratoire surveillance conditionnelle
+trier mail, trier message, classer texte, classer mail, ranger mail, avis positif, avis negatif = classification de texte
+trouver noms texte, reperer noms, noms personnes texte = NER étiquetage de séquence
+apprendre a jouer, joue tout seul, ia jeu, essai erreur = reinforcement learning
+sans partager donnees, donnees restent chez = apprentissage fédéré
+
+# Image, son
+piece abim, piece defectu, defaut photo, defaut piece, rayure, produit abim = détection d'anomalies visuelle inspection visuelle
+compter photo, compter objet, compter personne, reperer objet, trouver objet image, compter voiture = détection d'objets
+suivre video, suivre personne, suivre voiture = suivi d'objets
+detourer, contour objet, enlever fond = segmentation
+reconnaitre meme personne, retrouver meme personne = metric learning ré-identification
+position corps, mouvement corps, posture = estimation de pose
+transcri, voix texte, parole texte, dicter, dictee = speech models
+
+# Statistiques, décision
+deux version site, deux versions page, version marche mieux, quelle version marche, quel bouton = A/B testing
+difference vraie, hasard, vraiment differen, coup de chance = tests d'hypothèse
+est ce que ca cause, vraiment grace, effet de la campagne, effet reel, vraie cause = inférence causale
+combien de personnes interroger, combien de participants, assez de monde = analyse de puissance
+fourchette, marge erreur, sur a quel point, a quel point sur = intervalles de confiance prédiction conforme
+trajet camion, trajet livraison, livreur, tournee, itineraire = tournées de véhicules
+combien stock, rupture stock, garder en stock, jamais manquer, manquer produit = stock de sécurité réapprovisionnement
+combien commander, quand commander = quantité économique de commande réapprovisionnement
+planning equipe, planning employe, horaires equipe, emploi du temps, qui travaille quand = plannings de personnel
+ordre fabrication, quelle machine d abord, ordre des taches atelier = ordonnancement d'atelier
+meilleure combinaison, meilleur choix sous, repartir budget, repartir au mieux = optimisation sous contrainte solveurs
+
+# Serveurs, sécurité
+serveur tombe, serveur panne, serveur plante, site tombe, site marche encore, site repond plus, serveur va bien, etat serveur, serveur vivant = supervision uptime métriques monitoring serveur
+relire erreurs, messages erreur, comprendre plante = logs journalisation structurée
+gros fichier amazon, comme amazon, fichiers comme s3, stocker fichiers, stocker photo, stocker video, stocker image = stockage objet
+mot de passe code, mots de passe code, cacher mot passe, cle api code, cacher cle, ranger mot passe, stocker mot passe = gestion des secrets
+connecter une seule fois, seul mot de passe, meme compte, seul compte, seule connexion, page connexion = fournisseurs d'identité OAuth2
+marche chez moi pas, marche sur ma machine, marche pas chez, memes versions, installer pareil = Docker packaging environnements reproductibles
+plusieurs conteneurs, demarrer tout ensemble, lancer tout ensemble = Docker Compose
+petit cadenas, cadenas, certificat, plusieurs sites meme = reverse proxy TLS
+mettre en ligne automatiquement, livrer automatiquement, tester automatiquement, publier automatiquement = CI-CD auto-hébergé pipelines
+configurer serveurs, installer serveurs, preparer serveurs, meme serveur identique = infrastructure as code Ansible
+faille, trous de securite, librairie dangereuse, paquet dangereux = scanners de sécurité
+noms clients cacher, anonym, masquer noms, cacher noms, floute nom = données personnelles anonymisation
+envoyer fichier ordinateur, passer fichier, transferer fichier = croc
+
+# Développement
+page web modele, page web montrer, montrer modele, petite appli, petite interface, montrer resultats, interface rapide, appli sans javascript = apps data démos ML
+schema texte, dessiner architecture, schema architecture, dessin technique = diagrammes
+commit cass, casse projet, empecher commit, avant commit, code moche, code propre = pre-commit qualité linter CI-CD
+verifier code marche, casse sans savoir, peur de casser, verifier rien casse = tests pytest
+oublie pourquoi, pourquoi on a choisi, trace decisions = ADR et design docs
+site documentation, ecrire doc, documenter = générateurs de documentation
+relier applications, sans coder, sans code, automatiser sans = automatisation no-code
+suivre taches, liste de taches, qui fait quoi, organiser projet = suivi de projet auto-hébergé
+tester api, essayer api, appeler api = clients d'API
+commande terminal, outil terminal, ligne commande = frameworks CLI
+notebook illisible, notebook git, notebook propre = notebooks-as-code
+combien temps passe = Kimai ActivityWatch

@@ -94,6 +94,7 @@ def charge_index(vault: Path) -> list[dict]:
 VIDES = set("""a ai au aux avec ce ces cette comment d dans de des du elle en entre est et etre faire faut il je
 l la le les leur ma mes moi mon ne nos notre ou par pas plus pour qu que quel quelle quels quoi sa sans se ses si
 son sont sur ta tes tout tous toute tres un une utiliser veux vers vos votre y outil outils meilleur meilleure""".split())
+LITTERAL = .7   # poids de la question telle quelle face à un sens reconnu
 POIDS = {"nom": 6.0, "alias": 5.0, "tags": 3.0, "pitch": 3.0, "chemin": 1.5, "corps": 1.0}
 
 
@@ -114,6 +115,23 @@ def mots(s: str) -> list[str]:
     return [racine(m) for m in re.findall(r"[a-z0-9]+", plat(s)) if len(m) > 1 and m not in VIDES]
 
 
+def lexique() -> list[tuple[list[list[str]], str]]:
+    """`lexique.txt` : mots courants -> termes des fiches. Fichier absent : recherche littérale seule."""
+    try:
+        lignes = Path(__file__).with_name("lexique.txt").read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return []
+    regles = [l.split("=", 1) for l in lignes if "=" in l and not l.startswith("#")]
+    return [([d.split() for d in plat(g).split(",")], t) for g, t in regles]
+
+
+def traduit(question: str) -> list[str]:
+    """Les termes techniques que la question décrit sans les nommer."""
+    lus = re.findall(r"[a-z0-9]+", plat(question))
+    present = lambda d: any(m == d or (len(d) >= 4 and m.startswith(d)) for m in lus)
+    return [t.strip() for groupes, t in lexique() if any(all(map(present, g)) for g in groupes)]
+
+
 def corps(vault: Path, p: dict) -> str:
     try:
         t = (vault / p["path"]).read_text(encoding="utf-8")
@@ -125,9 +143,18 @@ def corps(vault: Path, p: dict) -> str:
     return re.split(r"^## (?:Voir aussi|Ressources|Écosystème)", t, maxsplit=1, flags=re.M)[0]
 
 
+def resume(vault: Path, p: dict) -> str:
+    """Le pitch, sinon la première phrase utile : notions et comparatifs n'ont pas de pitch."""
+    t = p.get("pitch") or next((l for l in corps(vault, p).splitlines()
+                                if re.match(r"(?:[-*>] )?[*\[\w]", l) and len(l) > 30), "")
+    return re.sub(r"\s+", " ", re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]|\*\*|^[->] ", r"\1", t)).strip()
+
+
 def classe(vault: Path, pages: list[dict], question: str) -> list[tuple[float, dict]]:
-    """BM25 sur le corps, plus un bonus par champ de l'en-tête. Aucun modèle, aucun index à tenir."""
-    q = list(dict.fromkeys(mots(question)))
+    """BM25 sur le corps, plus un bonus par champ de l'en-tête et le lexique des mots courants. Aucun modèle, aucun index à tenir."""
+    # la question telle quelle, puis chaque sens reconnu par le lexique : autant de classements ajoutés
+    sens = [list(dict.fromkeys(mots(x))) for x in (question, *traduit(question))]
+    q = list(dict.fromkeys(m for l in sens for m in l))
     if not q:
         return []
     docs, df, champs = [], Counter(), []
@@ -142,19 +169,23 @@ def classe(vault: Path, pages: list[dict], question: str) -> list[tuple[float, d
             if c[m] or any(m in s for s in ch.values()):
                 df[m] += 1
     n, moy = len(pages), sum(sum(c.values()) for c in docs) / max(1, len(pages))
-    res = []
-    for p, c, ch in zip(pages, docs, champs):
-        long, s, vus = sum(c.values()), 0.0, 0
-        for m in q:
-            idf = math.log(1 + (n - df[m] + .5) / (df[m] + .5))
-            tf = c[m]
-            x = tf * 2.2 / (tf + 1.2 * (.25 + .75 * long / moy)) if tf else 0
-            b = max((POIDS[k] for k, v in ch.items() if m in v), default=0)
-            if x or b:
-                vus += 1
-            s += idf * (x + b)
-        if s:
-            res.append((s * (vus / len(q)) ** 1.0, p))   # une page qui couvre toute la question passe devant
+    total = [0.0] * n
+    for i, termes in enumerate(sens):
+        notes = []
+        for c, ch in zip(docs, champs):
+            long, s, vus = sum(c.values()), 0.0, 0
+            for m in termes:
+                idf = math.log(1 + (n - df[m] + .5) / (df[m] + .5))
+                tf = c[m]
+                x = tf * 2.2 / (tf + 1.2 * (.25 + .75 * long / moy)) if tf else 0
+                b = max((POIDS[k] for k, v in ch.items() if m in v), default=0)
+                vus += bool(x or b)
+                s += idf * (x + b)
+            notes.append(s * vus / max(1, len(termes)))   # une page qui couvre toute la question passe devant
+        haut = max(notes) or 1
+        for j, s in enumerate(notes):
+            total[j] += s / haut * (1 if i else LITTERAL)
+    res = [(s, p) for s, p in zip(total, pages) if s]
     return sorted(res, key=lambda t: -t[0])
 
 
@@ -281,12 +312,16 @@ def cmd_chercher(vault: Path, pages: list[dict], a) -> int:
     if not res:
         print("Rien dans le DevBrain. Reformuler (autre mot, terme anglais), sinon le dire : « hors DevBrain ».")
         return 1
+    if sens := traduit(a.question):
+        print("Compris aussi comme : " + " ; ".join(sens))
+    elif len(mots(a.question)) > 4:
+        print("Phrase longue non traduite : si rien ne convient, relancer avec 2 à 4 termes techniques.")
     usage = projets(vault)
     for s, p in res[: a.max]:
         u, r = projets_de(p, usage), lit_retours(vault, p["nom"])
         plus = "".join([" | DÉPRÉCIÉ" if p.get("maturite") == "deprecated" else "",
                         f" | déjà dans : {', '.join(u[:4])}" if u else "", f" | {len(r)} retour(s)" if r else ""])
-        pitch = re.sub(r"\s+", " ", p.get("pitch") or "")
+        pitch = resume(vault, p)
         print(f"- [{p['role']}] {p['nom']}{plus}\n  {pitch[:170]}{'…' if len(pitch) > 170 else ''}\n  {p['path']}")
     return 0
 

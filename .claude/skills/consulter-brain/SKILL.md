@@ -27,13 +27,18 @@ DevBrain introuvable : demander son chemin, puis `--vault <chemin>` ou `DEVBRAIN
 ## Consulter
 
 1. **Traduire la demande en 2 à 4 termes techniques** avant de chercher, français ou anglais.
-   « Mon agent oublie tout » → `"mémoire long terme agent"`. Mesuré sur 16 questions : 16 bonnes
-   réponses dans les cinq premières avec des termes techniques, 10 avec la phrase telle quelle.
+   « Mon agent oublie tout » → `"mémoire long terme agent"`. Mesuré sur 100 questions écrites à
+   l'aveugle : la bonne page est dans les cinq premières 50 fois sur 50 en termes techniques,
+   27 fois sur 50 avec la phrase telle quelle. La ligne « Compris aussi comme » montre comment
+   le script a traduit une phrase courante : si elle est à côté, reformuler.
 2. Rien de pertinent : un second essai avec d'autres mots. Toujours rien : le dire, et marquer
    la réponse **hors DevBrain**. Ne jamais présenter une connaissance générale comme venant du brain.
 3. Pour un choix, ouvrir d'abord le **comparatif**, puis 2 ou 3 fiches au plus avec `voir`.
 4. Répondre court : le choix, la raison, la page citée. Signaler un outil **déjà dans ses
    projets** : à qualité égale, il passe devant. Ne pas proposer un outil `DÉPRÉCIÉ` sans le dire.
+
+Une façon de parler courante qui rate sa page : la signaler ; elle s'ajoute, dans le vault, en une
+ligne de `scripts/lexique.txt` (mode d'emploi en tête du fichier).
 
 Ne pas charger `AI/index/brain-index.json` ni `liens.md` : 1 Mo chacun. Le script les lit à ta place.
 
