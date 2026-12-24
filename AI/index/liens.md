@@ -83,7 +83,7 @@
 ### albumentations  ·  brique
 - tags : `computer-vision`, `data-augmentation`, `object-detection`, `segmentation`, `deep-learning`
 - liens sortants : [[Augmentation d'images]], [[Comparatif - Détection & segmentation]], [[Détection d'objets]], [[Kornia]], [[OpenCV]], [[PyTorch]], [[Segmentation]], [[torchvision]]
-- liens entrants : [[Augmentation d'images]], [[Comparatif - Détection & segmentation]], [[Kornia]], [[OpenCV]], [[Vision]], [[torchvision]]
+- liens entrants : [[Comparatif - Détection & segmentation]], [[Kornia]], [[OpenCV]], [[Vision]], [[torchvision]]
 
 ### Alembic  ·  brique
 - tags : `migration`, `relational`
@@ -743,7 +743,7 @@
 ### Featuretools  ·  brique
 - tags : `feature-engineering`
 - liens sortants : [[Data leakage]], [[DuckDB]], [[Ingénierie des caractéristiques]], [[Polars]], [[Scikit-Learn]], [[Sélection de variables]], [[category_encoders]], [[tsfresh]]
-- liens entrants : [[Alteryx]], [[Feast]], [[Ingénierie des caractéristiques]], [[Scikit-Learn]], [[Tabulaire]], [[category_encoders]], [[tsfresh]]
+- liens entrants : [[Alteryx]], [[Feast]], [[Scikit-Learn]], [[Tabulaire]], [[category_encoders]], [[tsfresh]]
 
 ### Figma  ·  brique
 - tags : `design-tool`
@@ -2588,7 +2588,7 @@
 ### TensorRT-LLM  ·  brique
 - tags : `llm`, `model-serving`, `inference`, `gpu`, `quantization`
 - liens sortants : [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[HuggingFace]], [[Inference optimization]], [[LM Studio]], [[NVIDIA Triton]], [[Ollama]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Quantization]], [[SGLang]], [[TGI]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
-- liens entrants : [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[Inference optimization]], [[LM Studio]], [[Ollama]], [[Parallélisme en inférence]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Runtimes]], [[SGLang]], [[Speculative decoding]], [[TGI]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
+- liens entrants : [[Comparatif - Exécution & serving LLM]], [[Contexte long]], [[Flash Attention and efficient attention]], [[Inference optimization]], [[LM Studio]], [[Ollama]], [[Parallélisme en inférence]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Runtimes]], [[SGLang]], [[Speculative decoding]], [[TGI]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
 
 ### Tesseract  ·  brique
 - tags : `ocr`, `document-parsing`, `pdf`
@@ -2618,7 +2618,7 @@
 ### TGI  ·  brique
 - tags : `llm`, `model-serving`, `inference`, `gpu`
 - liens sortants : [[Comparatif - Exécution & serving LLM]], [[HuggingFace]], [[Inference optimization]], [[LM Studio]], [[Ollama]], [[SGLang]], [[Server-Sent Events & streaming LLM]], [[Speculative decoding]], [[TensorRT-LLM]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
-- liens entrants : [[Comparatif - Exécution & serving LLM]], [[Flash Attention and efficient attention]], [[Inference optimization]], [[LM Studio]], [[Ollama]], [[Outlines]], [[Runtimes]], [[SGLang]], [[Speculative decoding]], [[TensorRT-LLM]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
+- liens entrants : [[Comparatif - Exécution & serving LLM]], [[LM Studio]], [[Ollama]], [[Outlines]], [[Runtimes]], [[SGLang]], [[Speculative decoding]], [[TensorRT-LLM]], [[llama.cpp]], [[text-generation-webui]], [[vLLM]]
 
 ### time-series-anomaly-detector  ·  brique
 - tags : `timeseries`, `multivariate`, `deep-learning`, `thresholding`
@@ -2683,7 +2683,7 @@
 ### tsfresh  ·  brique
 - tags : `timeseries`, `feature-engineering`, `supervised`
 - liens sortants : [[Data leakage]], [[Featuretools]], [[Indicateurs de santé]], [[Maintenance prédictive et RUL]], [[RUL par apprentissage profond]], [[Scikit-Learn]], [[Séries temporelles]], [[Time series feature engineering]], [[aeon]], [[darts]], [[scikit-survival]], [[sktime]], [[statsforecast]]
-- liens entrants : [[Feast]], [[Featuretools]], [[Maintenance prédictive]], [[Maintenance prédictive et RUL]], [[Séries temporelles]], [[Tabulaire]], [[Time series feature engineering]], [[scikit-survival]], [[sktime]]
+- liens entrants : [[Feast]], [[Featuretools]], [[Ingénierie des caractéristiques]], [[Maintenance prédictive]], [[Maintenance prédictive et RUL]], [[Séries temporelles]], [[Tabulaire]], [[Time series feature engineering]], [[scikit-survival]], [[sktime]]
 
 ### Tunix  ·  brique
 - tags : `llm`, `reinforcement-learning`, `fine-tuning`
@@ -3962,7 +3962,7 @@
 
 ### Augmentation d'images  ·  notion
 - tags : `data-augmentation`, `regularization`, `computer-vision`, `deep-learning`
-- liens sortants : [[CNN]], [[Compromis biais-variance]], [[Cross-entropy]], [[Distillation]], [[Imbalanced classification]], [[Kornia]], [[Transfer learning vision]], [[Vision par ordinateur]], [[albumentations]], [[torchvision]]
+- liens sortants : [[CNN]], [[Compromis biais-variance]], [[Cross-entropy]], [[Distillation]], [[Imbalanced classification]], [[Kornia]], [[Transfer learning vision]], [[Vision par ordinateur]], [[torchvision]]
 - liens entrants : [[Annotation de données]], [[Apprentissage auto-supervisé en vision]], [[CNN]], [[Classification audio par spectrogramme]], [[Classification d'images]], [[Détection d'objets]], [[Estimation de pose]], [[Kornia]], [[Segmentation]], [[Transfer learning vision]], [[Vision]], [[Vision par ordinateur]], [[albumentations]], [[torchvision]]
 
 ### Autocorrelation  ·  notion
@@ -4542,7 +4542,7 @@
 
 ### Flash Attention and efficient attention  ·  notion
 - tags : `attention`, `inference-optimization`, `gpu`, `transformers`
-- liens sortants : [[Architectures hybrides LLM]], [[Attention linéaire]], [[Contexte long]], [[Inference optimization]], [[Multi-head Latent Attention]], [[Plafond de débit d'un GPU (roofline)]], [[PyTorch]], [[Quantization]], [[SGLang]], [[Self-attention]], [[Speculative decoding]], [[TGI]], [[Transformer architectures]], [[vLLM]]
+- liens sortants : [[Architectures hybrides LLM]], [[Attention linéaire]], [[Contexte long]], [[Inference optimization]], [[Multi-head Latent Attention]], [[Plafond de débit d'un GPU (roofline)]], [[PyTorch]], [[Quantization]], [[SGLang]], [[Self-attention]], [[Speculative decoding]], [[TensorRT-LLM]], [[Transformer architectures]], [[vLLM]]
 - liens entrants : [[Apprentissage profond]], [[Architectures hybrides LLM]], [[Attention linéaire]], [[Contexte long]], [[Inference optimization]], [[Multi-head Latent Attention]], [[Plafond de débit d'un GPU (roofline)]], [[Self-attention]], [[State Space Models]], [[Taille du cache KV par token]], [[Transformer architectures]], [[Vision Transformers (ViT)]]
 
 ### Forecasting framing  ·  notion
@@ -4752,7 +4752,7 @@
 
 ### Inference optimization  ·  notion
 - tags : `inference-optimization`, `inference`, `llm`, `gpu`
-- liens sortants : [[Architectures hybrides LLM]], [[Calculs adaptatifs]], [[Contexte long]], [[Coût d'un token et taux d'utilisation]], [[Decoding strategies]], [[Dimensionner la mémoire d'un serveur LLM]], [[Flash Attention and efficient attention]], [[Mesurer une latence]], [[Multi-Token Prediction]], [[Multi-head Latent Attention]], [[Parallélisme en inférence]], [[Plafond de débit d'un GPU (roofline)]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Quantization]], [[SGLang]], [[Speculative decoding]], [[TGI]], [[Taille du cache KV par token]], [[TensorRT-LLM]], [[prompt-caching]], [[vLLM]]
+- liens sortants : [[Architectures hybrides LLM]], [[Calculs adaptatifs]], [[Contexte long]], [[Coût d'un token et taux d'utilisation]], [[Decoding strategies]], [[Dimensionner la mémoire d'un serveur LLM]], [[Flash Attention and efficient attention]], [[Mesurer une latence]], [[Multi-Token Prediction]], [[Multi-head Latent Attention]], [[Parallélisme en inférence]], [[Plafond de débit d'un GPU (roofline)]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Quantization]], [[SGLang]], [[Speculative decoding]], [[Taille du cache KV par token]], [[TensorRT-LLM]], [[prompt-caching]], [[vLLM]]
 - liens entrants : [[Architectures CNN]], [[Architectures hybrides LLM]], [[Attention linéaire]], [[Calculs adaptatifs]], [[Ce qui change derrière une API]], [[Contexte long]], [[Coût d'un token et taux d'utilisation]], [[Dimensionner la mémoire d'un serveur LLM]], [[Flash Attention and efficient attention]], [[LM Studio]], [[Mesurer une latence]], [[Multi-Token Prediction]], [[Multi-head Latent Attention]], [[Ollama]], [[Plafond de débit d'un GPU (roofline)]], [[Positional encoding]], [[Prefill par morceaux et désagrégation prefill-decode]], [[Pruning]], [[Quantification des LLM - GGUF, AWQ, GPTQ]], [[Quantization]], [[Reasoning models]], [[Runtimes]], [[SGLang]], [[Self-attention]], [[Server-Sent Events & streaming LLM]], [[Small Language Models]], [[Speculative decoding]], [[State Space Models]], [[Superwhisper]], [[TGI]], [[Taille du cache KV par token]], [[Tarif catalogue contre coût par tâche]], [[TensorRT-LLM]], [[llama.cpp]], [[prompt-caching]], [[text-generation-webui]], [[vLLM]]
 
 ### Infrastructure as code — configuration, provisionnement et idempotence  ·  notion
@@ -4782,7 +4782,7 @@
 
 ### Ingénierie des caractéristiques  ·  notion
 - tags : `feature-engineering`
-- liens sortants : [[Encodage des variables catégorielles]], [[Featuretools]], [[Imputation des valeurs manquantes]], [[Mise à l'échelle]], [[PCA]], [[Réduction de dimension]], [[Scikit-Learn]], [[Sélection de variables]], [[Types de données et choix de modèle]]
+- liens sortants : [[Encodage des variables catégorielles]], [[Imputation des valeurs manquantes]], [[Mise à l'échelle]], [[PCA]], [[Réduction de dimension]], [[Scikit-Learn]], [[Sélection de variables]], [[Types de données et choix de modèle]], [[tsfresh]]
 - liens entrants : [[Compromis biais-variance]], [[Data leakage]], [[EDA automatisée & profiling]], [[Encodage des variables catégorielles]], [[Explicabilité des modèles]], [[Featuretools]], [[Fuzzy matching & similarité de chaînes]], [[Imputation des valeurs manquantes]], [[Machine Learning]], [[Mise à l'échelle]], [[Mécanismes de données manquantes]], [[Perceptron et MLP]], [[Sélection de variables]], [[TF-IDF]], [[Tabulaire]], [[Time series feature engineering]], [[Types de données et choix de modèle]], [[category_encoders]]
 
 ### Intermittent demand  ·  notion
