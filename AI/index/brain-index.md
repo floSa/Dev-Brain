@@ -1,7 +1,7 @@
 # Index — DevBrain
 
 > Document généré par `AI/scripts/build_index.py`. Ne pas éditer à la main.
-> 1269 pages actives. Réservoir v1 (0 pages Wiki) : référence, non indexé.
+> 1276 pages actives. Réservoir v1 (0 pages Wiki) : référence, non indexé.
 
 ## Briques — ce qu'on déploie ou importe
 
@@ -697,6 +697,12 @@
 - **timm** — La plus grande collection de backbones vision pour PyTorch — ResNet, EfficientNet, ConvNeXt, ViT, Swin… avec poids pré-entraînés et API create_model unifiée ; la référence du transfert d'apprentissage en vision.
 - **torchvision** — Bibliothèque vision officielle de PyTorch — datasets, modèles pré-entraînés (backbones CNN et ViT) et transformations d'images (transforms.v2) intégrés au tenseur ; le point de départ d'un projet vision PyTorch.
 
+### network/acces-distant
+- **frp** — Tunnel inverse (Apache-2.0) : publier un service placé derrière un NAT à travers un serveur joignable, en TCP, UDP, HTTP ou HTTPS.
+- **Headscale** — Serveur de contrôle auto-hébergé, libre (BSD-3), pour les clients Tailscale : réseau maillé WireGuard sans compte chez l'éditeur.
+- **NetBird** — Réseau maillé WireGuard auto-hébergeable avec console web, SSO et règles d'accès ; client BSD-3, serveurs AGPL-3.0.
+- **WireGuard** — Protocole et outils VPN (GPL-2.0 dans le noyau Linux) : tunnel chiffré sur UDP, une paire de clés par machine, configuration courte, sans distribution de clés.
+
 ### network/analyse
 - **Sniffnet** — Moniteur de trafic réseau en Rust avec interface graphique multiplateforme : qui parle à qui, ports, protocoles, volumes, filtres, notifications et import/export PCAP.
 - **Wireshark** — Analyseur de paquets de référence (GPL-2.0, C) : capture en direct ou lecture de fichiers, dissection protocole par protocole, filtres d'affichage et statistiques, avec TShark en ligne de commande.
@@ -1367,6 +1373,9 @@
 - **Vision par ordinateur** — domaines : data-sci, ml-eng · alias : computer vision, CV, vision
 - **Vision Transformers (ViT)** — domaines : ml-eng, ai-eng · alias : ViT, Vision Transformer, vision transformers, DeiT, Swin Transformer, transformeur de vision
 
+### network/acces-distant
+- **Accès distant derrière un NAT** — domaines : infra-ops · alias : accès distant, traversée de NAT, VPN maillé, tunnel inverse
+
 ### observability/supervision
 - **Journalisation structurée et traçabilité** — domaines : infra-ops, mlops · alias : logs structurés, structured logging, logging Python, structlog, loguru, identifiant de corrélation, correlation id, canonical log lines, wide events, journalisation, syslog
 - **Métriques, logs et traces** — domaines : infra-ops, mlops · alias : three pillars, trois piliers, télémétrie, telemetry, signaux d'observabilité, métriques logs traces
@@ -1671,6 +1680,9 @@
 ### ml/vision
 - **Comparatif - Détection & segmentation** — —
 
+### network/acces-distant
+- **Comparatif - Accès distant** — —
+
 ### security/analyse
 - **Comparatif - Scanners de sécurité** — —
 
@@ -1731,6 +1743,7 @@
 ## hub
 
 ### (sans catégorie)
+- **Accès distant** — Atteindre une machine ou un service depuis un autre réseau, sans ouvrir de port sur le site.
 - **Administration** — Clients graphiques pour explorer, requêter et administrer un serveur de base de données.
 - **Agents** — Les bibliothèques avec lesquelles on écrit un agent — une boucle qui planifie, appelle des outils et reprend là où elle en était.
 - **Agents de code** — Les agents qui lisent et modifient un dépôt — dans le terminal, dans l'éditeur, ou au-dessus des deux.

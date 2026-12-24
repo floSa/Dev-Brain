@@ -117,6 +117,9 @@ pitch: Ce qui départage plusieurs briques d'un même thème — un tableau par 
 - [[Comparatif - Versions et changelog]]
 - [[Comparatif - Vérificateurs de types Python]]
 
+### Réseau
+- [[Comparatif - Accès distant]]
+
 ### Signal & audio
 - [[Comparatif - Traitement du signal]]
 

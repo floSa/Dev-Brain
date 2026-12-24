@@ -27,7 +27,7 @@
     "Web & API"
   ],
   "scope": "v2-only (réservoir v1 exclu)",
-  "count": 1269,
+  "count": 1276,
   "tags_index": {
     "ab-testing": [
       "A/B testing",
@@ -910,6 +910,7 @@
       "PyJWT",
       "SOPS",
       "Sécurité",
+      "WireGuard",
       "croc"
     ],
     "dashboard": [
@@ -3034,12 +3035,18 @@
       "spaCy"
     ],
     "networking": [
+      "Accès distant",
+      "Accès distant derrière un NAT",
+      "Headscale",
+      "NetBird",
       "Protocoles de l'atelier - MQTT, OPC UA et Modbus",
       "Réseau",
       "Sniffnet",
       "Web-Check",
+      "WireGuard",
       "Wireshark",
-      "croc"
+      "croc",
+      "frp"
     ],
     "neural-rendering": [
       "Rendu neuronal 3D & estimation de profondeur"
@@ -3951,7 +3958,8 @@
       "Nginx",
       "Reverse proxies",
       "Reverse proxy et TLS",
-      "Traefik"
+      "Traefik",
+      "frp"
     ],
     "reward-shaping": [
       "Reward shaping and hacking",
@@ -4133,6 +4141,7 @@
       "albumentations"
     ],
     "self-hosted": [
+      "Accès distant derrière un NAT",
       "ActivityWatch",
       "Airbyte",
       "Alertmanager",
@@ -4165,6 +4174,7 @@
       "GitLab CE",
       "HAProxy",
       "Harbor",
+      "Headscale",
       "Honeytokens",
       "Indra OCR",
       "Infinity",
@@ -4184,6 +4194,7 @@
       "Metabase",
       "Mosquitto",
       "NATS",
+      "NetBird",
       "Netdata",
       "Nginx",
       "Node-RED",
@@ -4216,11 +4227,13 @@
       "Vikunja",
       "Web-Check",
       "Wekan",
+      "WireGuard",
       "Woodpecker CI",
       "Zabbix",
       "Zot",
       "changedetection.io",
       "croc",
+      "frp",
       "k3s",
       "lakeFS",
       "olmOCR"
@@ -4371,6 +4384,7 @@
       "Authentification",
       "Authentik",
       "Keycloak",
+      "NetBird",
       "OAuth2 et OpenID Connect",
       "Sécurité"
     ],
@@ -4990,6 +5004,14 @@
       "Vision",
       "Vision Transformers (ViT)",
       "timm"
+    ],
+    "vpn": [
+      "Accès distant",
+      "Accès distant derrière un NAT",
+      "Comparatif - Accès distant",
+      "Headscale",
+      "NetBird",
+      "WireGuard"
     ],
     "vulnerability-scanning": [
       "Analyse de vulnérabilités",
@@ -36214,6 +36236,181 @@
       "alternatives": null,
       "complements": null,
       "maturite": null
+    },
+    {
+      "path": "Réseau/Accès distant/Accès distant derrière un NAT.md",
+      "nom": "Accès distant derrière un NAT",
+      "alias": [
+        "accès distant",
+        "traversée de NAT",
+        "VPN maillé",
+        "tunnel inverse"
+      ],
+      "role": "notion",
+      "categorie": "network/acces-distant",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": null,
+      "tags": [
+        "vpn",
+        "networking",
+        "self-hosted"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "Réseau/Accès distant/Accès distant.md",
+      "nom": "Accès distant",
+      "alias": [
+        "vpn"
+      ],
+      "role": "hub",
+      "categorie": null,
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": "Atteindre une machine ou un service depuis un autre réseau, sans ouvrir de port sur le site.",
+      "tags": [
+        "vpn",
+        "networking"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "Réseau/Accès distant/Comparatif - Accès distant.md",
+      "nom": "Comparatif - Accès distant",
+      "alias": null,
+      "role": "comparatif",
+      "categorie": "network/acces-distant",
+      "famille": null,
+      "langage": null,
+      "domaines": null,
+      "pitch": null,
+      "tags": [
+        "vpn"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "Réseau/Accès distant/Headscale.md",
+      "nom": "Headscale",
+      "alias": [
+        "headscale"
+      ],
+      "role": "brique",
+      "categorie": "network/acces-distant",
+      "famille": "plateforme",
+      "langage": "Go",
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": "Serveur de contrôle auto-hébergé, libre (BSD-3), pour les clients Tailscale : réseau maillé WireGuard sans compte chez l'éditeur.",
+      "tags": [
+        "vpn",
+        "networking",
+        "self-hosted"
+      ],
+      "alternatives": [
+        "[[NetBird]]",
+        "[[frp]]"
+      ],
+      "complements": [
+        "[[WireGuard]]"
+      ],
+      "maturite": "beta"
+    },
+    {
+      "path": "Réseau/Accès distant/NetBird.md",
+      "nom": "NetBird",
+      "alias": [
+        "netbird"
+      ],
+      "role": "brique",
+      "categorie": "network/acces-distant",
+      "famille": "plateforme",
+      "langage": "Go",
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": "Réseau maillé WireGuard auto-hébergeable avec console web, SSO et règles d'accès ; client BSD-3, serveurs AGPL-3.0.",
+      "tags": [
+        "vpn",
+        "networking",
+        "self-hosted",
+        "sso"
+      ],
+      "alternatives": [
+        "[[Headscale]]",
+        "[[frp]]"
+      ],
+      "complements": [
+        "[[WireGuard]]"
+      ],
+      "maturite": "production"
+    },
+    {
+      "path": "Réseau/Accès distant/WireGuard.md",
+      "nom": "WireGuard",
+      "alias": [
+        "wireguard"
+      ],
+      "role": "brique",
+      "categorie": "network/acces-distant",
+      "famille": "cli",
+      "langage": "C",
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": "Protocole et outils VPN (GPL-2.0 dans le noyau Linux) : tunnel chiffré sur UDP, une paire de clés par machine, configuration courte, sans distribution de clés.",
+      "tags": [
+        "vpn",
+        "networking",
+        "cryptography",
+        "self-hosted"
+      ],
+      "alternatives": [],
+      "complements": [
+        "[[Headscale]]",
+        "[[NetBird]]"
+      ],
+      "maturite": "production"
+    },
+    {
+      "path": "Réseau/Accès distant/frp.md",
+      "nom": "frp",
+      "alias": [
+        "frp"
+      ],
+      "role": "brique",
+      "categorie": "network/acces-distant",
+      "famille": "plateforme",
+      "langage": "Go",
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": "Tunnel inverse (Apache-2.0) : publier un service placé derrière un NAT à travers un serveur joignable, en TCP, UDP, HTTP ou HTTPS.",
+      "tags": [
+        "reverse-proxy",
+        "networking",
+        "self-hosted"
+      ],
+      "alternatives": [
+        "[[Headscale]]",
+        "[[NetBird]]"
+      ],
+      "complements": [],
+      "maturite": "production"
     },
     {
       "path": "Réseau/Réseau.md",

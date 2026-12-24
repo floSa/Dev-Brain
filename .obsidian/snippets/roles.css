@@ -32,7 +32,7 @@
    ───────────────────────────────────────────────────────────────────── */
 
 /* AUTO:START */
-/* hub : 98 */
+/* hub : 99 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Automatisation no-code/Automatisation no-code.md"],
   [data-path="Bases de données/Administration/Administration.md"],
@@ -116,6 +116,7 @@
   [data-path="Outils de développement/Qualité du code/Qualité du code.md"],
   [data-path="Patterns/Patterns.md"],
   [data-path="Rules/Rules.md"],
+  [data-path="Réseau/Accès distant/Accès distant.md"],
   [data-path="Réseau/Réseau.md"],
   [data-path="Signal & audio/Signal & audio.md"],
   [data-path="Signal & audio/Traitement/Traitement.md"],
@@ -134,7 +135,7 @@
   [data-path="Web & API/Web & API.md"]
 ) { --role-color: var(--role-hub); }
 
-/* comparatif : 79 */
+/* comparatif : 80 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Automatisation no-code/Comparatif - Automatisation no-code.md"],
   [data-path="Bases de données/Administration/Comparatif - Clients de bases de données.md"],
@@ -208,6 +209,7 @@
   [data-path="Outils de développement/Gestion de projet/Comparatif - Suivi de projet auto-hébergé.md"],
   [data-path="Outils de développement/Gestion de projet/Comparatif - Versions et changelog.md"],
   [data-path="Outils de développement/Qualité du code/Comparatif - Vérificateurs de types Python.md"],
+  [data-path="Réseau/Accès distant/Comparatif - Accès distant.md"],
   [data-path="Signal & audio/Traitement/Comparatif - Traitement du signal.md"],
   [data-path="Statistiques & inférence/Tests & estimation/Comparatif - Outils stats.md"],
   [data-path="Stockage/Comparatif - Stockage objet.md"],
@@ -217,7 +219,7 @@
   [data-path="Web & API/Reverse proxies/Comparatif - Reverse proxies.md"]
 ) { --role-color: var(--role-comparatif); }
 
-/* brique : 585 */
+/* brique : 589 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Automatisation no-code/Activepieces.md"],
   [data-path="Automatisation no-code/Windmill.md"],
@@ -741,6 +743,10 @@
   [data-path="Outils de développement/python-dotenv.md"],
   [data-path="Outils de développement/testcontainers.md"],
   [data-path="Outils de développement/uv.md"],
+  [data-path="Réseau/Accès distant/Headscale.md"],
+  [data-path="Réseau/Accès distant/NetBird.md"],
+  [data-path="Réseau/Accès distant/WireGuard.md"],
+  [data-path="Réseau/Accès distant/frp.md"],
   [data-path="Réseau/Sniffnet.md"],
   [data-path="Réseau/Wireshark.md"],
   [data-path="Réseau/croc.md"],
@@ -806,7 +812,7 @@
   [data-path="Web & API/public-apis.md"]
 ) { --role-color: var(--role-brique); }
 
-/* notion : 483 */
+/* notion : 484 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Bases de données/Bases de graphes/Bases graphe — modèles et langages de requête.md"],
   [data-path="Bases de données/Migrations de schéma.md"],
@@ -1220,6 +1226,7 @@
   [data-path="Outils de développement/Notebooks/Notebooks-as-code.md"],
   [data-path="Outils de développement/Packaging Python et environnements reproductibles.md"],
   [data-path="Outils de développement/Qualité du code/Typage statique en Python.md"],
+  [data-path="Réseau/Accès distant/Accès distant derrière un NAT.md"],
   [data-path="Signal & audio/Traitement/Analyse vibratoire.md"],
   [data-path="Signal & audio/Traitement/Filtrage numérique.md"],
   [data-path="Signal & audio/Traitement/Ondelettes.md"],

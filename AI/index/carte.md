@@ -1,7 +1,7 @@
 # Carte — DevBrain
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 1171 pages décrites dans 22 dossiers. À lire d'abord : le fichier du dossier voulu détaille chaque page.
+> 1177 pages décrites dans 22 dossiers. À lire d'abord : le fichier du dossier voulu détaille chaque page.
 
 - **Automatisation no-code** — 5 briques · 1 comparatif → [détail](carte/Automatisation%20no-code.md)
 - **Bases de données** — 72 briques · 18 notions · 12 comparatifs → [détail](carte/Bases%20de%20donn%C3%A9es.md)
@@ -78,7 +78,8 @@
   - Qualité du code — 5 briques · 1 notion · 1 comparatif
 - **Patterns** — 10 patterns → [détail](carte/Patterns.md)
 - **Rules** — 14 règles → [détail](carte/Rules.md)
-- **Réseau** — 3 briques → [détail](carte/R%C3%A9seau.md)
+- **Réseau** — 7 briques · 1 notion · 1 comparatif → [détail](carte/R%C3%A9seau.md)
+  - Accès distant — 4 briques · 1 notion · 1 comparatif
 - **Signal & audio** — 3 briques · 6 notions · 1 comparatif → [détail](carte/Signal%20%26%20audio.md)
   - Traitement — 2 briques · 6 notions · 1 comparatif
 - **Statistiques & inférence** — 10 briques · 46 notions · 1 comparatif → [détail](carte/Statistiques%20%26%20inf%C3%A9rence.md)
