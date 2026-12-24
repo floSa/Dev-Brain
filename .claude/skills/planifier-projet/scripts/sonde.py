@@ -82,7 +82,7 @@ def gpu() -> list[dict]:
         sortie = lance(["nvidia-smi", "--query-gpu=name,memory.total", "--format=csv,noheader"])
         for ligne in sortie.splitlines():
             nom, _, mem = ligne.partition(",")
-            trouves.append({"marque": "NVIDIA", "nom": nom.strip(), "memoire": mem.strip()})
+            trouves.append({"marque": "NVIDIA", "nom": nom.strip().removeprefix("NVIDIA "), "memoire": mem.strip()})
     elif shutil.which("rocm-smi"):
         trouves.append({"marque": "AMD", "nom": "voir rocm-smi", "memoire": ""})
     elif sys.platform == "darwin" and platform.machine() == "arm64":
