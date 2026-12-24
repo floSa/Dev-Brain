@@ -1,0 +1,51 @@
+# À garder ouvert dans le panneau de droite : la liste suit la page affichée au centre.
+properties:
+  file.name:
+    displayName: Page
+  note.pitch:
+    displayName: En une phrase
+  note.role:
+    displayName: Type
+views:
+  - type: table
+    name: Pages liées
+    filters:
+      and:
+        - role
+        - file.path != this.file.path
+        - or:
+            - file.hasLink(this.file)
+            - this.file.hasLink(file)
+    groupBy:
+      property: role
+      direction: ASC
+    order:
+      - file.name
+      - pitch
+    sort:
+      - property: file.name
+        direction: ASC
+    rowHeight: tall
+    columnSize:
+      file.name: 150
+      note.pitch: 380
+  - type: table
+    name: Même dossier
+    filters:
+      and:
+        - role
+        - file.folder == this.file.folder
+        - file.path != this.file.path
+    groupBy:
+      property: role
+      direction: ASC
+    order:
+      - file.name
+      - pitch
+    sort:
+      - property: file.name
+        direction: ASC
+    rowHeight: tall
+    columnSize:
+      file.name: 150
+      note.pitch: 380

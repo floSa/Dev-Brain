@@ -2995,6 +2995,15 @@ racine:
         sont tous « atteignables depuis aucun hub » : ils n ont pas de parent, et
         seule la porte d entree les cite.
 
+    - fichier: Explorer.md
+      titre: Explorer
+      aiguille: false
+      role_editorial: vues
+      motif: >
+        Les vues transverses pour parcourir le vault (outils au hasard, outils
+        par rayon, wiki, comparatifs, abandonnes). Elle embarque Explorer.base et
+        ne cite pas les hubs : c est Home.md qui aiguille.
+
     - fichier: Inbox.md
       titre: Inbox
       aiguille: false

@@ -1,0 +1,92 @@
+# Les vues de la page [[Explorer]]. « Outil » = `role: brique`, « wiki » = `role: notion`.
+formulas:
+  hasard: random()
+properties:
+  file.name:
+    displayName: Page
+  note.pitch:
+    displayName: En une phrase
+  note.categorie:
+    displayName: Rayon
+  note.famille:
+    displayName: Nature
+  note.maturite:
+    displayName: État
+  note.alternatives:
+    displayName: Alternatives
+views:
+  - type: cards
+    name: Au hasard
+    filters:
+      and:
+        - role == "brique"
+        - maturite != "deprecated"
+    order:
+      - file.name
+      - pitch
+      - categorie
+    sort:
+      - property: formula.hasard
+        direction: ASC
+    limit: 12
+  - type: table
+    name: Outils par rayon
+    filters:
+      and:
+        - role == "brique"
+        - maturite != "deprecated"
+    groupBy:
+      property: categorie
+      direction: ASC
+    order:
+      - file.name
+      - pitch
+      - famille
+      - maturite
+    sort:
+      - property: file.name
+        direction: ASC
+    rowHeight: medium
+    columnSize:
+      file.name: 170
+      note.pitch: 520
+  - type: table
+    name: Wiki par dossier
+    filters:
+      and:
+        - role == "notion"
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Comparatifs
+    filters:
+      and:
+        - role == "comparatif"
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Outils abandonnés
+    filters:
+      and:
+        - role == "brique"
+        - maturite == "deprecated"
+    order:
+      - file.name
+      - pitch
+      - alternatives
+    sort:
+      - property: file.name
+        direction: ASC

@@ -5,6 +5,8 @@ tags: [meta]
 
 # DevBrain — Accueil
 
+**Redécouvrir un outil, parcourir par type : [[Explorer]].**
+
 ## Domaines migrés en v3
 
 Un dossier par domaine, à la racine ; sa page `role: hub` porte son nom.
