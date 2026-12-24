@@ -57,7 +57,7 @@ def trouve_vault(arg: str | None = None) -> Path:
              "--vault <chemin>, ou définir DEVBRAIN_PATH.")
 
 
-def mettre_a_jour(vault: Path) -> str:
+def mettre_a_jour(vault: Path, forcer: bool = False) -> str:
     """Avance rapide depuis GitHub. Rend un avertissement si la copie est en retard ou si on n'a pas pu le vérifier.
 
     Une copie suivie par Syncthing (`.stfolder`) n'est pas touchée : le Mini-PC s'en charge.
@@ -74,7 +74,7 @@ def mettre_a_jour(vault: Path) -> str:
             return ""
         vu = vault / ".git" / "FETCH_HEAD"
         injoignable = False
-        if not vu.exists() or time.time() - vu.stat().st_mtime > 600:
+        if forcer or not vu.exists() or time.time() - vu.stat().st_mtime > 600:
             injoignable = g("fetch", "-q", "origin", "main").returncode != 0
         retard = int(g("rev-list", "--count", "HEAD..origin/main").stdout or 0)
         if retard and g("merge", "-q", "--ff-only", "origin/main").returncode == 0:
@@ -294,13 +294,20 @@ def cmd_noter(vault: Path, pages: list[dict], a) -> int:
     print(f"Noté : {rel}")
     if a.pousser:
         g = lambda *c: subprocess.run(["git", "-C", str(vault), *c], capture_output=True, text=True)
+        # commits locaux d'un autre travail : un push les enverrait avec, peut-être à moitié faits
+        en_cours = [x for x in g("diff", "--name-only", "@{u}...HEAD").stdout.splitlines() if not x.startswith("AI/retours/")]
         g("add", "--", rel)
         r = g("commit", "-m", f"retour({p['nom']}): {un(a.symptome)[:60]}", "--", rel)
         if r.returncode:
             sys.exit(f"Noté mais pas commité : {(r.stderr or r.stdout).strip()[-300:]}")
+        if en_cours:
+            print(f"Commité, PAS poussé : d'autres commits locaux attendent ({len(en_cours)} fichier(s)). Le dire à l'utilisateur.")
+            return 0
         r = g("push")
+        pourquoi = " ".join(l for l in r.stderr.splitlines() if not l.startswith("hint:"))[-200:]
         print("Commité et poussé." if not r.returncode else
-              f"Commité, PAS poussé : {r.stderr.strip()[-200:]}\nFaire un pull --ff-only ou une fusion, jamais --force.")
+              f"Commité, PAS poussé : {pourquoi}\nLe dire à l'utilisateur. La copie a divergé ou GitHub est injoignable : "
+              "voir cloturer-brain (divergence), jamais --force ni rebase.")
     return 0
 
 
@@ -403,7 +410,7 @@ def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")   # console Windows
         sys.stderr.reconfigure(encoding="utf-8")
-    if avis := mettre_a_jour(vault):
+    if avis := mettre_a_jour(vault, forcer=a.cmd == "noter"):
         print(avis, file=sys.stderr)
     return globals()[f"cmd_{a.cmd}"](vault, charge_index(vault), a)
 
