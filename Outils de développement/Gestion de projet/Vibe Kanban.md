@@ -11,7 +11,7 @@ maturite: beta
 langage: Rust
 hosted: [self]
 scaling: single-node
-alternatives: ["[[Claude Squad]]"]
+alternatives: ["[[Claude Squad]]", "[[Orca]]"]
 complements: []
 tags: [multi-agent, project-management, version-control]
 url_docs: https://www.vibekanban.com/docs
@@ -59,6 +59,7 @@ Application qui se lance par `npx vibe-kanban` et s'ouvre dans le navigateur. On
 - voisin : [[t3code]] — plan de contrôle au-dessus des CLI d'agents de code installées localement, desktop, web et mobile ; il pilote des agents lui aussi, sans le tableau de cartes.
 - voisin : [[swarm-forge]] — orchestrateur tmux d'agents de code, un git worktree par agent ; aucune licence déclarée.
 - voisin : Ruflo et Crystal — d'autres gestionnaires d'agents en parallèle, cités en texte simple, non fichés dans le brain.
+- [[Orca]] — Environnement de bureau et mobile (MIT, TypeScript) qui pilote une flotte d'agents de code en CLI avec ses propres abonnements — un worktree git par tâche, orchestration d'agents, revue de diff annotée, pilotage depuis le téléphone, sur la machine locale ou distante. — espaces de travail et revue de diff, sans tableau de cartes au centre.
 
 ## Ressources
 

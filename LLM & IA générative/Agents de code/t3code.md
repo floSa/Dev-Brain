@@ -9,7 +9,7 @@ domaines: [ai-eng]
 licence_type: open-source
 os: "Windows, macOS, Linux, iOS, Android"
 langage: TypeScript
-alternatives: ["[[Cline]]", "[[Aider]]", "[[Continue]]", "[[Maka]]"]
+alternatives: ["[[Cline]]", "[[Aider]]", "[[Continue]]", "[[Maka]]", "[[Orca]]"]
 complements: []
 tags: [code-assistant, agents, code-generation]
 url_docs: https://github.com/pingdotgg/t3code/tree/main/docs
@@ -67,6 +67,7 @@ pas à côté d'eux.
 - [[Aider]] — Pair-programmeur IA dans le terminal : édite ton dépôt git en langage naturel, commit automatique, agnostique de l'éditeur.
 - [[Continue]] — Assistant IA open-source pour VS Code et JetBrains : chat, autocomplétion, édition et agent, avec le modèle de ton choix (local ou API).
 - [[Maka]] — Espace de travail local-first pour agents IA, en incubation à l'ASF (Apache-2.0, Electron) — chaque message, appel d'outil et décision de permission est écrit dans un journal append-only rejouable sur la machine.
+- [[Orca]] — Environnement de bureau et mobile (MIT, TypeScript) qui pilote une flotte d'agents de code en CLI avec ses propres abonnements — un worktree git par tâche, orchestration d'agents, revue de diff annotée, pilotage depuis le téléphone, sur la machine locale ou distante. — même place au-dessus des CLI, avec worktree par tâche et orchestration d'agents.
 
 ## Ressources
 

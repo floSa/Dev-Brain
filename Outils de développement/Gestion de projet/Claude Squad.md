@@ -9,7 +9,7 @@ domaines: [ai-eng]
 licence_type: open-source
 maturite: production
 langage: Go
-alternatives: ["[[Vibe Kanban]]"]
+alternatives: ["[[Vibe Kanban]]", "[[Orca]]"]
 complements: []
 tags: [multi-agent, version-control, agents]
 url_docs: https://smtg-ai.github.io/claude-squad/
@@ -56,6 +56,7 @@ Version 1.0.20 du 2026-08-20, licence AGPL-3.0 lue dans le dépôt (`LICENSE.md`
 - [[Vibe Kanban]] — Application locale (Apache-2.0, Rust) : un tableau Kanban où chaque carte lance un agent de code dans un espace de travail isolé — branche, terminal, serveur de développement — avec revue de diff commentée et création de pull request — mais la société bloop qui la portait a fermé le 2026-04-10 et le projet vit en maintenance communautaire. — là où Claude Squad tient dans un terminal, Vibe Kanban offre un tableau et une revue dans le navigateur.
 - voisin : [[t3code]] — plan de contrôle au-dessus des CLI d'agents installées localement, desktop, web et mobile.
 - voisin : [[swarm-forge]] — orchestrateur tmux d'agents de code, un git worktree par agent ; aucune licence déclarée.
+- [[Orca]] — Environnement de bureau et mobile (MIT, TypeScript) qui pilote une flotte d'agents de code en CLI avec ses propres abonnements — un worktree git par tâche, orchestration d'agents, revue de diff annotée, pilotage depuis le téléphone, sur la machine locale ou distante. — la même idée en application graphique, avec application mobile.
 
 ## Ressources
 
