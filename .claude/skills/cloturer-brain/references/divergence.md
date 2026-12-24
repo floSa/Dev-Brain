@@ -57,14 +57,14 @@ Le critère n'est pas « ce qui a l'air facile », c'est **qui écrit le fichier
 | Famille | Fichiers | Qui l'écrit | Résolution |
 |---|---|---|---|
 | Entièrement générés | `AI/index/brain-index.json`, `brain-index.md`, `liens.md`, `carte.md`, `carte/*.md` | `build_index`, `build_links`, `build_carte` | garder un côté (n'importe lequel), **puis régénérer** |
-| Zones générées d'un fichier écrit à la main | zone `<!-- AUTO -->` des hubs (hub de chaque dossier, `Métiers/*`, `Comparatifs/Comparatifs.md`) ; zone `<!-- AUTO:BANDEAU -->` des briques | `build_mocs`, `build_bandeau` | **si tous les marqueurs tombent entre les balises** : garder un côté des seuls blocs en conflit, **puis régénérer**. Un marqueur hors balises = corps écrit à la main → dernière ligne du tableau |
+| Zones générées d'un fichier écrit à la main | zone `<!-- AUTO -->` des hubs (hub de chaque dossier, `Métiers/*`, `Comparatifs/Comparatifs.md`) ; zone `<!-- AUTO:BANDEAU -->` des briques ; zone `/* AUTO */` de `.obsidian/snippets/roles.css` | `build_mocs`, `build_bandeau`, `build_couleurs` | **si tous les marqueurs tombent entre les balises** : garder un côté des seuls blocs en conflit, **puis régénérer**. Un marqueur hors balises = corps écrit à la main → dernière ligne du tableau |
 | Vocabulaire et compteurs, écrits à la main | `brain.yml`, `Documentation/general/taxonomie.md`, `Documentation/general/tags.md`, `Home.md` | personne d'autre que les conversations | **garder les ajouts des deux côtés**, selon les règles ci-dessous |
 | Tout le reste, écrit à la main | corps d'un hub (hors zone), briques, notions, patterns, règles, tout autre fichier de `Documentation/`, `AI/index/fraicheur.json` (écrit par `verifier_fraicheur.py`, hors clôture : rien ne le régénère ici) | — | **s'arrêter et demander** : `git merge --abort` |
 
 **Distinguer zone et corps** — à lancer sur chaque fichier de la deuxième ligne, avant de toucher à quoi que ce soit :
 
 ```bash
-awk -v F="$f" '/<!-- AUTO(:BANDEAU)?:START -->/{z=1} /<!-- AUTO(:BANDEAU)?:END -->/{z=0}
+awk -v F="$f" '/(<!--|\/\*) AUTO(:BANDEAU)?:START/{z=1} /(<!--|\/\*) AUTO(:BANDEAU)?:END/{z=0}
   /^(<<<<<<<|=======|>>>>>>>)/{print F": ligne "FNR": "(z?"zone":"HORS ZONE")}' "$f"
 ```
 
@@ -100,12 +100,14 @@ keep_ours() { awk '/^<<<<<<< /{s=1;next} s==1&&/^=======$/{s=2;next} s==2&&/^>>>
 
 ```bash
 uv run AI/scripts/build_index.py ; uv run AI/scripts/build_mocs.py        # dans l'ordre de l'étape 1 : links après mocs
-uv run AI/scripts/build_bandeau.py ; uv run AI/scripts/build_links.py ; uv run AI/scripts/build_carte.py
+uv run AI/scripts/build_bandeau.py ; uv run AI/scripts/build_couleurs.py
+uv run AI/scripts/build_links.py ; uv run AI/scripts/build_carte.py
 git grep -nE '^(<<<<<<<|>>>>>>>) ' -- ':!*.base'                           # aucun marqueur de conflit restant
 git add -A
 uv run AI/scripts/check_brain.py 2>&1 | tail -1
 uv run AI/scripts/check_arbo.py 2>&1 | tail -1
-uv run AI/scripts/build_bandeau.py --check 2>&1 | tail -1                  # les trois verts, comme à l'étape 2
+uv run AI/scripts/build_bandeau.py --check 2>&1 | tail -1
+uv run AI/scripts/build_couleurs.py --check ; uv run AI/scripts/build_carte.py --check   # tous verts, comme à l'étape 2
 ```
 
 On **régénère toujours après la fusion**, conflit ou non (§B). Les zones générées d'un fichier

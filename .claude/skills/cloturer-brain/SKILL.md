@@ -189,7 +189,7 @@ et la divergence vérifiée sont les conditions, et elles suffisent.
 | 3 | déplacements | les `git mv` d'une promotion de dossier, ensemble, avec le hub du dossier promu |
 | 4 | câblage | les pages existantes touchées par la réciprocité (alternatives, compléments, liens), **5 fichiers au plus par commit**, regroupés par sous-dossier |
 | 5 | hubs | corps de hubs écrits à la main, `Home.md` |
-| 6 | régénération | `AI/index/`, `Métiers/`, `Comparatifs/Comparatifs.md`, zones AUTO et bandeaux — en dernier |
+| 6 | régénération | `AI/index/`, `Métiers/`, `Comparatifs/Comparatifs.md`, zones AUTO, bandeaux et `.obsidian/snippets/roles.css` — en dernier |
 
 **Un commit intermédiaire n'a pas à être vert.** Les deux validateurs échouent tant que la
 réciprocité n'est pas complète (R12, R15) ; c'est attendu, et c'est exactement pourquoi ce
