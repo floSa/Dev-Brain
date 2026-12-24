@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: production
 langage: Python
-alternatives: ["[[curl_cffi]]", "[[cloudscraper]]", "[[Crawlee]]", "[[Scrapling]]", "[[Obscura]]"]
+alternatives: ["[[curl_cffi]]", "[[cloudscraper]]", "[[Crawlee]]", "[[Scrapling]]", "[[Obscura]]", "[[Browser Use]]"]
 complements: ["[[selectolax]]", "[[Scrapy]]"]
 tags: [web-scraping]
 url_docs: https://playwright.dev/python/
@@ -62,6 +62,7 @@ framework de tests E2E.
 - [[Crawlee]] — Framework de crawling d'Apify (Node.js et Python) à API unifiée HTTP + navigateur (Playwright/Puppeteer) : rotation de proxys, anti-fingerprint, autoscaling et file d'URLs persistante.
 - [[Scrapling]] — Framework de scraping Python adaptatif et furtif : les sélecteurs se re-localisent seuls quand la page change, fetchers anti-bot intégrés (Cloudflare) et API façon BeautifulSoup.
 - [[Obscura]] — Navigateur headless écrit en Rust (Apache-2.0) pour agents et extraction web — exécute le JavaScript avec V8, sans processus Chromium, et se pilote par Puppeteer, Playwright (CDP), en ligne de commande ou en serveur MCP. — moteur à part, piloté par le même protocole CDP ; plus léger, moins fidèle.
+- [[Browser Use]] — Agent de navigation open-source (MIT, Python) : on donne une tâche, un LLM la réalise dans un vrai navigateur en écrivant du Python contre le Chrome DevTools Protocol ; bibliothèque, CLI et serveur MCP, navigateur local ou cloud payant. — le même besoin confié à un agent, au prix d'appels de modèle.
 
 ### Compléments
 
