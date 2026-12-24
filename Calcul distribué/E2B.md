@@ -10,7 +10,7 @@ hosted: [self, managed]
 maturite: production
 langage: "TypeScript, Python, Go"
 scaling: serverless
-alternatives: ["[[Modal]]", "[[Daytona]]", "[[OpenShell]]", "[[sandbox-runtime]]"]
+alternatives: ["[[Modal]]", "[[Daytona]]", "[[OpenShell]]", "[[sandbox-runtime]]", "[[OpenSandbox]]"]
 complements: []
 tags: [agents, llm, container, ai-security, sandbox]
 url_docs: https://e2b.dev/docs
@@ -65,6 +65,7 @@ managés est la licence **Apache-2.0** et un chemin d'auto-hébergement document
 - [[Daytona]] — Bacs à sable managés pour code généré par IA — kernel dédié, snapshots d'état et démarrage annoncé sous 90 ms ; **passé closed-source en juin 2026**, le dépôt public restant figé à la v0.190.0 et non maintenu.
 - [[OpenShell]] — Runtime de bac à sable pour agents d'IA de NVIDIA (Apache-2.0) — une politique déclarative en YAML appliquée hors de l'agent : Landlock et seccomp pour les fichiers et les appels système, un proxy qui filtre le réseau par hôte, programme, méthode et chemin et ajoute les identifiants à la place de l'agent ; jeune (0.1.4 le 2026-10-13), à passer en mode enforce. — un processus d'agent confiné par une politique déclarative (Landlock, seccomp, proxy), auto-hébergé, plutôt qu'une microVM créée par SDK.
 - [[sandbox-runtime]] — Outil en ligne de commande et bibliothèque de bac à sable léger d'Anthropic (Apache-2.0, préversion bêta) — restrictions de fichiers et de réseau au niveau du système d'exploitation, sans conteneur : Seatbelt sur macOS, bubblewrap sur Linux, proxy HTTP et SOCKS5 à liste de domaines ; Windows en alpha. — une enveloppe locale de processus, sans microVM ni infrastructure ; aucune isolation à noyau dédié.
+- [[OpenSandbox]] — Plateforme de bacs à sable pour agents d'IA (Apache-2.0, projet de l'Agentic AI Foundation) — une API unique pour créer des environnements isolés qui exécutent code, commandes, fichiers, navigateurs ou bureaux, sous Docker en local puis Kubernetes, avec runtimes à machine virtuelle, filtrage du réseau sortant et coffre d'identifiants. — plateforme à installer soi-même, de Docker à Kubernetes, avec filtrage réseau et coffre d'identifiants.
 
 ## Ressources
 
