@@ -12,7 +12,7 @@ Une page du brain est rangée sur **deux axes indépendants**, tous deux à voca
 
 | Axe | Question à laquelle il répond | Valeurs |
 |-----|-------------------------------|---------|
-| `categorie:` | **De quoi ça parle** — le domaine, le sujet | 121 valeurs sous le bloc `domaine`, plus 6 sous `skill/*` — cf. section *Axe `categorie:`* |
+| `categorie:` | **De quoi ça parle** — le domaine, le sujet | 122 valeurs sous le bloc `domaine`, plus 6 sous `skill/*` — cf. section *Axe `categorie:`* |
 | `famille:` | **Ce que c'est** — la nature de la chose | 9 valeurs, cf. section *Axe `famille:`* |
 
 `famille:` porte la **NATURE**, `categorie:` porte le **DOMAINE**. Les deux sont contrôlés par
@@ -170,7 +170,7 @@ Motif du refus de l'exonération : `categorie:` est un champ requis contrôlé (
 R7 (toute page atteignable depuis un MOC). Une exonération pour 2 pages sur 336 serait une
 exception que personne ne retient, au prix d'une page injoignable.
 
-## Axe `categorie:` — le domaine (121 valeurs, 20 préfixes de tête)
+## Axe `categorie:` — le domaine (122 valeurs, 20 préfixes de tête)
 
 `categorie:` répond à **une seule** question : *de quoi la page parle-t-elle ?* Elle ne dit
 rien de la nature de l'objet — c'est `famille:` qui la porte. Le vocabulaire est **fermé** et
@@ -199,7 +199,7 @@ compute/{distribue, gpu, a-la-demande}
 storage/{objet}
 web/{backend, frontend, api, proxy}
 ui/{data-app}
-network/{analyse, transfert}
+network/{acces-distant, analyse, transfert}
 security/{recon, auth, secrets, analyse, ia}
 devops/{ci, conteneur, infrastructure}
 observability/{supervision}
@@ -643,6 +643,9 @@ valeurs disparues et ne sont pas reconduites.
   volumes, alertes). Distinct d'`observability/supervision`, qui instrumente des machines et des
   applications *depuis l'intérieur*.
 - `network/transfert` — transfert de fichiers de machine à machine (chiffrement, relais, reprise).
+- `network/acces-distant` — **atteindre** une machine ou un service depuis un autre réseau : VPN,
+  réseau maillé, tunnel inverse à travers un NAT. Distinct de `web/proxy` (exposer une application au
+  public) et de `network/transfert` (déplacer un fichier).
 - `security/recon` — reconnaissance d'une cible **depuis l'extérieur**, sans accès privilégié
   (DNS, TLS, en-têtes, technologies détectées), et **renseignement en sources ouvertes** :
   l'ancienne distinction `recon` / `osint` ne portait aucune conséquence, les deux valeurs sont

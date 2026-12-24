@@ -387,6 +387,7 @@ Liste fermée des tags autorisés dans le champ `tags:` du frontmatter (pages De
 | `networking` | Réseau entre machines — protocoles, adressage, flux ; ce qui circule entre les hôtes indépendamment de l'applicatif |
 | `traffic-analysis` | Analyse du trafic réseau — qui parle à qui, ports, protocoles, volumes, détection de flux anormaux |
 | `file-transfer` | Transfert de fichiers de machine à machine (relais, reprise, chiffrement de bout en bout) |
+| `vpn` | Réseau privé virtuel — tunnel chiffré qui fait se joindre des machines de réseaux différents ; distinct de `reverse-proxy` (exposer une application) |
 | `osint` | Renseignement en sources ouvertes — collecte et corrélation d'informations publiquement accessibles |
 | `recon` | Reconnaissance d'une cible depuis l'extérieur, sans accès privilégié (DNS, TLS, en-têtes, technologies détectées) |
 | `reverse-proxy` | Reverse proxy — intermédiaire placé devant des services : routage par nom d'hôte ou chemin, terminaison TLS, répartition de charge |

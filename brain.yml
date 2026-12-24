@@ -1477,6 +1477,15 @@ axes:
               qui instrumente des machines et des applications DEPUIS L INTERIEUR.
           transfert:
             frontiere: "Transfert de fichiers de machine a machine (chiffrement, relais, reprise)."
+          acces-distant:
+            libelle: "Accès distant"
+            motif: >
+              Valeur proposee le 2026-12-24 (essai, en attente de l arbitrage de floSa).
+              Libelle « Accès distant » plutot que « VPN » : un tunnel inverse n est pas un VPN.
+            frontiere: >
+              ATTEINDRE une machine ou un service depuis un autre reseau : VPN, reseau
+              maille, tunnel inverse a travers un NAT. Distinct de web/proxy (exposer une
+              application au public) et de network/transfert (deplacer un fichier).
 
       - cle: security
         dossier: "Sécurité"
