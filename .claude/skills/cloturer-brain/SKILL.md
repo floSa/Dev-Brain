@@ -94,6 +94,7 @@ Dans cet ordre.
 uv run AI/scripts/build_index.py     # brain-index.json + brain-index.md
 uv run AI/scripts/build_mocs.py      # zones AUTO des hubs de l'arbre + Métiers/
 uv run AI/scripts/build_bandeau.py   # zones AUTO:BANDEAU des pages, depuis le frontmatter
+uv run AI/scripts/build_couleurs.py  # couleurs de l'arborescence Obsidian, depuis `role:` et `maturite:`
 uv run AI/scripts/build_links.py     # carte des liens (AI/index/liens.md)
 uv run AI/scripts/build_carte.py     # carte de lecture (AI/index/carte.md + carte/<Dossier>.md)
 ```
@@ -134,6 +135,7 @@ stade est un lien mort que l'étape 2 va confirmer.
 ```bash
 uv run AI/scripts/check_brain.py            # le contenu : frontmatter, enums, réciprocité, pitchs, liens
 uv run AI/scripts/check_arbo.py             # la structure : chemin ↔ categorie, seuil, un hub par dossier
+uv run AI/scripts/build_couleurs.py --check # les couleurs de l'arborescence (sort 2 sinon)
 uv run AI/scripts/build_bandeau.py --check  # les bandeaux : concordance avec le frontmatter (sort 2 sinon)
 uv run AI/scripts/build_carte.py --check    # la carte de lecture : concordance avec les pages (sort 2 sinon)
 ```
