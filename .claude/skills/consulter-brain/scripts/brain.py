@@ -334,10 +334,13 @@ def cmd_voir(vault: Path, pages: list[dict], a) -> int:
         return 1
     t = (vault / p["path"]).read_text(encoding="utf-8")
     if not a.entier:
-        voulues = [a.section] if a.section else ["Définition", "Aperçu", "Prendre si", "Limites", "Pièges", "Retours",
-                                                 "Ce qui départage", "Principe", "Contexte", "Règle"]
+        voulues = [a.section] if a.section else ["Définition", "Aperçu", "En pratique", "Prendre si", "Limites", "Pièges",
+                                                 "Retours", "Ce qui départage", "Les critères", "Par critère", "Principe",
+                                                 "MUST", "Contexte", "Stack", "Décisions clés", "Choisir"]
+        # la ligne « On tranche sur » d'un comparatif précède le premier titre
+        tete = "" if a.section else "".join(l + "\n\n" for l in t.splitlines() if l.startswith("> On tranche"))
         blocs = re.split(r"(?=^## )", re.sub(r"\A---\n.*?\n---\n", "", t, flags=re.S), flags=re.M)
-        t = "".join(b for b in blocs if any(plat(b[3:].split("\n")[0]).startswith(plat(v)) for v in voulues if b.startswith("## ")))
+        t = tete + "".join(b for b in blocs if any(plat(b[3:].split("\n")[0]).startswith(plat(v)) for v in voulues if b.startswith("## ")))
         t = t or "(section absente ; titres : " + ", ".join(b[3:].split("\n")[0] for b in blocs if b.startswith("## ")) + ")"
     u = projets_de(p, projets(vault))
     print(f"# {p['nom']} — {p['role']}, {p.get('maturite') or 'maturité non renseignée'} — {p['path']}")
