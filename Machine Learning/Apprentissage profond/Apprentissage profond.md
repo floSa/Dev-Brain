@@ -39,6 +39,7 @@ tags: [deep-learning, gpu, autograd, transformers, attention, distributed-traini
 - Une séquence de capteurs ou une série, avec un réseau à état plutôt qu'un Transformer → [[LSTM et réseaux récurrents]].
 - Générer des images, avec un livrable sous Apache-2.0 → [[Image generation]] ; les modèles de génération (famille Qwen-Image, par exemple) n'ont pas de fiche, la notion les cite en texte simple.
 - Générer de la vidéo sur ses propres GPU → [[Wan 2.2]] ; le mécanisme est dans [[Video generation]].
+- Générer de la musique en local → [[ACE-Step]].
 
 <!-- AUTO:START -->
 ### Notions
