@@ -44,7 +44,7 @@ Un moteur de navigateur indépendant, et non une surcouche de Chrome : mise en p
 
 - Installation — Binaire des releases, ou `docker run` de l'image `h4ckf0r0day/obscura` avec `OBSCURA_CDP_TOKEN`
 - Point d'entrée — `obscura fetch`, `obscura scrape`, `obscura serve --port 9222`, `obscura mcp`
-- Prérequis — Aucun pour les archives ; Rust pour compiler
+- Prérequis — Sous Linux, glibc 2.35 ou plus (Ubuntu 22.04) pour les archives ; Rust stable pour compiler, plus CMake et Clang pour la variante *stealth*
 - Exécution — En local ou en conteneur ; publier le port CDP sur la boucle locale seulement
 - Coût — Gratuit, Apache-2.0
 
