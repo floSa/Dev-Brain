@@ -8,7 +8,7 @@ famille: paquet
 licence_type: source-available
 maturite: beta
 langage: Python
-alternatives: ["[[olmOCR]]", "[[PaddleOCR]]", "[[Indra OCR]]"]
+alternatives: ["[[olmOCR]]", "[[PaddleOCR]]", "[[Indra OCR]]", "[[Unlimited-OCR]]"]
 tags: [ocr, document-parsing, layout-analysis, vision-language, self-hosted]
 url_docs: https://github.com/datalab-to/surya
 url_repo: https://github.com/datalab-to/surya
@@ -60,6 +60,7 @@ url_repo: https://github.com/datalab-to/surya
 - [[PaddleOCR]] — Boîte à outils OCR et parsing de documents de Baidu (PaddlePaddle) : pipeline détection-reconnaissance PP-OCRv6 sur des dizaines de langues, PP-StructureV3 pour tableaux, formules et mise en page, et modèle vision-langage PaddleOCR-VL de 0,9 milliard de paramètres ; Apache 2.0, CPU ou GPU.
 - [[Indra OCR]] — OCR de Datalab pour processeur seul : un paquet de petits réseaux ONNX (reconnaisseur latin d'environ 1,25 million de paramètres, 76 Mo au total) qui lit PDF et images en Markdown ou JSON avec boîtes, étiquettes de blocs et ordre de lecture ; code Apache-2.0, poids OpenRAIL-M modifiée (gratuit sous 20 M$ de revenu ou de financement), sans PyTorch ni GPU.
 - voisin : [[Marker]] — le convertisseur PDF vers Markdown de Datalab, bâti sur Surya.
+- [[Unlimited-OCR]] — Modèle vision-langage OCR de Baidu (environ 3,3 milliards de paramètres pour la version 2) qui lit toutes les pages d'un long document en une seule requête, en gardant un coût d'attention borné ; code et poids MIT, GPU NVIDIA.
 
 ## Ressources
 
