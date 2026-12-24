@@ -8,7 +8,7 @@ famille: plateforme
 domaines: [ai-eng, infra-ops]
 licence_type: open-source
 hosted: [self]
-maturite: production
+maturite: beta
 langage: "Go, Python"
 scaling: distributed
 alternatives: ["[[E2B]]"]
@@ -25,7 +25,7 @@ url_repo: https://github.com/opensandbox-group/OpenSandbox
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
-| Plateforme Go, Python | open-source | self-hébergé · distribué | production | amont non sondé |
+| Plateforme Go, Python | open-source | self-hébergé · distribué | beta | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition
