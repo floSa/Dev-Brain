@@ -69,7 +69,9 @@ git config core.hooksPath        # doit répondre .githooks
 ```
 
 Un hook qui refuse n'est pas un incident à contourner : c'est la règle qui fonctionne.
-**`--no-verify` ne s'utilise pas ici.**
+**`--no-verify` ne s'utilise pas ici.** Après un refus, aucun commit n'a été créé : corriger,
+puis committer normalement. **Pas de `--amend`**, même si le message du hook le propose : il
+réécrirait le commit précédent.
 
 Cette règle est le **seul** morceau de politique git dupliqué hors de ce fichier : elle est
 aussi dans `CLAUDE.md`, qui est chargé dans *chaque* conversation, au même moment que
