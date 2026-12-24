@@ -77,6 +77,7 @@ tags: [mcp, tool-use, llm, agents]
 - [[Context engineering]] — MCP est un canal d'assemblage du contexte (resources, prompts) ; `ttlMs` en devient un paramètre de coût.
 - [[Prompt injection]] — la surface d'attaque que l'authentification ne couvre pas.
 - Alternative : **function calling câblé en dur** (SDK fournisseur) — moins de pièces mobiles sur un périmètre fermé, mais pas d'interopérabilité.
+- [[Generative UI]] — MCP Apps ajoute au protocole des interfaces rendues par l'hôte avec le résultat d'un outil.
 
 ## Pour aller plus loin
 

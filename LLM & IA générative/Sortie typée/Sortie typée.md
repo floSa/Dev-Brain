@@ -17,7 +17,7 @@ tags: [structured-output, decoding, data-validation]
 - La contrainte se paie : un schéma trop rigide **dégrade le contenu** avant de dégrader la forme. Le modèle remplit les champs qu'on lui impose, y compris quand il n'a rien à y mettre.
 - **Un quatrième mécanisme ne génère rien.** Un [[Modèle de décision]] reçoit un état et des questions typées (`noul`, `choice`, `score`) et rend une probabilité par option, en une passe, sans un token de sortie : la garantie de type vient de la lecture sur un ensemble fermé de jetons, pas d'un masque. Elle ne garantit **que le type** : la réponse peut être fausse, et il n'existe aucune option « je ne sais pas ». Les modèles de décision à poids ouverts n'ont pas de fiche : la notion les cite en texte simple.
 - **Avant de prendre un modèle de décision, regarder le `if`.** Sur un banc public, une règle de deux lignes fait 91,8 % là où la question large posée à Jev fait 62,6 % ; [[Choisir entre règle, classifieur, modèle de décision et LLM]] donne les cinq conditions, [[Décomposer une question en signaux étroits]] la façon de lui poser la question, et [[Entraîner pour la calibration]] pourquoi un seuil de confiance ne se reprend pas d'un autre modèle.
-- Les trois briques attaquent par trois bouts, et se choisissent sur le mécanisme, pas sur la syntaxe : [[Instructor]] valide et réessaie autour d'un modèle Pydantic, [[Outlines]] contraint le décodage par grammaire ou regex, [[Guidance]] entrelace contrôle de flux et génération dans un même programme.
+- Les trois briques qui typent la sortie attaquent par trois bouts, et se choisissent sur le mécanisme, pas sur la syntaxe : [[Instructor]] valide et réessaie autour d'un modèle Pydantic, [[Outlines]] contraint le décodage par grammaire ou regex, [[Guidance]] entrelace contrôle de flux et génération dans un même programme.
 
 ## Choisir
 
@@ -26,6 +26,7 @@ tags: [structured-output, decoding, data-validation]
 - Alterner texte libre, appels et champs contraints dans un même programme → [[Guidance]].
 - Une décision (router, noter, filtrer, approuver) avec sa probabilité, sans générer de texte → [[Modèle de décision]] ; savoir d'abord si une règle suffit → [[Choisir entre règle, classifieur, modèle de décision et LLM]].
 - Faire agir le modèle sur le monde plutôt que lui imposer une forme → [[Agents]].
+- Faire répondre le modèle par une interface (formulaire, graphique, carte) plutôt que par des données → [[Generative UI]], outillée par [[OpenUI]].
 
 <!-- AUTO:START -->
 ### Notions
