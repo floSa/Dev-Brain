@@ -8,6 +8,7 @@
     brain.py retours [Chroma]
 
 Bibliothèque standard seulement. Seul `noter` écrit, et seulement dans `AI/retours/`.
+Avant de répondre, le dépôt se met à niveau de GitHub (avance rapide, au plus toutes les 10 min).
 Le DevBrain est cherché dans cet ordre : --vault, DEVBRAIN_PATH, le dépôt qui contient
 ce script, puis les emplacements habituels de floSa (WSL, Linux, Windows).
 """
@@ -22,6 +23,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -53,6 +55,35 @@ def trouve_vault(arg: str | None = None) -> Path:
             return Path(e).expanduser()
     sys.exit("DevBrain introuvable. Demander son chemin à l'utilisateur, puis relancer avec "
              "--vault <chemin>, ou définir DEVBRAIN_PATH.")
+
+
+def mettre_a_jour(vault: Path) -> str:
+    """Avance rapide depuis GitHub. Rend un avertissement si la copie est en retard ou si on n'a pas pu le vérifier.
+
+    Une copie suivie par Syncthing (`.stfolder`) n'est pas touchée : le Mini-PC s'en charge.
+    """
+    if not (vault / ".git").is_dir() or (vault / ".stfolder").exists():
+        return ""
+    env = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GIT_SSH_COMMAND": "ssh -o BatchMode=yes -o ConnectTimeout=5"}
+
+    def g(*c: str) -> subprocess.CompletedProcess:
+        return subprocess.run(["git", "-C", str(vault), *c], capture_output=True, text=True, encoding="utf-8",
+                              errors="replace", env=env, timeout=15)
+    try:
+        if g("symbolic-ref", "--short", "HEAD").stdout.strip() != "main":
+            return ""
+        vu = vault / ".git" / "FETCH_HEAD"
+        injoignable = False
+        if not vu.exists() or time.time() - vu.stat().st_mtime > 600:
+            injoignable = g("fetch", "-q", "origin", "main").returncode != 0
+        retard = int(g("rev-list", "--count", "HEAD..origin/main").stdout or 0)
+        if retard and g("merge", "-q", "--ff-only", "origin/main").returncode == 0:
+            retard = 0
+    except (OSError, ValueError, subprocess.TimeoutExpired):
+        return "DevBrain : GitHub injoignable, la copie locale est peut-être en retard."
+    if retard:
+        return f"DevBrain EN RETARD de {retard} commit(s) sur GitHub : travail local non commité ou non poussé. Le dire à l'utilisateur."
+    return "DevBrain : GitHub injoignable, la copie locale est peut-être en retard." if injoignable else ""
 
 
 def charge_index(vault: Path) -> list[dict]:
@@ -331,6 +362,9 @@ def main() -> int:
     vault = trouve_vault(getattr(a, "vault", None))
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")   # console Windows
+        sys.stderr.reconfigure(encoding="utf-8")
+    if avis := mettre_a_jour(vault):
+        print(avis, file=sys.stderr)
     return globals()[f"cmd_{a.cmd}"](vault, charge_index(vault), a)
 
 
