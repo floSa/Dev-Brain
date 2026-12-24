@@ -50,7 +50,7 @@ ou filtre ceux qui comptent.
 - Installation — `docker compose up -d` avec le fichier du dépôt (image `ghcr.io/dgtlmoon/changedetection.io`), ou `pip install changedetection.io`
 - Point d'entrée — interface web sur le port 5000 ; API REST décrite en OpenAPI ; extension Chrome pour ajouter la page ouverte
 - Prérequis — Python 3.11 ou plus hors Docker ; un volume `/datastore` ; pour les pages rendues en JavaScript, les captures et la sélection visuelle, un conteneur navigateur en plus (`sockpuppetbrowser`, protocole [[Playwright]]). Le compose n'écoute que sur `127.0.0.1` : mot de passe et proxy inverse avant toute exposition. Les fonctions LLM envoient le contenu des pages au fournisseur choisi, sauf modèle local
-- Exécution — auto-hébergé, en un processus ; offre hébergée par l'auteur ; images x86-64 et ARM
+- Exécution — auto-hébergé, sur une machine ; offre hébergée par l'auteur ; images x86-64 et ARM
 - Coût — gratuit en auto-hébergé, Apache-2.0 ; l'abonnement hébergé est payant, comme les proxys tiers éventuels
 
 ## Écosystème
