@@ -4,7 +4,7 @@
     "Une question à la fois. Toujours avec la réponse proposée.",
     "Sauter une question dont la réponse est déjà dans le message de l'utilisateur ou dans la sonde.",
     "Sauter une question dont la réponse ne change aucun choix.",
-    "Arrêt : quand on peut prédire la réponse suivante, ou après 10 questions. L'utilisateur peut aussi dire « passe » ou « propose maintenant »."
+    "Arrêt : quand on peut prédire la réponse suivante, ou après 10 questions, dont au moins 3 sur le projet. L'utilisateur peut aussi dire « passe » ou « propose maintenant »."
   ],
   "generiques": [
     {
@@ -77,7 +77,7 @@
       "demande": "Quel niveau de tests : aucun, essentiels, ou stricts avec la CI ?",
       "defaut": "Essentiels.",
       "change": "Choix de pytest ou autre, d'une CI, d'un seuil de couverture.",
-      "saute_si": ["tests unitaires", "sans test", "ci/cd", "intégration continue", "couverture"],
+      "saute_si": ["tests unitaires", "tests essentiels", "tests stricts", "sans test", "ci/cd", "intégration continue", "couverture"],
       "si": "poids n'est pas jetable"
     }
   ],
