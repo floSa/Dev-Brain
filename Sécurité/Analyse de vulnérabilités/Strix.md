@@ -62,3 +62,4 @@ Des agents se partagent la reconnaissance, l'exploitation et la validation, avec
 
 - [[Analyse de vulnérabilités]] — le hub du dossier
 - [[Comparatif - Scanners de sécurité]] — ce qui départage les briques du dossier
+- [[Test d'intrusion]] — la notion : étapes, autorisation écrite, ce qu'apportent les agents IA

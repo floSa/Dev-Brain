@@ -48,3 +48,4 @@ tags: [vulnerability-scanning]
 - [[Comparatifs]] — le hub qui réunit tous les comparatifs du brain, groupés par domaine.
 - [[Analyse de vulnérabilités]] — le hub du dossier.
 - [[Supply chain logicielle et SBOM]] — la notion : SBOM, VEX, image contre dépendances, ce qu'un scanner ne voit pas, hors ligne.
+- [[Test d'intrusion]] — ce qu'un scan ne fait pas : chercher à entrer pour de vrai, avec un accord écrit.
