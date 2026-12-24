@@ -247,7 +247,7 @@ ne l'est pas : proposer, et attendre.
    obligatoire, et c'est elle qui rend la propagation vérifiable plutôt que promise :
 
    ```bash
-   git status --porcelain                    # ce qui a bougé, en fait
+   git -c core.quotepath=off status --porcelain   # ce qui a bougé, en fait
    ls -1 "$D"                                # ce qui aurait dû être considéré
    ```
 
@@ -257,7 +257,7 @@ ne l'est pas : proposer, et attendre.
    |---|---|
    | Fichier du dossier **touché** | normal, il est dans le rayon |
    | Fichier du dossier **non touché** | **déclarer pourquoi** (« pas une alternative de X »). Le silence n'est pas une réponse |
-   | Fichier touché **hors du dossier** | légitime pour P2 (hubs parents), P4 (notion) et, si un comparatif a été **créé**, `Comparatifs/Comparatifs.md` (P3) ; **suspect** partout ailleurs — l'expliquer ou le défaire |
+   | Fichier touché **hors du dossier** | légitime pour P2 (hubs parents), P4 (notion), les cibles de `alternatives:` / `complements:` rangées ailleurs et, si un comparatif a été **créé**, `Comparatifs/Comparatifs.md` (P3) ; **suspect** partout ailleurs — l'expliquer ou le défaire |
 
    Un écart se **signale**, il ne se tait pas. C'est la sortie attendue de ce skill, pas une
    formalité.
