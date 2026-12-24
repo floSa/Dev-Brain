@@ -75,3 +75,4 @@ internes côté défaillances imminentes et débogage.
 
 - [[Observabilité]] — le hub du domaine
 - [[SLO et alerting]] — la notion : la sonde externe est la mesure du côté symptôme
+- [[Sauvegarde 3-2-1]] — une sonde *push* prévient quand la sauvegarde de la nuit n'a pas tourné

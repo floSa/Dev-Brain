@@ -102,3 +102,4 @@ petits fichiers est une thèse d'architecture, pas un résultat indépendant.
 - [[Stockage]] — le hub du domaine
 - [[Stockage objet et API S3]] — la notion : ce que l'API S3 fixe, ce qu'elle laisse à chaque implémentation, et comment choisir un backend on-prem
 - [[Comparatif - Stockage objet]] — ce qui départage les briques du dossier
+- [[Sauvegarde 3-2-1]] — quand le bucket sert de destination à une copie : combien de copies, et où
