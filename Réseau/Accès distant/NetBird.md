@@ -45,7 +45,7 @@ les groupes et le SSO.
 
 - Installation — script officiel avec Docker Compose
 - Point d'entrée — la console web, puis le client `netbird`
-- Prérequis — une VM d'au moins 1 CPU et 2 Go, joignable en TCP 80 et 443 et en UDP 3478, avec un domaine public
+- Prérequis — une VM d'au moins 1 CPU et 2 Go, joignable en TCP 443 et en UDP 3478, avec un domaine public ; le port TCP 80 doit seulement être libre sur la VM
 - Exécution — serveurs auto-hébergés ; une offre hébergée existe
 - Coût — gratuit en auto-hébergement
 
