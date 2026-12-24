@@ -23,8 +23,8 @@ Ouvert ici, le mode par défaut est **brain** : lire `CLAUDE-build.md` avant d'�
 pour répondre à une question. « Mode build » et « mode wiki » veulent dire la même chose. Pour
 travailler sur un projet, lancer l'agent dans le dossier du projet.
 
-Les 570 briques, les **477 notions**, les 79 comparatifs, les 10 patterns et les 14 règles vivent
-dans l'arbre des 20 domaines (comptes du 2026-12-20).
+Les 585 briques, les **483 notions**, les 79 comparatifs, les 10 patterns et les 14 règles vivent
+dans l'arbre des 20 domaines (comptes du 2026-12-24).
 
 ## Se repérer
 

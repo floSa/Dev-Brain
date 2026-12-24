@@ -12,23 +12,23 @@ tags: [meta]
 Un dossier par domaine, à la racine ; sa page `role: hub` porte son nom.
 
 - [[Machine Learning]] — 117 briques, 18 sous-domaines : [[Apprentissage profond]], [[Apprentissage par renforcement]], [[Séries temporelles]], [[NLP]], [[Serving]], [[Vision]], [[Suivi d'expériences]], [[Interprétabilité]], [[Tabulaire]], [[Embeddings & encodeurs]], [[Monitoring de modèles]], [[Non supervisé]], [[Détection d'anomalies]], [[Maintenance prédictive]], [[Plateformes data & IA]], [[Recherche d'hyperparamètres]], [[Socle]], [[Évaluation de modèles]]
-- [[LLM & IA générative]] — 104 briques, 13 sous-domaines : [[Agents de code]], [[Runtimes]], [[Agents]], [[Fine-tuning]], [[Text-to-SQL]], [[Assistants]], [[Modèles de langage]], [[Mémoire des agents]], [[Observabilité des LLM]], [[Passerelles]], [[RAG & retrieval]], [[Sortie typée]], [[Évaluation]]
-- [[Bases de données]] — 71 briques, 6 sous-domaines
+- [[LLM & IA générative]] — 107 briques, 13 sous-domaines : [[Agents de code]], [[Runtimes]], [[Agents]], [[Fine-tuning]], [[Text-to-SQL]], [[Assistants]], [[Modèles de langage]], [[Mémoire des agents]], [[Observabilité des LLM]], [[Passerelles]], [[RAG & retrieval]], [[Sortie typée]], [[Évaluation]]
+- [[Bases de données]] — 72 briques, 6 sous-domaines
 - [[Statistiques & inférence]] — 10 briques, 5 sous-domaines
-- [[Data & pipelines]] — 87 briques, 10 sous-domaines
+- [[Data & pipelines]] — 90 briques, 10 sous-domaines
 - [[Mathématiques]] — 8 briques, 5 sous-domaines
-- [[Outils de développement]] — 61 briques, 4 sous-domaines
+- [[Outils de développement]] — 63 briques, 4 sous-domaines
 - [[Signal & audio]] — 3 briques, 1 sous-domaine
 - [[Design & diagrammes]] — 12 briques, 1 sous-domaine
-- [[Calcul distribué]] — 7 briques
+- [[Calcul distribué]] — 8 briques
 - [[Web & API]] — 10 briques, 1 sous-domaine
 - [[Stockage]] — 12 briques
 - [[Automatisation no-code]] — 5 briques
-- [[Médias]] — 4 briques
+- [[Médias]] — 5 briques
 - [[Interfaces & apps data]] — 4 briques
-- [[Sécurité]] — 23 briques, 3 sous-domaines
-- [[Observabilité]] — 12 briques
-- [[Réseau]] — 2 briques
+- [[Sécurité]] — 25 briques, 3 sous-domaines
+- [[Observabilité]] — 13 briques
+- [[Réseau]] — 3 briques
 - [[Documents]] — 2 briques
 - [[DevOps]] — 16 briques, 2 sous-domaines
 
