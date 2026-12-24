@@ -22,6 +22,7 @@ tags: [object-storage, s3-compatible, self-hosted]
 
 ## Choisir
 
+- Protéger ses données par des copies, plutôt que choisir où les ranger → [[Sauvegarde 3-2-1]], dans [[DevOps]]. Un stockage qui réplique n'est pas une sauvegarde : il recopie aussi les effacements.
 - Déjà sur AWS → [[AWS S3]], et la question ne se pose pas.
 - Beaucoup de lectures depuis l'extérieur → [[Cloudflare R2]], pour l'égress gratuit.
 - Un serveur S3 self-hébergé pour la production, avec une licence sans copyleft → [[SeaweedFS]] ; son concurrent direct né de l'arrêt de MinIO, [[RustFS]], est à réévaluer dans six mois avant de s'y fier (version stable du 2026-09-16, avis de sécurité encore nombreux).
