@@ -134,3 +134,4 @@ tester api, essayer api, appeler api = clients d'API
 commande terminal, outil terminal, ligne commande = frameworks CLI
 notebook illisible, notebook git, notebook propre = notebooks-as-code
 combien temps passe = Kimai ActivityWatch
+logs conteneur, logs docker, logs serveur, chercher logs, centralis logs = agrégation de logs
