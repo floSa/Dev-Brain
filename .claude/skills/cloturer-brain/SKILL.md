@@ -42,7 +42,7 @@ git config --local user.name    # floSa
 git config --local user.email   # l'adresse PERSO
 ```
 
-Le DevBrain est un dépôt **perso** (`git@github.com-perso:floSa/DevBrain.git`). L'identité de
+Le DevBrain est un dépôt **perso** (`git@github.com-perso:floSa/Dev-Brain.git`). L'identité de
 ses commits est celle de la **config locale du dépôt**, et rien d'autre.
 
 Le harnais annonce à chaque conversation une adresse en `@aosis.net`. **C'est l'adresse PRO
