@@ -10,7 +10,7 @@ hosted: [self]
 maturite: production
 langage: Go
 alternatives: []
-complements: ["[[Tempo]]", "[[Prometheus]]"]
+complements: ["[[Tempo]]", "[[Prometheus]]", "[[Jaeger]]"]
 tags: [observability, metrics, logging, tracing, self-hosted]
 url_docs: https://opentelemetry.io/docs/
 url_repo: https://github.com/open-telemetry/opentelemetry-collector
@@ -64,6 +64,7 @@ changer de backend sans réécrire le code.
 
 - [[Tempo]] — Backend de traces distribuées open-source (AGPL-3.0, Go) de Grafana Labs — stockage sur object store sans index, accepte OTLP, Jaeger et Zipkin, requêté en TraceQL depuis Grafana ; mode monolithique ou microservices, Grafana Cloud Traces pour le managé. — reçoit les traces en OTLP.
 - [[Prometheus]] — Système de supervision et base de séries temporelles open-source (Apache-2.0, Go) — scrape les métriques exposées en HTTP, modèle de données à labels, requêtes PromQL, règles d'alerte transmises à Alertmanager ; stockage local mono-nœud, sans cluster natif. — reçoit les métriques OTLP depuis un récepteur à activer.
+- [[Jaeger]] — Plateforme de traçage distribué open-source (Apache-2.0, Go), projet gradué de la CNCF — Jaeger v2 est une distribution du Collector OpenTelemetry avec son interface web ; reçoit OTLP, Jaeger et Zipkin, stocke dans OpenSearch, Elasticsearch ou Cassandra. — un backend où envoyer les traces.
 
 ## Ressources
 

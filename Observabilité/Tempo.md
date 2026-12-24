@@ -10,7 +10,7 @@ hosted: [self, managed]
 maturite: production
 langage: Go
 scaling: distributed
-alternatives: []
+alternatives: ["[[Jaeger]]"]
 complements: ["[[Grafana]]", "[[Loki]]", "[[OpenTelemetry]]"]
 tags: [observability, tracing, self-hosted]
 url_docs: https://grafana.com/docs/tempo/latest/
@@ -43,7 +43,7 @@ entre services à partir des traces. Une trace n'a pas de « fin » : interroger
 | Prendre si | Écarter si |
 |---|---|
 | Garder beaucoup de traces à faible coût, sans base à indexer : un stockage objet suffit | Aucun stockage objet à opérer en production : le backend `local` est réservé au développement et aux tests, et ne retrouve pas correctement les traces en déploiement distribué sans disque commun |
-| Déjà [[Grafana]] et [[Loki]] : même interface, mêmes habitudes de requête, TraceQL calqué sur LogQL et PromQL | Traçage sans Grafana : Jaeger v2 (Apache-2.0, bâti sur le Collector OpenTelemetry) accepte Elasticsearch, OpenSearch, Cassandra ou ClickHouse comme stockage |
+| Déjà [[Grafana]] et [[Loki]] : même interface, mêmes habitudes de requête, TraceQL calqué sur LogQL et PromQL | Traçage sans Grafana, ou stockage OpenSearch, Elasticsearch ou Cassandra déjà exploité → [[Jaeger]] |
 | Réutiliser des émetteurs existants : OTLP, Jaeger et Zipkin sont acceptés en entrée | Copyleft réseau à éviter : AGPL-3.0-only, avec des exceptions Apache-2.0 documentées dans `LICENSING.md` ; à faire qualifier avant de l'embarquer dans un produit livré à un client |
 | Métriques RED et cartes de services tirées des traces par le *metrics-generator* | |
 
@@ -59,7 +59,7 @@ entre services à partir des traces. Une trace n'a pas de « fin » : interroger
 
 ### Alternatives
 
-- *Aucune alternative déclarée : le voisin fonctionnel, Jaeger, n'a pas de fiche dans le brain — Jaeger v1 est en fin de vie depuis le 2025-12-31, et Jaeger v2 est décrit dans le tableau ci-dessus. Tempo est retenu ici pour son prérequis commun avec Loki et son interface commune avec Grafana.*
+- [[Jaeger]] — Plateforme de traçage distribué open-source (Apache-2.0, Go), projet gradué de la CNCF — Jaeger v2 est une distribution du Collector OpenTelemetry avec son interface web ; reçoit OTLP, Jaeger et Zipkin, stocke dans OpenSearch, Elasticsearch ou Cassandra.
 
 ### Compléments
 
