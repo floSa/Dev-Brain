@@ -21,12 +21,8 @@ Skill de **capture** du DevBrain v3. Implémente `AI/design/brain-v3.md` §10 (l
 propagation) et §12. Exigence cardinale de floSa, formulée telle quelle : **quand on ajoute
 une base de données, tout ce qui doit lui répondre doit être mis à jour, sans rien oublier.**
 
-En v2, c'était impossible à garantir : « quelles sont les pages connexes ? » n'avait aucune
-réponse mécanique, le skill devait les deviner à partir des tags et de l'index. Sept étapes
-sur onze ne laissaient aucune trace vérifiable, et les omissions constatées tombaient toutes
-dedans (audit axe 3).
-
-La v3 change ça, parce que **le dossier porte le domaine**.
+C'est possible parce que **le dossier porte le domaine**. Toutes les commandes se lancent depuis
+la racine du vault.
 
 ---
 
@@ -42,7 +38,7 @@ Qdrant dans `Bases de données/Vectoriel/` détermine, sans rien deviner :
 | **P1** | Le hub du dossier — `Vectoriel/Vectoriel.md` | c'est le dossier d'accueil | **généré** (zone AUTO) + corps à relire |
 | **P2** | Les hubs parents — `Bases de données/Bases de données.md` | remontée de chemin | **généré** (zone AUTO) + corps à relire |
 | **P3** | Le comparatif du dossier — la **page** `role: comparatif`, et le `.base` qu'elle embarque | `ls "<dossier>"/'Comparatif - '*` — les deux fichiers portent le même nom | vue : **automatique** (le `.base` filtre par `categorie`) ; puce de « Ce qui départage » dans la **page** : **à écrire**. Si le comparatif est **créé**, il a un consommateur de plus : le hub `Comparatifs/Comparatifs.md` — zone AUTO **générée**, et son `## Voir aussi` **à écrire** |
-| **P4** | La notion du sujet | le `role: notion` du sujet (cf. *L'exception notion*) | **à écrire**, dans les deux sens |
+| **P4** | La notion du sujet | le `role: notion` du sujet, dans le même `ls` | **à écrire**, dans les deux sens |
 | **P5** | Les briques pairs — les autres `role: brique` du dossier | `ls <dossier>/*.md` | **à écrire**, réciprocité obligatoire |
 | **P6** | Les pitchs réinjectés chez les pairs | `alternatives:` / `complements:` des pairs | **à écrire**, pitch copié jamais retapé — vérifié par la règle dure `reinjection_du_resume` (R1·R22) |
 
@@ -66,16 +62,6 @@ uv run .claude/skills/enrichir-brain/ou.py "database/vecteur"
 uv run .claude/skills/enrichir-brain/ou.py "data/catalogue" --role notion   # le rôle de la page à insérer
 ```
 
-Ce que le script garantit, parce que l'ancien (un `role == "brique"` écrit en dur, lu dans
-l'index) ne le garantissait pas — mesuré : il rendait le dossier du domaine pour
-`stats/bayesien`, `math/information` et `math/theorie-apprentissage`, trois valeurs déjà
-promues, et ratait la promotion de `data/catalogue` :
-
-- **Mêmes règles que `check_arbo.py`.** Les rôles qui pèsent sur le seuil sont lus dans le manifeste : aujourd'hui **brique et notion** ; ni comparatif, ni hub, ni pattern, ni rule. Aucune liste n'est recopiée dans le script, et il refuse de répondre (code 5) si son calcul diverge de celui du kit.
-- **Population lue dans les fichiers**, pas dans `brain-index.json` : l'index n'est régénéré qu'à la clôture, une page écrite plus tôt dans la même session lui est invisible.
-- **La page à insérer compte**, avec son rôle (`--role`, défaut `brique`) : un comparatif inséré ne fait franchir aucun seuil, une notion oui.
-- **Il signale les effets de bord** : lever le plafond d'un domaine peut promouvoir une *autre* valeur (essayer `automation/autre`), et le hub d'un dossier promu ne peut pas reprendre le nom d'un fichier existant.
-
 Les sorties à connaître (le code de retour les distingue) :
 
 | Code | Sens | Que faire |
@@ -86,14 +72,9 @@ Les sorties à connaître (le code de retour les distingue) :
 | 4 | le seuil est franchi **sans `libelle:` déclaré** — la dérivation refuse d'inventer un nom | libellé à déclarer dans `brain.yml`, avec l'accord de floSa (même procédure) |
 | 5 | ce script et le kit ne calculent plus la même chose | ne pas se fier au script ; le signaler |
 
-Quand l'issue est **FRANCHIT LE SEUIL** : l'insertion fait passer un sous-domaine à 5 pages
-pesantes et **promeut** un dossier. Ce n'est plus une insertion, c'est une réorganisation : le
-dossier se crée, ses pages y descendent par `git mv`, il prend un hub à son nom (`<Libellé>.md`,
-nom unique dans le vault). Le libellé est déjà lu dans `brain.yml`,
-`axes.rangement.prefixes[<préfixe>].sous.<valeur>.libelle` — **il ne se cherche plus dans
-`SUB_LABEL`, qui n'existe plus**. **Le signaler à floSa avant de le faire.** Le plafond
-(`plafond_promotion`) est déjà appliqué par le script : un sous-domaine ne se promeut pas s'il
-ne laisse aucune page au niveau du domaine.
+Quand l'issue est **FRANCHIT LE SEUIL** (5e page d'un sous-domaine), ce n'est plus une insertion,
+c'est une réorganisation : **le signaler à floSa avant de le faire**. La marche à suivre, et ce que
+le script garantit : [`references/dossier-accueil.md`](references/dossier-accueil.md).
 
 ### Lister le rayon — une commande, une liste fermée
 
@@ -108,13 +89,6 @@ Ce que `ls` rend, ligne par ligne : le hub du dossier (`<Dossier>.md`), le ou le
 comparatifs — **deux fichiers de même nom**, `Comparatif - <thème>.md` et son `.base`
 (P3) —, et les autres `.md` : les pairs (P5). Il n'y a rien d'autre à chercher, et c'est
 tout l'intérêt de l'arbre : **plus rien à déduire des tags.**
-
-### L'exception notion — levée le 2026-09-05
-
-P4 était la seule ligne que `ls` ne rendait pas : les 297 notions vivaient sous
-`Wiki/Concepts/`, hors de l'arbre, et il fallait les chercher par l'index. **Le lot 4 les a
-toutes descendues** — une notion se range désormais par son domaine, comme une brique, et le
-`ls` du dossier la rend au même titre que ses pairs. Il n'y a plus d'exception.
 
 ---
 
@@ -146,8 +120,8 @@ ne l'est pas : proposer, et attendre.
 - `Documentation/general/taxonomie.md` — les **deux axes** de rangement : `categorie:` (le domaine, arbre D1→D14 ; le nombre de valeurs est en tête du fichier, ne pas le recopier) et `famille:` (la nature technique, 9 valeurs fermées, arbre F1→F9). Les deux se **dérivent** par arbre de décision, ils ne se choisissent pas à l'intuition. La section *Axe `role:`* y donne le vocabulaire des rôles. **C'est de la documentation, plus la source machine** : `brain.yml` déclare `vocabulaires.taxonomie.genere: true`, le validateur ne la relit pas. Une valeur ajoutée ici et pas dans `brain.yml` est refusée en dur ; une valeur ajoutée dans `brain.yml` et pas ici passe le validateur et laisse la documentation mentir (cf. *Procédure — nouvelle valeur de catégorie*).
 - `Documentation/general/tags.md` — vocabulaire de tags **fermé**. Piocher ici, ne jamais inventer.
 - `Documentation/general/themes.md` — vocabulaire `domaines:`.
-- `Templates/Service-Dev.md`, `Templates/Concept-Wiki.md` — gabarits stricts.
-- `AI/design/brain-v3.md` §5 à §9 — les gabarits de page par `role:`.
+- `Templates/Service-Dev.md` (brique), `Templates/Concept-Wiki.md` (notion), `Templates/Pattern.md`, `Templates/Rule.md` — gabarits stricts.
+- `AI/design/brain-v3.md` §5 à §9 — les gabarits de page par `role:` ; `CLAUDE-build.md` pour les champs du frontmatter.
 
 ## Conventions v3 non négociables
 
@@ -161,7 +135,7 @@ ne l'est pas : proposer, et attendre.
   3. jamais de prose à la place du pitch d'une cible listée en `alternatives:` — soit la prose devient le suffixe (clause 1), soit la cible sort du frontmatter (clause 2). C'est ce que R1·R22 refuse dès que la cible est dans le champ.
 
   Le pitch se **copie** depuis la cible, il ne se retape jamais.
-- **Liens nus, toujours** : `[[Qdrant]]`, jamais `[[Bases de données/Vectoriel/Qdrant|Qdrant]]`. Le pipe ne sert qu'à changer le texte affiché (`[[Qdrant|la base vectorielle]]`), jamais à porter un chemin — un chemin casse au premier `git mv`, et le lot 3 en a fait 682 sans toucher un lien. Contrepartie : **le nom de fichier d'une page nouvelle doit être unique dans le vault**, à la casse près (le système de fichiers de floSa est insensible à la casse). Vérifier avant de créer, y compris pour un hub à créer.
+- **Liens nus, toujours** : `[[Qdrant]]`, jamais `[[Bases de données/Vectoriel/Qdrant|Qdrant]]`. Le pipe ne sert qu'à changer le texte affiché (`[[Qdrant|la base vectorielle]]`), jamais à porter un chemin — un chemin casse au premier `git mv`. Contrepartie : **le nom de fichier d'une page nouvelle doit être unique dans le vault**, à la casse près (le système de fichiers de floSa est insensible à la casse). Vérifier avant de créer, y compris pour un hub à créer.
 - **Catégorie ou tag manquant → demander**, jamais inventer. Une valeur de catégorie se pose par la *Procédure — nouvelle valeur de catégorie* (trois fichiers de vocabulaire, dont `brain.yml`), un tag dans `Documentation/general/tags.md`. **Aucune valeur n'est créée sans l'accord de floSa.**
 - **Faits vérifiés sur le web, d'office (sans demander la permission)** : avant d'écrire une fiche, vérifier en ligne (WebSearch / WebFetch) les champs factuels — `licence_type`, `langage`, `maturite`, `hosted`, `scaling`, `url_docs` / `url_repo`, statut actuel (actif / déprécié / racheté). Ne jamais demander l'autorisation de vérifier : le faire directement. Info introuvable ou ambiguë → laisser le champ vide, ne pas inventer.
 - **Le corps d'une page ne s'écrit pas de mémoire — brique comme notion (d'office, sans demander)** : le modèle qui écrit peut avoir une connaissance périmée, et une page qui la recopie est fausse le jour où elle est écrite. Avant de rédiger le **contenu** (définition, fonctionnement, fonctionnalités, versions, limites, état de l'art), le chercher en ligne et écrire **depuis ce qu'on a lu**, pas depuis ce qu'on croit savoir :
@@ -174,16 +148,11 @@ ne l'est pas : proposer, et attendre.
 
 ## Règles d'usage — établies par les captures, écrites ici pour ne plus être redécouvertes
 
-Douze captures successives (OCR, stockage objet, embeddings, graphes, conteneurs, reverse
-proxies, identité, scanners, transformation, qualité, ingestion, messagerie, catalogue) ont
-chacune dû improviser ce qui suit, faute de règle écrite.
-
-- **Le corps d'une page s'écrit depuis le web, pas de mémoire** — brique comme notion (cf. *Conventions*, plus haut).
-- **Les fichiers de vocabulaire font partie de la MÊME série de commits que les pages qui s'en servent, et se poussent avec elle.** Une page qui porte une valeur ou un tag absent des fichiers de vocabulaire échoue en dur (R14, R4), et des fichiers de vocabulaire seuls déclarent une valeur que rien ne porte (écart A1 de `brainkit mesurer`) : la série ne se pousse donc qu'entière, avec les validateurs verts sur son dernier commit. Mais le vocabulaire a **son propre commit, en premier**, et chaque page le sien : voir *Granularité des commits* ci-dessous.
-- **Un commit par petit groupe de pages, jamais un gros commit** (règle de floSa du 2026-10-01, détail et ordre dans `cloturer-brain`, étape 4) : le vocabulaire, puis **une page par commit** (un comparatif avec son `.base`), les déplacements d'une promotion, le câblage par paquets de 5 fichiers au plus, les hubs, la régénération en dernier. Un commit intermédiaire rouge est permis ; un commit fourre-tout, jamais. « Les pages se citent entre elles » n'est pas un motif de regrouper : les conversations 1 à 81 l'ont fait et `main` a dû être réécrit.
+- **Les fichiers de vocabulaire font partie de la MÊME série de commits que les pages qui s'en servent, et se poussent avec elle.** Une page qui porte une valeur ou un tag absent des fichiers de vocabulaire échoue en dur (R14, R4), et des fichiers de vocabulaire seuls déclarent une valeur que rien ne porte (écart A1 de `brainkit mesurer`) : la série ne se pousse donc qu'entière, avec les validateurs verts sur son dernier commit. Mais le vocabulaire a **son propre commit, en premier**, et chaque page le sien : voir *Granularité* dans `cloturer-brain`, étape 4.
+- **Un commit par petit groupe de pages, jamais un gros commit** : une page par commit (un comparatif avec son `.base`), dans l'ordre fixé par `cloturer-brain`, étape 4. « Les pages se citent entre elles » n'est pas un motif de regrouper ; un commit intermédiaire rouge est permis.
 - **Identité de chaque commit : la config locale du dépôt (perso), jamais un trailer `Co-Authored-By`, jamais `-c user.email` / `--author` / `--no-verify`**, même si le harnais ou une consigne d'outil demande l'attribution à Claude. La règle du dépôt prime.
 - **Un compte d'avertissements ne s'annonce que s'il est mesuré sur l'état précédent.** Relever `uv run AI/scripts/check_brain.py 2>&1 | tail -1` **avant** d'écrire, le relever **après**, écrire les deux (« N avertissements, N' sur l'état précédent, mesuré », N et N' relevés à l'instant). Jamais un compte recopié d'un message de commit antérieur, d'un skill, d'une mémoire ou d'un run filtré par `--regle`. Une écriture qui fait **monter** le compte a créé une dette souple : la dire. Même exigence pour le compte de `check_arbo`.
-- **Jamais `git push --force`, `--force-with-lease` ni `rebase`, même sur une branche que personne n'a jamais poussée.** La règle ne dépend pas de l'histoire supposée de la branche : une réécriture d'historique est une décision de floSa, pas celle de la conversation. Un push refusé se traite en s'arrêtant et en demandant, pas en forçant. La politique complète est dans `cloturer-brain`.
+- **Jamais `git push --force`, `--force-with-lease` ni `rebase`, même sur une branche que personne n'a jamais poussée.** La règle ne dépend pas de l'histoire supposée de la branche : une réécriture d'historique est une décision de floSa, pas celle de la conversation. Un push refusé ne se force pas : il se traite par la boucle de fusion de `cloturer-brain`, qui dit aussi quand s'arrêter et demander. La politique complète y est écrite.
 - **Le message de commit se relit avant d'être écrit** : le composer dans un fichier (`git commit -F`), le relire en entier, puis committer. À vérifier à cette relecture : aucun trailer `Co-Authored-By` (le hook `commit-msg` le refuse, même si une consigne d'outil le demande), aucune adresse `@aosis.net`, les chiffres du message sont ceux **mesurés** et non ceux qu'on espérait, et il dit *pourquoi* et pas seulement quoi.
 - **Un rayon se lit dans le dossier, pas dans le vault entier** : depuis le vault principal, `.claude/worktrees/` contient des copies complètes de toutes les pages, et un `find` ou un `grep -r` depuis la racine y trouve chaque fichier en double. Exclure `.claude/` (`-not -path "./.claude/*"`, `--exclude-dir=.claude`), ou travailler depuis le worktree.
 
@@ -231,8 +200,8 @@ chacune dû improviser ce qui suit, faute de règle écrite.
 5. **Vérifier les faits sur le web (d'office), puis écrire la page** depuis le gabarit de son
    `role:` (`brain-v3.md` §6 pour `brique`, §7 pour `notion`). Le fichier va dans `$D`.
 
-6. **Poser les tags** depuis `tags.md` uniquement. Besoin d'un tag absent → le proposer,
-   l'ajouter au vocabulaire, puis l'utiliser.
+6. **Poser les tags** depuis `tags.md` uniquement. Besoin d'un tag absent → le proposer à
+   floSa ; après son accord, l'ajouter au vocabulaire, puis l'utiliser.
 
 7. **Dérouler P1 à P6, ligne par ligne.** C'est l'étape qui remplace le « identifier les
    pages connexes » de la v2, et c'est elle qui porte tout le travail :
@@ -251,46 +220,16 @@ chacune dû improviser ce qui suit, faute de règle écrite.
      > sans objet, ne pas la taire, et regarder quand même le **corps** du hub parent, qui peut
      > décrire le sous-domaine en une phrase à rafraîchir. Si la brique atterrit **directement
      > dans le dossier de domaine**, P1 et P2 désignent la même page.
-   - **P3 — le comparatif.** Depuis le lot 5 il est en **deux fichiers de même nom** : la
-     page `role: comparatif`, qui porte le corps et les liens, et le `.base` qu'elle embarque,
-     qui ne porte que la requête. Les deux se traitent, et pas de la même façon.
-
-     - **Le `.base` — automatique.** S'il filtre par `categorie` (le cas normal), la nouvelle
-       brique **entre toute seule** dans la vue : rien à faire, le vérifier suffit. S'il filtre
-       par liste de noms codée en dur ou par chemin, **elle n'entrera jamais** : le signaler
-       (`check_brain` le sort en `[WARN] R8d`). Ne jamais ajouter un nom à la main dans un
-       filtre par catégorie.
-     - **La page — à écrire.** Une brique entrée dans la vue sans puce dans `## Ce qui
-       départage` est une ligne du tableau que rien n'explique. Ajouter **une** puce
-       `- [[<Brique>]] — <ce qui la distingue des autres membres>` : pas son pitch, qui est
-       déjà dans la colonne du tableau, et **rien qui ne se lise pas dans sa fiche** (au lot 5,
-       les 45 puces du pilote sortent toutes de `## Pourquoi`, et 38 sur 45 de `## Pièges`).
-       Relire aussi la ligne « On tranche sur : … » : une brique qui ouvre un critère neuf
-       peut la périmer.
-     - **Le lien, lui, ne se touche pas.** Une fiche qui cite `[[Comparatif - <thème>]]` en
-       lien **nu** vise la page, jamais le `.base` — la page a le même stem. Repointer vers
-       `[[<thème>.base]]` serait une régression (lot 5, remontée 2).
-
-     Aucun comparatif dans le dossier et ≥ 2 briques de la catégorie → en proposer un, page
-     **et** `.base` (`check_brain` le réclame déjà en `[WARN] R8a`). **Un comparatif créé a un
-     consommateur que le dossier ne rend pas** — le seul de toute la table : le hub
-     `Comparatifs/Comparatifs.md`, qui réunit les 47 et n'est dans le rayon d'aucune
-     insertion, puisqu'il vit à la racine.
-
-     - **Le hub — généré.** Sa zone AUTO se remplit depuis `role: comparatif` : `cloturer-brain`
-       la régénère, rien à écrire à la main. Une liste tenue à la main mentirait dès ce
-       comparatif-ci.
-     - **Le lien retour — à écrire, et c'est lui qui compte.** La nouvelle page se clôt par :
-
-       ```markdown
-       ## Voir aussi
-
-       - [[Comparatifs]] — le hub qui réunit tous les comparatifs du brain, groupés par domaine.
-       ```
-
-       Sans lui, le hub cite le nouveau comparatif et le nouveau comparatif ne cite personne :
-       il reste un nœud rouge isolé dans la grappe de son domaine, exactement l'état que le
-       hub a corrigé le 2026-09-06. C'est le **lien retour** qui fait la galaxie, pas la liste.
+   - **P3 — le comparatif.** Deux fichiers de même nom, à traiter différemment.
+     - **Le `.base`** : s'il filtre par `categorie` (cas normal), la brique entre toute seule,
+       vérifier suffit. S'il filtre par noms ou par chemin, elle n'entrera jamais : le signaler
+       (`[WARN] R8d`), ne jamais ajouter un nom à la main dans un filtre par catégorie.
+     - **La page** : ajouter **une** puce dans `## Ce qui départage`,
+       `- [[<Brique>]] — <ce qui la distingue des autres membres>` : pas son pitch, et rien qui ne
+       se lise pas dans sa fiche. Relire la ligne « On tranche sur : … », qu'un critère neuf périme.
+     - **Pas de comparatif et ≥ 2 briques de la catégorie** : en proposer un, page **et** `.base`.
+       Le créer, ou toucher à un lien vers un comparatif : lire d'abord
+       [`references/comparatif.md`](references/comparatif.md).
    - **P4 — la notion.** La brique cite sa notion dans `## Voir aussi` (la section `## Liens` n'existe plus
      dans le gabarit brique) ; la notion cite la brique dans `## Approches voisines & alternatives`
      (le titre réel des pages ; la spec `brain-v3.md` §7 dit « Approches voisines », en retard sur elles). Les **deux** sens. Un seul est contrôlé : R15 (**dure**, plus un avertissement) exige de toute brique au moins un lien vers une notion ou un hub ; le sens notion → brique n'est vérifié par rien, il se tient à la main.
@@ -301,7 +240,7 @@ chacune dû improviser ce qui suit, faute de règle écrite.
      B cite A — `check_brain` R12 est dur là-dessus), **et** la section `### Alternatives` (sous
      `## Écosystème`) des deux pages (R11). Un pair écarté est un choix, pas un oubli : le dire.
    - **P6 — les pitchs.** Chaque puce ajoutée réinjecte le `pitch:` **courant** de sa cible,
-     copié depuis la cible (R1). Vérifier avec la règle `reinjection_du_resume` (*Vérifier la réinjection du pitch*, ci-dessous) avant de passer à l'étape 8.
+     copié depuis la cible (R1). Vérifier avec la règle `reinjection_du_resume` (`uv run AI/scripts/check_brain.py --regle reinjection_du_resume | grep "<X>"` ne rend rien ; détail dans `references/mode-mise-a-jour.md`) avant de passer à l'étape 8.
 
 8. **Contrôle final — énumérer ce qu'on a touché, et le confronter au dossier.** Étape
    obligatoire, et c'est elle qui rend la propagation vérifiable plutôt que promise :
@@ -320,7 +259,7 @@ chacune dû improviser ce qui suit, faute de règle écrite.
    | Fichier touché **hors du dossier** | légitime pour P2 (hubs parents), P4 (notion) et, si un comparatif a été **créé**, `Comparatifs/Comparatifs.md` (P3) ; **suspect** partout ailleurs — l'expliquer ou le défaire |
 
    Un écart se **signale**, il ne se tait pas. C'est la sortie attendue de ce skill, pas une
-   formalité : la v2 échouait précisément parce que cette confrontation n'existait pas.
+   formalité.
 
 9. **Clôturer** : invoquer le skill `cloturer-brain`. Il régénère les artefacts, fait passer
    `check_brain.py` **et** `check_arbo.py` au vert, vérifie la divergence avec `origin/main`,
@@ -373,27 +312,14 @@ attendre. Une notion neuve, en revanche, se crée normalement (ligne P4).
 
 ---
 
-## Anti-patterns
+## Erreurs déjà faites
 
-- **Écrire la page et s'arrêter là.** Le rayon n'est pas optionnel : une brique insérée sans P1→P6 dégrade la structure au lieu de l'enrichir, et c'est précisément ce que le lot 7 corrige.
-- **Sauter une ligne de P1→P6 en silence.** Une ligne sans objet se déclare sans objet.
-- **Deviner le dossier au lieu de le dériver.** `categorie:` → `arbo.py` → chemin. Un fichier posé à vue fait échouer `check_arbo.py`, et il le fait après coup.
-- **Sauter le contrôle de l'étape 8.** Confronter `git status` au `ls` du dossier est ce qui transforme une intention en fait vérifié.
-- Créer la page demandée mais oublier la notion (P4) ou la réciprocité des alternatives (P5).
-- **Rédiger le corps d'une page de mémoire**, sans recherche en ligne : le modèle peut être périmé, et une notion écrite de mémoire n'a ni source ni état de l'art.
-- Inventer une catégorie, un tag, une famille ou un score (le score n'existe plus).
-- Recopier un pitch divergent au lieu de réinjecter le `pitch:` de la cible.
-- **Modifier un champ d'une page existante sans dérouler la table des effets de bord** : c'est l'origine mesurée des pitchs périmés du vault (constat C1 de l'audit axe 2).
-- Substituer une prose comparative au pitch d'une cible listée en `alternatives:` (clause 3) — ou omettre le marqueur `voisin :` sur une puce dont la cible n'est pas dans `alternatives:`.
-- Clore une mise à jour sur un `[FAIL] reinjection_du_resume` restant, ou croire une vérification qui répond « 0 » sans avoir vu qu'elle **cherche quelque chose** : `[V1]` répondait « 0 ligne » sur un vault entier parce que son motif ne trouvait aucune section.
-- **Recopier de mémoire, dans un message ou une synthèse, un compte d'avertissements** : il n'est annoncé que s'il a été relevé sur l'état précédent *et* sur l'état final (cf. *Règles d'usage*).
-- **Créer une valeur de catégorie sans l'accord de floSa**, ou la poser dans `taxonomie.md` sans `brain.yml` (ou l'inverse) : la moitié de la procédure ne compte pas.
-- **`git push --force`, y compris sur une branche jamais poussée**, et `--no-verify`.
-- Éditer une zone `<!-- AUTO -->` de hub à la main : elle sera écrasée à la clôture.
-- Écrire un wikilink qualifié par chemin : il casse au prochain `git mv`, et les lots 4 à 6 en feront encore.
-- Réécrire une notion existante sans que floSa l'ait demandé.
+- **Écrire la page et s'arrêter là** : une brique insérée sans P1→P6 dégrade la structure au lieu de l'enrichir. Les oublis habituels : la notion (P4) et la réciprocité des alternatives (P5).
+- **Modifier un champ d'une page existante sans dérouler la table des effets de bord** : c'est l'origine mesurée des pitchs périmés.
+- Croire une vérification qui répond « 0 » sans avoir vu qu'elle **cherche quelque chose** : un motif faux ne trouve rien non plus. Ne jamais clore sur un `[FAIL] reinjection_du_resume` restant.
+- Inventer une catégorie, un tag, une famille ou un score (le score n'existe plus). Poser une valeur dans `taxonomie.md` sans `brain.yml`, ou l'inverse.
 - Dupliquer une entrée d'expérience datée sur les deux briques d'un incident inter-briques.
-- Oublier d'invoquer `cloturer-brain`, ou clore soi-même à sa place : la régénération, la validation, la vérification de divergence et le commit y sont écrits une seule fois.
+- Oublier d'invoquer `cloturer-brain`, ou clore soi-même à sa place. `--no-verify` et `--force` : jamais.
 
 ## Voir aussi
 
