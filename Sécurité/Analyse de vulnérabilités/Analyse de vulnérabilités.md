@@ -26,6 +26,7 @@ tags: [vulnerability-scanning, sbom, secret-scanning, sast, supply-chain]
 - La même comparaison à partir d'un SBOM rejouable, sur une base qu'on importe à la main → [[Grype]].
 - Un secret en dur à bloquer avant le commit ou à chercher dans l'historique d'un dépôt client → [[Gitleaks]].
 - Le code source, avec des règles qu'on écrit soi-même → [[Semgrep]].
+- Une application en marche à attaquer, avec preuve d'exploitation → [[Strix]], sur ses propres cibles seulement.
 - Le suivi de ce qui a été livré à plusieurs clients, avec alerte sur les nouvelles failles → [[Dependency-Track]].
 - Comparer, avec les candidats écartés et leurs raisons → [[Comparatif - Scanners de sécurité]].
 - Comprendre ce qu'un SBOM peut et ne peut pas dire → [[Supply chain logicielle et SBOM]].
