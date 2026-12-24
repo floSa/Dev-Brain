@@ -1,7 +1,7 @@
 # Carte des liens — DevBrain
 
 > Généré par `AI/scripts/build_links.py`. Ne pas éditer à la main.
-> 1276 pages actives.
+> 1281 pages actives.
 
 ## Par page
 
@@ -213,12 +213,12 @@
 ### Authelia  ·  brique
 - tags : `authentication`, `sso`, `identity-provider`, `self-hosted`, `reverse-proxy`
 - liens sortants : [[Authentification]], [[Authentik]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[Nginx]], [[OAuth2 et OpenID Connect]], [[Traefik]]
-- liens entrants : [[Authentification]], [[Authentik]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[Nginx]], [[OAuth2 et OpenID Connect]], [[OPA]], [[PyJWT]], [[Reverse proxy et TLS]], [[Sécurité]], [[Traefik]]
+- liens entrants : [[Authentification]], [[Authentik]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[Nginx]], [[OAuth2 et OpenID Connect]], [[OPA]], [[PyJWT]], [[Reverse proxy et TLS]], [[Segmentation réseau et confiance zéro]], [[Sécurité]], [[Traefik]]
 
 ### Authentik  ·  brique
 - tags : `authentication`, `sso`, `identity-provider`, `self-hosted`
 - liens sortants : [[Airflow]], [[Authelia]], [[Authentification]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Keycloak]], [[Langfuse]], [[LibreChat]], [[Nginx]], [[Node-RED]], [[OAuth2 et OpenID Connect]], [[Traefik]]
-- liens entrants : [[Airflow]], [[Authelia]], [[Authentification]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Droits d'accès dans un RAG]], [[Gestion des secrets]], [[Harbor]], [[Keycloak]], [[Langfuse]], [[LibreChat]], [[Nginx]], [[Node-RED]], [[OAuth2 et OpenID Connect]], [[OPA]], [[PyJWT]], [[RAG documentaire on-prem - clé en main ou assemblé]], [[Reverse proxy et TLS]], [[Sécurité]], [[Traefik]]
+- liens entrants : [[Airflow]], [[Authelia]], [[Authentification]], [[Caddy]], [[Comparatif - Fournisseurs d'identité]], [[Droits d'accès dans un RAG]], [[Gestion des secrets]], [[Harbor]], [[Keycloak]], [[Langfuse]], [[LibreChat]], [[Nginx]], [[Node-RED]], [[OAuth2 et OpenID Connect]], [[OPA]], [[PyJWT]], [[RAG documentaire on-prem - clé en main ou assemblé]], [[Reverse proxy et TLS]], [[Segmentation réseau et confiance zéro]], [[Sécurité]], [[Traefik]]
 
 ### AutoGen  ·  brique
 - tags : `llm`, `agents`, `tool-use`, `multi-agent`
@@ -292,8 +292,8 @@
 
 ### Browser Use  ·  brique
 - tags : `agents`, `web-scraping`, `mcp`
-- liens sortants : [[Agents]], [[Playwright]], [[Prompt injection]], [[PydanticAI]], [[Tool use patterns]], [[Web scraping]]
-- liens entrants : [[Agents]], [[Comparatif - Frameworks LLM]], [[Playwright]]
+- liens sortants : [[Agents]], [[Agents de navigation web]], [[Playwright]], [[Prompt injection]], [[PydanticAI]], [[Tool use patterns]], [[Web scraping]]
+- liens entrants : [[Agents]], [[Agents de navigation web]], [[Comparatif - Frameworks LLM]], [[Playwright]]
 
 ### Bruno  ·  brique
 - tags : `api-client`, `version-control`
@@ -828,7 +828,7 @@
 ### garak  ·  brique
 - tags : `ai-security`, `prompt-injection`, `jailbreak`, `llm-eval`, `red-teaming`
 - liens sortants : [[AI security]], [[Jailbreaking and defenses]], [[NeMo Guardrails]], [[Ollama]], [[Prompt injection]], [[Systèmes IA]], [[promptfoo]]
-- liens entrants : [[AI security]], [[Comparatif - Garde-fous pour LLM]], [[Jailbreaking and defenses]], [[NeMo Guardrails]], [[Prompt injection]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Sandboxing de code généré]], [[Systèmes IA]], [[promptfoo]]
+- liens entrants : [[AI security]], [[Comparatif - Garde-fous pour LLM]], [[Jailbreaking and defenses]], [[NeMo Guardrails]], [[Prompt injection]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Sandboxing de code généré]], [[Systèmes IA]], [[Test d'intrusion]], [[promptfoo]]
 
 ### gepa  ·  brique
 - tags : `prompt-optimization`, `llm`
@@ -957,8 +957,8 @@
 
 ### Headscale  ·  brique
 - tags : `vpn`, `networking`, `self-hosted`
-- liens sortants : [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[NetBird]], [[WireGuard]], [[frp]]
-- liens entrants : [[Accès distant]], [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[NetBird]], [[WireGuard]], [[frp]]
+- liens sortants : [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[NetBird]], [[Segmentation réseau et confiance zéro]], [[WireGuard]], [[frp]]
+- liens entrants : [[Accès distant]], [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[NetBird]], [[Segmentation réseau et confiance zéro]], [[WireGuard]], [[frp]]
 
 ### HeidiSQL  ·  brique
 - tags : `db-client`, `relational`
@@ -1143,7 +1143,7 @@
 ### Keycloak  ·  brique
 - tags : `authentication`, `sso`, `identity-provider`, `self-hosted`
 - liens sortants : [[Airflow]], [[Argo CD]], [[Authelia]], [[Authentification]], [[Authentik]], [[CVAT]], [[Comparatif - Fournisseurs d'identité]], [[DataHub]], [[Forgejo]], [[GitLab CE]], [[Grafana]], [[Harbor]], [[Kubernetes]], [[Langfuse]], [[LibreChat]], [[OAuth2 et OpenID Connect]], [[OpenMetadata]]
-- liens entrants : [[Airflow]], [[Argo CD]], [[Authelia]], [[Authentification]], [[Authentik]], [[CVAT]], [[Comparatif - Fournisseurs d'identité]], [[DataHub]], [[Droits d'accès dans un RAG]], [[Forgejo]], [[Gestion des secrets]], [[GitLab CE]], [[Grafana]], [[Harbor]], [[Kubeflow]], [[Kubernetes]], [[Langfuse]], [[LibreChat]], [[OAuth2 et OpenID Connect]], [[OPA]], [[OpenMetadata]], [[PyJWT]], [[RAG documentaire on-prem - clé en main ou assemblé]], [[Sécurité]]
+- liens entrants : [[Airflow]], [[Argo CD]], [[Authelia]], [[Authentification]], [[Authentik]], [[CVAT]], [[Comparatif - Fournisseurs d'identité]], [[DataHub]], [[Droits d'accès dans un RAG]], [[Forgejo]], [[Gestion des secrets]], [[GitLab CE]], [[Grafana]], [[Harbor]], [[Kubeflow]], [[Kubernetes]], [[Langfuse]], [[LibreChat]], [[OAuth2 et OpenID Connect]], [[OPA]], [[OpenMetadata]], [[PyJWT]], [[RAG documentaire on-prem - clé en main ou assemblé]], [[Segmentation réseau et confiance zéro]], [[Sécurité]]
 
 ### Kibana  ·  brique
 - tags : `observability`, `logging`, `dashboard`
@@ -1587,8 +1587,8 @@
 
 ### NetBird  ·  brique
 - tags : `vpn`, `networking`, `self-hosted`, `sso`
-- liens sortants : [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[Headscale]], [[WireGuard]], [[frp]]
-- liens entrants : [[Accès distant]], [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[Headscale]], [[WireGuard]], [[frp]]
+- liens sortants : [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[Headscale]], [[Segmentation réseau et confiance zéro]], [[WireGuard]], [[frp]]
+- liens entrants : [[Accès distant]], [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[Headscale]], [[Segmentation réseau et confiance zéro]], [[WireGuard]], [[frp]]
 
 ### Netdata  ·  brique
 - tags : `observability`, `metrics`, `alerting`, `dashboard`, `self-hosted`
@@ -1632,8 +1632,8 @@
 
 ### Obscura  ·  brique
 - tags : `web-scraping`, `agents`, `mcp`
-- liens sortants : [[Comparatif - Scraping]], [[Playwright]], [[Scraping]], [[Web scraping]]
-- liens entrants : [[Comparatif - Scraping]], [[Playwright]], [[Scraping]]
+- liens sortants : [[Agents de navigation web]], [[Comparatif - Scraping]], [[Playwright]], [[Scraping]], [[Web scraping]]
+- liens entrants : [[Agents de navigation web]], [[Comparatif - Scraping]], [[Playwright]], [[Scraping]]
 
 ### Obsidian  ·  brique
 - tags : `note-taking`, `knowledge-graph`
@@ -1947,8 +1947,8 @@
 
 ### Playwright  ·  brique
 - tags : `web-scraping`
-- liens sortants : [[Browser Use]], [[Comparatif - Scraping]], [[Crawlee]], [[Obscura]], [[Scrapling]], [[Scrapy]], [[Web scraping]], [[cloudscraper]], [[curl_cffi]], [[selectolax]]
-- liens entrants : [[Agents]], [[Browser Use]], [[Comparatif - Scraping]], [[Crawlee]], [[Obscura]], [[Pattern - Pipeline scraping → matching → optimisation]], [[Scraping]], [[Scrapling]], [[Scrapy]], [[Web scraping]], [[changedetection.io]], [[cloudscraper]], [[curl_cffi]], [[selectolax]]
+- liens sortants : [[Agents de navigation web]], [[Browser Use]], [[Comparatif - Scraping]], [[Crawlee]], [[Obscura]], [[Scrapling]], [[Scrapy]], [[Web scraping]], [[cloudscraper]], [[curl_cffi]], [[selectolax]]
+- liens entrants : [[Agents]], [[Agents de navigation web]], [[Browser Use]], [[Comparatif - Scraping]], [[Crawlee]], [[Obscura]], [[Pattern - Pipeline scraping → matching → optimisation]], [[Scraping]], [[Scrapling]], [[Scrapy]], [[Web scraping]], [[changedetection.io]], [[cloudscraper]], [[curl_cffi]], [[selectolax]]
 
 ### plotly  ·  brique
 - tags : `dataviz`, `interactive-viz`
@@ -2398,7 +2398,7 @@
 ### Semgrep  ·  brique
 - tags : `sast`, `supply-chain`, `ci-cd`
 - liens sortants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[GitHub Actions]], [[Ruff]], [[Strix]], [[Supply chain logicielle et SBOM]], [[pre-commit]]
-- liens entrants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[GitHub Actions]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[Ruff]], [[Strix]], [[Supply chain logicielle et SBOM]], [[Sécurité]], [[pre-commit]]
+- liens entrants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[GitHub Actions]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[Ruff]], [[Strix]], [[Supply chain logicielle et SBOM]], [[Sécurité]], [[Test d'intrusion]], [[pre-commit]]
 
 ### sentence-transformers  ·  brique
 - tags : `embeddings`, `semantic-search`, `retrieval`, `reranking`, `nlp`
@@ -2492,8 +2492,8 @@
 
 ### Sniffnet  ·  brique
 - tags : `networking`, `traffic-analysis`
-- liens sortants : [[Beszel]], [[Docker]], [[Réseau]], [[Web-Check]], [[Wireshark]]
-- liens entrants : [[Beszel]], [[Réseau]], [[Web-Check]], [[Wireshark]], [[croc]]
+- liens sortants : [[Analyse du trafic réseau]], [[Beszel]], [[Docker]], [[Réseau]], [[Web-Check]], [[Wireshark]]
+- liens entrants : [[Analyse du trafic réseau]], [[Beszel]], [[Détection d'intrusion]], [[Réseau]], [[Web-Check]], [[Wireshark]], [[croc]]
 
 ### Snowflake  ·  brique
 - tags : `ml-platform`, `olap`, `columnar`, `distributed`, `data-governance`, `llm`
@@ -2582,8 +2582,8 @@
 
 ### Strix  ·  brique
 - tags : `sast`, `agents`, `multi-agent`
-- liens sortants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[Semgrep]]
-- liens entrants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[Semgrep]]
+- liens sortants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[Semgrep]], [[Test d'intrusion]]
+- liens entrants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[Semgrep]], [[Test d'intrusion]]
 
 ### STUMPY  ·  brique
 - tags : `anomaly-detection`, `timeseries`
@@ -2743,7 +2743,7 @@
 ### Trivy  ·  brique
 - tags : `vulnerability-scanning`, `sbom`, `secret-scanning`, `supply-chain`, `container`, `ci-cd`
 - liens sortants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[Dependency-Track]], [[Docker]], [[GitHub Actions]], [[Gitleaks]], [[Grype]], [[Harbor]], [[Kubernetes]], [[Podman]], [[Supply chain logicielle et SBOM]], [[Zot]]
-- liens entrants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[Dependency-Track]], [[Docker]], [[GitHub Actions]], [[Gitleaks]], [[Grype]], [[Harbor]], [[Kubernetes]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[Podman]], [[Rule - Image Docker minimale]], [[Supply chain logicielle et SBOM]], [[Sécurité]], [[Zot]]
+- liens entrants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[Dependency-Track]], [[Docker]], [[GitHub Actions]], [[Gitleaks]], [[Grype]], [[Harbor]], [[Kubernetes]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[Podman]], [[Rule - Image Docker minimale]], [[Supply chain logicielle et SBOM]], [[Sécurité]], [[Test d'intrusion]], [[Zot]]
 
 ### TRL  ·  brique
 - tags : `fine-tuning`, `alignment`, `reinforcement-learning`, `transformers`, `llm`
@@ -2868,7 +2868,7 @@
 ### Web-Check  ·  brique
 - tags : `recon`, `networking`, `osint`, `self-hosted`
 - liens sortants : [[Beszel]], [[Docker]], [[Sniffnet]], [[Sécurité]], [[osint4all]]
-- liens entrants : [[Réseau]], [[Sniffnet]], [[Sécurité]], [[osint4all]]
+- liens entrants : [[Réseau]], [[Sniffnet]], [[Sécurité]], [[Test d'intrusion]], [[osint4all]]
 
 ### Weights & Biases  ·  brique
 - tags : `experiment-tracking`, `model-registry`
@@ -2892,8 +2892,8 @@
 
 ### Wireshark  ·  brique
 - tags : `networking`, `traffic-analysis`
-- liens sortants : [[Réseau]], [[Sniffnet]]
-- liens entrants : [[Réseau]], [[Sniffnet]]
+- liens sortants : [[Analyse du trafic réseau]], [[Réseau]], [[Sniffnet]]
+- liens entrants : [[Analyse du trafic réseau]], [[Détection d'intrusion]], [[Réseau]], [[Sniffnet]]
 
 ### Woodpecker CI  ·  brique
 - tags : `ci-cd`, `self-hosted`, `container`
@@ -2952,8 +2952,8 @@
 
 ### Comparatif - Accès distant  ·  comparatif
 - tags : `vpn`
-- liens sortants : [[Comparatif - Accès distant.base]], [[Comparatifs]], [[Headscale]], [[NetBird]], [[WireGuard]]
-- liens entrants : [[Accès distant]], [[Comparatifs]], [[Headscale]], [[NetBird]], [[Réseau]], [[WireGuard]], [[frp]]
+- liens sortants : [[Comparatif - Accès distant.base]], [[Comparatifs]], [[Headscale]], [[NetBird]], [[Segmentation réseau et confiance zéro]], [[WireGuard]]
+- liens entrants : [[Accès distant]], [[Comparatifs]], [[Headscale]], [[NetBird]], [[Réseau]], [[Segmentation réseau et confiance zéro]], [[WireGuard]], [[frp]]
 
 ### Comparatif - Apps data & démos ML  ·  comparatif
 - tags : `data-app`, `dashboard`, `ml-demo`, `web-framework`
@@ -3103,7 +3103,7 @@
 ### Comparatif - Fournisseurs d'identité  ·  comparatif
 - tags : `identity-provider`
 - liens sortants : [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatif - Fournisseurs d'identité.base]], [[Comparatifs]], [[Keycloak]], [[OAuth2 et OpenID Connect]], [[OPA]]
-- liens entrants : [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatifs]], [[Keycloak]], [[OAuth2 et OpenID Connect]], [[PyJWT]], [[Sécurité]]
+- liens entrants : [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatifs]], [[Keycloak]], [[OAuth2 et OpenID Connect]], [[PyJWT]], [[Segmentation réseau et confiance zéro]], [[Sécurité]]
 
 ### Comparatif - Frameworks CLI  ·  comparatif
 - tags : `cli`, `terminal-ui`
@@ -3282,13 +3282,13 @@
 
 ### Comparatif - Scanners de sécurité  ·  comparatif
 - tags : `vulnerability-scanning`
-- liens sortants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité.base]], [[Comparatifs]], [[Dependency-Track]], [[Gitleaks]], [[Grype]], [[Ruff]], [[Semgrep]], [[Strix]], [[Supply chain logicielle et SBOM]], [[Trivy]]
-- liens entrants : [[Analyse de vulnérabilités]], [[Comparatifs]], [[Dependency-Track]], [[Gitleaks]], [[Grype]], [[Semgrep]], [[Strix]], [[Sécurité]], [[Trivy]]
+- liens sortants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité.base]], [[Comparatifs]], [[Dependency-Track]], [[Gitleaks]], [[Grype]], [[Ruff]], [[Semgrep]], [[Strix]], [[Supply chain logicielle et SBOM]], [[Test d'intrusion]], [[Trivy]]
+- liens entrants : [[Analyse de vulnérabilités]], [[Comparatifs]], [[Dependency-Track]], [[Gitleaks]], [[Grype]], [[Semgrep]], [[Strix]], [[Sécurité]], [[Test d'intrusion]], [[Trivy]]
 
 ### Comparatif - Scraping  ·  comparatif
 - tags : `web-scraping`, `document-parsing`, `low-code`
-- liens sortants : [[Comparatif - Scraping.base]], [[Comparatifs]], [[Crawlee]], [[Firecrawl]], [[Maxun]], [[Obscura]], [[Playwright]], [[Scrapling]], [[Scrapy]], [[changedetection.io]], [[cloudscraper]], [[curl_cffi]], [[minim]], [[selectolax]]
-- liens entrants : [[Comparatifs]], [[Crawlee]], [[Firecrawl]], [[Maxun]], [[Obscura]], [[Page to Markdown]], [[Pattern - Pipeline scraping → matching → optimisation]], [[Playwright]], [[Scraping]], [[Scrapling]], [[Scrapy]], [[Web scraping]], [[changedetection.io]], [[cloudscraper]], [[curl_cffi]], [[minim]], [[selectolax]]
+- liens sortants : [[Agents de navigation web]], [[Comparatif - Scraping.base]], [[Comparatifs]], [[Crawlee]], [[Firecrawl]], [[Maxun]], [[Obscura]], [[Playwright]], [[Scrapling]], [[Scrapy]], [[changedetection.io]], [[cloudscraper]], [[curl_cffi]], [[minim]], [[selectolax]]
+- liens entrants : [[Agents de navigation web]], [[Comparatifs]], [[Crawlee]], [[Firecrawl]], [[Maxun]], [[Obscura]], [[Page to Markdown]], [[Pattern - Pipeline scraping → matching → optimisation]], [[Playwright]], [[Scraping]], [[Scrapling]], [[Scrapy]], [[Web scraping]], [[changedetection.io]], [[cloudscraper]], [[curl_cffi]], [[minim]], [[selectolax]]
 
 ### Comparatif - Serving de modèles  ·  comparatif
 - tags : `model-serving`, `inference`, `kubernetes`
@@ -3352,7 +3352,7 @@
 
 ### Accès distant  ·  hub
 - tags : `vpn`, `networking`
-- liens sortants : [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[Headscale]], [[NetBird]], [[WireGuard]], [[frp]]
+- liens sortants : [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[Headscale]], [[NetBird]], [[Segmentation réseau et confiance zéro]], [[WireGuard]], [[frp]]
 - liens entrants : [[Réseau]]
 
 ### Administration  ·  hub
@@ -3362,7 +3362,7 @@
 
 ### Agents  ·  hub
 - tags : `agents`, `multi-agent`, `tool-use`, `agent-memory`, `llm`
-- liens sortants : [[Agent evaluation]], [[Agent memory]], [[Agent patterns]], [[Agent skills]], [[Agents de code]], [[Agno]], [[Architecture deep agent]], [[Assistants]], [[AutoGen]], [[Boucle d'amélioration d'un agent]], [[Browser Use]], [[Checkpointing et reprise]], [[Claude Agent SDK]], [[Code Mode]], [[Comparatif - Frameworks LLM]], [[CrewAI]], [[Deep Agents]], [[Deep research]], [[Harnais d'agent]], [[Human-in-the-loop]], [[LangGraph]], [[Multi-agent systems]], [[OpenAI Agents SDK]], [[Playwright]], [[PraisonAI]], [[Preuve formelle et assistant de preuve]], [[PydanticAI]], [[Reliability patterns]], [[Semantic Kernel]], [[Sous-agents et isolation du contexte]], [[Tool use patterns]], [[a2a-protocol]], [[agent-loops]], [[mcp-protocol]], [[open_deep_research]], [[smolagents]], [[tool-use]]
+- liens sortants : [[Agent evaluation]], [[Agent memory]], [[Agent patterns]], [[Agent skills]], [[Agents de code]], [[Agents de navigation web]], [[Agno]], [[Architecture deep agent]], [[Assistants]], [[AutoGen]], [[Boucle d'amélioration d'un agent]], [[Browser Use]], [[Checkpointing et reprise]], [[Claude Agent SDK]], [[Code Mode]], [[Comparatif - Frameworks LLM]], [[CrewAI]], [[Deep Agents]], [[Deep research]], [[Harnais d'agent]], [[Human-in-the-loop]], [[LangGraph]], [[Multi-agent systems]], [[OpenAI Agents SDK]], [[Playwright]], [[PraisonAI]], [[Preuve formelle et assistant de preuve]], [[PydanticAI]], [[Reliability patterns]], [[Semantic Kernel]], [[Sous-agents et isolation du contexte]], [[Tool use patterns]], [[a2a-protocol]], [[agent-loops]], [[mcp-protocol]], [[open_deep_research]], [[smolagents]], [[tool-use]]
 - liens entrants : [[AI Engineering]], [[Agents de code]], [[Agno]], [[Apprentissage par renforcement]], [[Assistants]], [[AutoGen]], [[Browser Use]], [[Claude Agent SDK]], [[CrewAI]], [[Deep Agents]], [[LLM & IA générative]], [[LangGraph]], [[OpenAI Agents SDK]], [[PraisonAI]], [[PydanticAI]], [[Semantic Kernel]], [[Sortie typée]], [[open_deep_research]], [[smolagents]]
 
 ### Agents de code  ·  hub
@@ -3382,7 +3382,7 @@
 
 ### Analyse de vulnérabilités  ·  hub
 - tags : `vulnerability-scanning`, `sbom`, `secret-scanning`, `sast`, `supply-chain`
-- liens sortants : [[Comparatif - Scanners de sécurité]], [[Dependency-Track]], [[Gestion des secrets]], [[Gitleaks]], [[Grype]], [[Semgrep]], [[Strix]], [[Supply chain logicielle et SBOM]], [[Trivy]]
+- liens sortants : [[Comparatif - Scanners de sécurité]], [[Dependency-Track]], [[Gestion des secrets]], [[Gitleaks]], [[Grype]], [[Semgrep]], [[Strix]], [[Supply chain logicielle et SBOM]], [[Test d'intrusion]], [[Trivy]]
 - liens entrants : [[Comparatif - Scanners de sécurité]], [[Dependency-Track]], [[Gitleaks]], [[Grype]], [[Semgrep]], [[Strix]], [[Sécurité]], [[Trivy]]
 
 ### Analyse factorielle  ·  hub
@@ -3498,7 +3498,7 @@
 ### Détection d'anomalies  ·  hub
 - tags : `anomaly-detection`
 - liens sortants : [[Anomalie acoustique]], [[Anomalie visuelle par banque de mémoire]], [[Anomalie visuelle par reconstruction, distillation et flux]], [[Anomalie visuelle zero-shot et few-shot]], [[Anomalies multivariées par apprentissage profond]], [[AnomalyCLIP]], [[Cause racine d'une anomalie]], [[Comparatif - Détection d'anomalies]], [[Comparatif - Détection d'anomalies en séries temporelles]], [[Comparatif - Détection d'anomalies visuelles]], [[Contrôle statistique de procédé (SPC)]], [[Data drift]], [[DeepOD]], [[Dinomaly]], [[Distance de Mahalanobis]], [[Détection d'anomalies en ligne]], [[Détection d'anomalies visuelle]], [[Détection d'outliers multivariée]], [[Détection d'outliers univariée]], [[Détection de ruptures]], [[Détection hors distribution (OOD)]], [[Expliquer une anomalie (contribution des capteurs)]], [[Foundation models et anomalies de séries]], [[Isolation Forest]], [[Jeux de données PHM]], [[Jeux de données d'anomalies]], [[Kats]], [[Local Outlier Factor]], [[Maintenance prédictive et RUL]], [[Merlion]], [[Non supervisé]], [[One-Class SVM]], [[Orion]], [[Pattern - Détection d'anomalies en deux étages]], [[Pattern - Inspection visuelle en ligne de production]], [[PyOD]], [[Rule - Entraîner sur du normal vérifié]], [[Rule - Évaluer une anomalie par événement, pas par point]], [[STUMPY]], [[Score et seuil d'alerte]], [[TSB-AD]], [[Time series anomaly detection]], [[Types d'anomalies et régimes de supervision]], [[T² et SPE]], [[aeon]], [[anomalib]], [[patchcore-inspection]], [[ruptures]], [[time-series-anomaly-detector]], [[Évaluer une détection d'anomalies]]
-- liens entrants : [[Anomalie acoustique]], [[Apprentissage non supervisé]], [[Comparatif - Détection d'anomalies]], [[Comparatif - Détection d'anomalies en séries temporelles]], [[Comparatif - Détection d'anomalies visuelles]], [[DeepOD]], [[Distance de Mahalanobis]], [[Jeux de données d'anomalies]], [[Machine Learning]], [[Maintenance prédictive]], [[Non supervisé]], [[Pattern - Pipeline de maintenance prédictive on-prem]], [[Séries temporelles]], [[TSB-AD]], [[aeon]], [[ruptures]]
+- liens entrants : [[Analyse du trafic réseau]], [[Anomalie acoustique]], [[Apprentissage non supervisé]], [[Comparatif - Détection d'anomalies]], [[Comparatif - Détection d'anomalies en séries temporelles]], [[Comparatif - Détection d'anomalies visuelles]], [[DeepOD]], [[Distance de Mahalanobis]], [[Détection d'intrusion]], [[Jeux de données d'anomalies]], [[Machine Learning]], [[Maintenance prédictive]], [[Non supervisé]], [[Pattern - Pipeline de maintenance prédictive on-prem]], [[Séries temporelles]], [[TSB-AD]], [[aeon]], [[ruptures]]
 
 ### Embeddings & encodeurs  ·  hub
 - tags : `embeddings`, `semantic-search`, `retrieval`, `model-serving`, `inference`
@@ -3727,8 +3727,8 @@
 
 ### Réseau  ·  hub
 - tags : `networking`, `traffic-analysis`, `file-transfer`
-- liens sortants : [[Accès distant]], [[Accès distant derrière un NAT]], [[Comparatif - Accès distant]], [[Sniffnet]], [[Stockage]], [[Web-Check]], [[Wireshark]], [[croc]]
-- liens entrants : [[Infrastructure & Ops]], [[Sniffnet]], [[Wireshark]], [[croc]]
+- liens sortants : [[Accès distant]], [[Accès distant derrière un NAT]], [[Analyse du trafic réseau]], [[Comparatif - Accès distant]], [[Détection d'intrusion]], [[Segmentation réseau et confiance zéro]], [[Sniffnet]], [[Stockage]], [[Web-Check]], [[Wireshark]], [[croc]]
+- liens entrants : [[Infrastructure & Ops]], [[Sniffnet]], [[Sécurité]], [[Wireshark]], [[croc]]
 
 ### Scraping  ·  hub
 - tags : `web-scraping`, `data-pipeline`
@@ -3777,7 +3777,7 @@
 
 ### Sécurité  ·  hub
 - tags : `authentication`, `sso`, `identity-provider`, `secrets-management`, `vulnerability-scanning`, `sbom`, `secret-scanning`, `sast`, `supply-chain`, `recon`, `osint`, `cryptography`, `ai-security`, `prompt-injection`, `jailbreak`, `guardrails`
-- liens sortants : [[AI security]], [[Analyse de vulnérabilités]], [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[Comparatif - Scanners de sécurité]], [[Dependency-Track]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Gestion des secrets]], [[Gitleaks]], [[Grype]], [[Guardrails]], [[Honeytokens]], [[Isolation par politique déclarative]], [[Jailbreaking and defenses]], [[Keycloak]], [[LLM & IA générative]], [[OAuth2 et OpenID Connect]], [[OpenBao]], [[OpenShell]], [[Prompt injection]], [[PyJWT]], [[Reliability patterns]], [[SOPS]], [[Sandboxing de code généré]], [[Semgrep]], [[Supply chain logicielle et SBOM]], [[Systèmes IA]], [[Trivy]], [[Web-Check]], [[osint4all]], [[sandbox-runtime]]
+- liens sortants : [[AI security]], [[Analyse de vulnérabilités]], [[Authelia]], [[Authentification]], [[Authentik]], [[Comparatif - Fournisseurs d'identité]], [[Comparatif - Scanners de sécurité]], [[Dependency-Track]], [[Détection d'intrusion]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Gestion des secrets]], [[Gitleaks]], [[Grype]], [[Guardrails]], [[Honeytokens]], [[Isolation par politique déclarative]], [[Jailbreaking and defenses]], [[Keycloak]], [[LLM & IA générative]], [[OAuth2 et OpenID Connect]], [[OpenBao]], [[OpenShell]], [[Prompt injection]], [[PyJWT]], [[Reliability patterns]], [[Réseau]], [[SOPS]], [[Sandboxing de code généré]], [[Segmentation réseau et confiance zéro]], [[Semgrep]], [[Supply chain logicielle et SBOM]], [[Systèmes IA]], [[Test d'intrusion]], [[Trivy]], [[Web-Check]], [[osint4all]], [[sandbox-runtime]]
 - liens entrants : [[AI Engineering]], [[Infrastructure & Ops]], [[LLM & IA générative]], [[MLOps]], [[OpenBao]], [[SOPS]], [[Systèmes IA]], [[Web-Check]], [[osint4all]]
 
 ### Séries temporelles  ·  hub
@@ -3863,7 +3863,7 @@
 ### Accès distant derrière un NAT  ·  notion
 - tags : `vpn`, `networking`, `self-hosted`
 - liens sortants : [[Headscale]], [[NetBird]], [[Reverse proxy et TLS]], [[WireGuard]]
-- liens entrants : [[Accès distant]], [[Headscale]], [[NetBird]], [[Réseau]], [[WireGuard]], [[frp]]
+- liens entrants : [[Accès distant]], [[Headscale]], [[NetBird]], [[Réseau]], [[Segmentation réseau et confiance zéro]], [[WireGuard]], [[frp]]
 
 ### Active learning  ·  notion
 - tags : `annotation`, `human-in-the-loop`, `supervised`
@@ -3903,7 +3903,7 @@
 ### Agent evaluation  ·  notion
 - tags : `agents`, `llm-eval`, `llm`
 - liens sortants : [[Agent patterns]], [[Boucle d'amélioration d'un agent]], [[DeepEval]], [[Harnais d'agent]], [[LLM benchmarks]], [[LLM eval metrics]], [[LLM observability]], [[LLM-as-judge]], [[LangSmith]], [[Langfuse]], [[Multi-agent systems]], [[Phoenix Arize]], [[RAG agentique]], [[RAG eval]], [[Ragas]], [[Reliability patterns]], [[TruLens]], [[agent-loops]]
-- liens entrants : [[Agent patterns]], [[Agent skills]], [[Agents]], [[Boucle d'amélioration d'un agent]], [[Boucle de Ralph]], [[Cycle de vie d'un projet assisté par agent]], [[Deep research]], [[Harnais d'agent]], [[Human-in-the-loop]], [[LLM-as-judge]], [[Mesurer un projet - DORA, coût des agents et temps passé]], [[Multi-agent systems]], [[RAG agentique]], [[Reliability patterns]], [[Revue, tests et définition de terminé avec un agent]], [[Sandboxing de code généré]], [[Sous-agents et isolation du contexte]], [[Sycophancy]], [[a2a-protocol]], [[ccusage]], [[open_deep_research]], [[Évaluation]]
+- liens entrants : [[Agent patterns]], [[Agent skills]], [[Agents]], [[Agents de navigation web]], [[Boucle d'amélioration d'un agent]], [[Boucle de Ralph]], [[Cycle de vie d'un projet assisté par agent]], [[Deep research]], [[Harnais d'agent]], [[Human-in-the-loop]], [[LLM-as-judge]], [[Mesurer un projet - DORA, coût des agents et temps passé]], [[Multi-agent systems]], [[RAG agentique]], [[Reliability patterns]], [[Revue, tests et définition de terminé avec un agent]], [[Sandboxing de code généré]], [[Sous-agents et isolation du contexte]], [[Sycophancy]], [[a2a-protocol]], [[ccusage]], [[open_deep_research]], [[Évaluation]]
 
 ### Agent memory  ·  notion
 - tags : `agents`, `llm`, `retrieval`
@@ -3924,6 +3924,11 @@
 - tags : `agents`, `llm`, `tool-use`
 - liens sortants : [[Agent memory]], [[Agent patterns]], [[Boucle d'amélioration d'un agent]], [[Context engineering]], [[Harnais d'agent]], [[Human-in-the-loop]], [[LLM observability]], [[LangChain]], [[LangGraph]], [[Multi-agent systems]], [[PydanticAI]], [[Tool use patterns]], [[mcp-protocol]], [[tool-use]]
 - liens entrants : [[Agent evaluation]], [[Agent memory]], [[Agent patterns]], [[Agents]], [[Agno]], [[Architecture deep agent]], [[AutoGen]], [[Boucle d'amélioration d'un agent]], [[Checkpointing et reprise]], [[CrewAI]], [[Harnais d'agent]], [[Hermes Agent]], [[Human-in-the-loop]], [[LLM observability]], [[LM Studio Bionic]], [[LangGraph]], [[Letta]], [[Maka]], [[Multi-agent systems]], [[OpenAI Agents SDK]], [[OpenClaw]], [[OpenHands]], [[Pattern - Agent sur LLM auto-hébergé]], [[PraisonAI]], [[Reliability patterns]], [[Sandboxing de code généré]], [[Tool use patterns]], [[a2a-protocol]], [[mcp-protocol]], [[pi]], [[smolagents]], [[swarm-forge]], [[t3code]], [[tool-use]]
+
+### Agents de navigation web  ·  notion
+- tags : `agents`, `tool-use`, `web-scraping`, `prompt-injection`
+- liens sortants : [[Agent evaluation]], [[Browser Use]], [[Comparatif - Scraping]], [[Excessive agency et lethal trifecta]], [[Human-in-the-loop]], [[Obscura]], [[Playwright]], [[Prompt injection]], [[Tool use patterns]], [[Web scraping]]
+- liens entrants : [[Agents]], [[Browser Use]], [[Comparatif - Scraping]], [[Obscura]], [[Playwright]]
 
 ### AI security  ·  notion
 - tags : `ai-security`, `safety`, `llm`
@@ -3949,6 +3954,11 @@
 - tags : `supervised`, `classification`, `bayesian`, `linear-model`
 - liens sortants : [[Classification]], [[Compromis biais-variance]], [[Gaussian Mixture Models (GMM)]], [[Gradient Boosting (GBDT)]], [[MANOVA et tests multivariés]], [[Mise à l'échelle]], [[Naive Bayes]], [[PCA]], [[Réduction de dimension]], [[Régression logistique]], [[Scikit-Learn]], [[Types de données et choix de modèle]], [[Validation croisée]]
 - liens entrants : [[Apprentissage supervisé]], [[Classification]], [[MANOVA et tests multivariés]], [[Machine Learning]], [[Régression]], [[Socle]], [[Types de données et choix de modèle]]
+
+### Analyse du trafic réseau  ·  notion
+- tags : `networking`, `traffic-analysis`, `tls`
+- liens sortants : [[Détection d'anomalies]], [[Détection d'intrusion]], [[Métriques, logs et traces]], [[Segmentation réseau et confiance zéro]], [[Sniffnet]], [[Wireshark]]
+- liens entrants : [[Détection d'intrusion]], [[Réseau]], [[Segmentation réseau et confiance zéro]], [[Sniffnet]], [[Wireshark]]
 
 ### Analyse vibratoire  ·  notion
 - tags : `vibration-analysis`, `signal-processing`, `fourier`, `condition-monitoring`
@@ -4515,6 +4525,11 @@
 - liens sortants : [[Anomalie visuelle par banque de mémoire]], [[Anomalie visuelle par reconstruction, distillation et flux]], [[Anomalie visuelle zero-shot et few-shot]], [[Apprentissage auto-supervisé en vision]], [[Autoencodeurs]], [[Classification d'images]], [[Data drift]], [[Détection d'objets]], [[Détection hors distribution (OOD)]], [[Imbalanced classification]], [[Isolation Forest]], [[Jeux de données d'anomalies]], [[Modèles de fondation vision]], [[Métriques vision]], [[One-Class SVM]], [[OpenVINO]], [[Score et seuil d'alerte]], [[Segmentation]], [[Types d'anomalies et régimes de supervision]], [[Vision par ordinateur]], [[anomalib]], [[Évaluer une détection d'anomalies]]
 - liens entrants : [[Anomalie visuelle par banque de mémoire]], [[Anomalie visuelle par reconstruction, distillation et flux]], [[Anomalie visuelle zero-shot et few-shot]], [[AnomalyCLIP]], [[Apprentissage auto-supervisé en vision]], [[Autoencodeurs]], [[Dinomaly]], [[Détection d'anomalies]], [[Modèles de fondation vision]], [[Métriques vision]], [[Pattern - Inspection visuelle en ligne de production]], [[Rule - Entraîner sur du normal vérifié]], [[Rule - Évaluer une anomalie par événement, pas par point]], [[Segmentation]], [[Transfer learning vision]], [[Vision Transformers (ViT)]], [[Vision par ordinateur]], [[anomalib]], [[patchcore-inspection]]
 
+### Détection d'intrusion  ·  notion
+- tags : `networking`, `traffic-analysis`, `anomaly-detection`
+- liens sortants : [[Analyse du trafic réseau]], [[Détection d'anomalies]], [[Honeytokens]], [[Score et seuil d'alerte]], [[Segmentation réseau et confiance zéro]], [[Sniffnet]], [[Test d'intrusion]], [[Wireshark]]
+- liens entrants : [[Analyse du trafic réseau]], [[Réseau]], [[Segmentation réseau et confiance zéro]], [[Sécurité]], [[Test d'intrusion]]
+
 ### Détection d'objets  ·  notion
 - tags : `object-detection`, `computer-vision`, `deep-learning`
 - liens sortants : [[Augmentation d'images]], [[CNN]], [[Classification d'images]], [[Detectron2]], [[Estimation de pose]], [[HuggingFace]], [[Metric learning & ré-identification]], [[Métriques vision]], [[OCR]], [[Segmentation]], [[Suivi d'objets]], [[Transfer learning vision]], [[Transformer architectures]], [[Vision par ordinateur]], [[supervision]], [[torchvision]]
@@ -4608,7 +4623,7 @@
 ### Excessive agency et lethal trifecta  ·  notion
 - tags : `ai-security`, `prompt-injection`, `agents`, `safety`
 - liens sortants : [[AI security]], [[Garde-fous hors modèle]], [[Guardrails]], [[Human-in-the-loop]], [[Isolation par politique déclarative]], [[Prompt injection]], [[Reliability patterns]], [[Sandboxing de code généré]], [[mcp-protocol]]
-- liens entrants : [[AI security]], [[Boucle d'amélioration d'un agent]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Comparatif - Isolation d'exécution d'un agent]], [[Garde-fous hors modèle]], [[Guardrails AI]], [[Isolation par politique déclarative]], [[OPA]], [[OpenShell]], [[Prompt injection]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Systèmes IA]], [[Sécurité]]
+- liens entrants : [[AI security]], [[Agents de navigation web]], [[Boucle d'amélioration d'un agent]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Comparatif - Isolation d'exécution d'un agent]], [[Garde-fous hors modèle]], [[Guardrails AI]], [[Isolation par politique déclarative]], [[OPA]], [[OpenShell]], [[Prompt injection]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Systèmes IA]], [[Sécurité]]
 
 ### Explicabilité des modèles  ·  notion
 - tags : `explainability`, `supervised`
@@ -4823,12 +4838,12 @@
 ### Honeytokens  ·  notion
 - tags : `secrets-management`, `self-hosted`
 - liens sortants : [[Gestion des secrets]], [[Gitleaks]]
-- liens entrants : [[Gitleaks]], [[Sécurité]]
+- liens entrants : [[Détection d'intrusion]], [[Gitleaks]], [[Sécurité]]
 
 ### Human-in-the-loop  ·  notion
 - tags : `human-in-the-loop`, `agents`, `reliability`, `llm`
 - liens sortants : [[Agent evaluation]], [[Boucle d'amélioration d'un agent]], [[Checkpointing et reprise]], [[CrewAI]], [[Garde-fous hors modèle]], [[Guardrails]], [[LLM observability]], [[LangGraph]], [[PydanticAI]], [[Reliability patterns]], [[Tool use patterns]], [[agent-loops]]
-- liens entrants : [[Agent patterns]], [[Agents]], [[Assistants]], [[Boucle d'amélioration d'un agent]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Checkpointing et reprise]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Guardrails]], [[LLM & IA générative]], [[LangGraph]], [[Pattern - Graphe de connaissances industriel sur site]], [[Pattern - RAG structuré graphe + human-in-the-loop]], [[Preuve formelle et assistant de preuve]], [[Reliability patterns]], [[Sandboxing de code généré]], [[Systèmes IA]], [[a2a-protocol]], [[agent-loops]]
+- liens entrants : [[Agent patterns]], [[Agents]], [[Agents de navigation web]], [[Assistants]], [[Boucle d'amélioration d'un agent]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Checkpointing et reprise]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Guardrails]], [[LLM & IA générative]], [[LangGraph]], [[Pattern - Graphe de connaissances industriel sur site]], [[Pattern - RAG structuré graphe + human-in-the-loop]], [[Preuve formelle et assistant de preuve]], [[Reliability patterns]], [[Sandboxing de code généré]], [[Systèmes IA]], [[a2a-protocol]], [[agent-loops]]
 
 ### Hybrid retrieval  ·  notion
 - tags : `retrieval`, `hybrid-search`, `semantic-search`, `search`, `rag`
@@ -5313,7 +5328,7 @@
 ### Métriques, logs et traces  ·  notion
 - tags : `observability`, `metrics`, `logging`, `tracing`
 - liens sortants : [[Ceph]], [[Garage]], [[Grafana]], [[Journalisation structurée et traçabilité]], [[LLM observability]], [[Loki]], [[MinIO]], [[Monitoring de modèle en production]], [[Netdata]], [[OpenTelemetry]], [[Prometheus]], [[SLO et alerting]], [[SeaweedFS]], [[Tempo]], [[VictoriaMetrics]], [[Zabbix]]
-- liens entrants : [[Cause racine d'une anomalie]], [[Grafana]], [[Jaeger]], [[Journalisation structurée et traçabilité]], [[Loki]], [[Observabilité]], [[OpenTelemetry]], [[Programmation asynchrone en Python]], [[Prometheus]], [[SLO et alerting]], [[Tempo]], [[VictoriaMetrics]]
+- liens entrants : [[Analyse du trafic réseau]], [[Cause racine d'une anomalie]], [[Grafana]], [[Jaeger]], [[Journalisation structurée et traçabilité]], [[Loki]], [[Observabilité]], [[OpenTelemetry]], [[Programmation asynchrone en Python]], [[Prometheus]], [[SLO et alerting]], [[Tempo]], [[VictoriaMetrics]]
 
 ### Naive Bayes  ·  notion
 - tags : `supervised`, `classification`, `bayesian`
@@ -5598,7 +5613,7 @@
 ### Prompt injection  ·  notion
 - tags : `prompt-injection`, `ai-security`, `llm`
 - liens sortants : [[AI security]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Guardrails]], [[Jailbreaking and defenses]], [[NeMo Guardrails]], [[RAG]], [[Reliability patterns]], [[Sandboxing de code généré]], [[garak]], [[mcp-protocol]], [[tool-use]]
-- liens entrants : [[AI security]], [[Assistants]], [[Browser Use]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Cisco MCP Scanner]], [[Comparatif - Garde-fous pour LLM]], [[Daytona]], [[Données personnelles et anonymisation pour LLM]], [[Droits d'accès dans un RAG]], [[E2B]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Guardrails]], [[Guardrails AI]], [[Hermes Agent]], [[Isolation par politique déclarative]], [[Jailbreaking and defenses]], [[LLM & IA générative]], [[LM Studio Bionic]], [[NeMo Guardrails]], [[OpenClaw]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Sandboxing de code généré]], [[SkillSpector]], [[Systèmes IA]], [[Sécurité]], [[a2a-protocol]], [[garak]], [[mcp-protocol]]
+- liens entrants : [[AI security]], [[Agents de navigation web]], [[Assistants]], [[Browser Use]], [[Chaîne d'approvisionnement des serveurs MCP et des skills]], [[Cisco MCP Scanner]], [[Comparatif - Garde-fous pour LLM]], [[Daytona]], [[Données personnelles et anonymisation pour LLM]], [[Droits d'accès dans un RAG]], [[E2B]], [[Excessive agency et lethal trifecta]], [[Garde-fous hors modèle]], [[Guardrails]], [[Guardrails AI]], [[Hermes Agent]], [[Isolation par politique déclarative]], [[Jailbreaking and defenses]], [[LLM & IA générative]], [[LM Studio Bionic]], [[NeMo Guardrails]], [[OpenClaw]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Sandboxing de code généré]], [[SkillSpector]], [[Systèmes IA]], [[Sécurité]], [[a2a-protocol]], [[garak]], [[mcp-protocol]]
 
 ### prompt-caching  ·  notion
 - tags : `caching`, `inference-optimization`, `llm`, `context-engineering`
@@ -5758,7 +5773,7 @@
 ### Reverse proxy et TLS  ·  notion
 - tags : `reverse-proxy`, `tls`, `load-balancer`, `kubernetes`, `self-hosted`
 - liens sortants : [[API REST, GraphQL et gRPC]], [[Authelia]], [[Authentik]], [[Caddy]], [[Comparatif - Reverse proxies]], [[Docker Compose]], [[FastAPI]], [[Flask]], [[Gestion des secrets]], [[Grafana]], [[HAProxy]], [[Kubernetes]], [[Nginx]], [[OpenBao]], [[Prometheus]], [[Traefik]], [[Uvicorn]], [[k3s]]
-- liens entrants : [[API REST, GraphQL et gRPC]], [[Accès distant derrière un NAT]], [[Authentification]], [[Caddy]], [[Comparatif - Reverse proxies]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[Gestion des secrets]], [[HAProxy]], [[Nginx]], [[Programmation asynchrone en Python]], [[Protocoles de l'atelier - MQTT, OPC UA et Modbus]], [[Reverse proxies]], [[Traefik]], [[Web & API]]
+- liens entrants : [[API REST, GraphQL et gRPC]], [[Accès distant derrière un NAT]], [[Authentification]], [[Caddy]], [[Comparatif - Reverse proxies]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[Gestion des secrets]], [[HAProxy]], [[Nginx]], [[Programmation asynchrone en Python]], [[Protocoles de l'atelier - MQTT, OPC UA et Modbus]], [[Reverse proxies]], [[Segmentation réseau et confiance zéro]], [[Traefik]], [[Web & API]]
 
 ### Revue, tests et définition de terminé avec un agent  ·  notion
 - tags : `project-management`, `testing`, `agents`, `code-assistant`, `git-hooks`
@@ -5878,7 +5893,7 @@
 ### Score et seuil d'alerte  ·  notion
 - tags : `anomaly-detection`, `thresholding`
 - liens sortants : [[Calibration]], [[Classification metrics]], [[Data drift]], [[Data leakage]], [[Imbalanced classification]], [[Isolation Forest]], [[Local Outlier Factor]], [[One-Class SVM]], [[Politique de maintenance et coût]], [[Prédiction conforme]], [[ROC-AUC / courbe PR]], [[Tests d'hypothèse]], [[Théorie des valeurs extrêmes]], [[Types d'anomalies et régimes de supervision]], [[Évaluer une détection d'anomalies]]
-- liens entrants : [[Anomalie acoustique]], [[Anomalies multivariées par apprentissage profond]], [[Cause racine d'une anomalie]], [[Contrôle statistique de procédé (SPC)]], [[Détection d'anomalies]], [[Détection d'anomalies en ligne]], [[Détection d'anomalies visuelle]], [[Détection de ruptures]], [[Détection hors distribution (OOD)]], [[Expliquer une anomalie (contribution des capteurs)]], [[Foundation models et anomalies de séries]], [[Indicateurs de santé]], [[LSTM et réseaux récurrents]], [[Machine Learning]], [[Maintenance prédictive avec peu de pannes]], [[Merlion]], [[Orion]], [[Pattern - Détection d'anomalies en deux étages]], [[Pattern - Graphe de connaissances industriel sur site]], [[Pattern - Inspection visuelle en ligne de production]], [[Pattern - Pipeline de maintenance prédictive on-prem]], [[Politique de maintenance et coût]], [[PyOD]], [[Rule - Entraîner sur du normal vérifié]], [[Rule - Évaluer une anomalie par événement, pas par point]], [[Surveillance conditionnelle et modes de défaillance]], [[Types d'anomalies et régimes de supervision]], [[T² et SPE]], [[time-series-anomaly-detector]], [[Évaluer une détection d'anomalies]]
+- liens entrants : [[Anomalie acoustique]], [[Anomalies multivariées par apprentissage profond]], [[Cause racine d'une anomalie]], [[Contrôle statistique de procédé (SPC)]], [[Détection d'anomalies]], [[Détection d'anomalies en ligne]], [[Détection d'anomalies visuelle]], [[Détection d'intrusion]], [[Détection de ruptures]], [[Détection hors distribution (OOD)]], [[Expliquer une anomalie (contribution des capteurs)]], [[Foundation models et anomalies de séries]], [[Indicateurs de santé]], [[LSTM et réseaux récurrents]], [[Machine Learning]], [[Maintenance prédictive avec peu de pannes]], [[Merlion]], [[Orion]], [[Pattern - Détection d'anomalies en deux étages]], [[Pattern - Graphe de connaissances industriel sur site]], [[Pattern - Inspection visuelle en ligne de production]], [[Pattern - Pipeline de maintenance prédictive on-prem]], [[Politique de maintenance et coût]], [[PyOD]], [[Rule - Entraîner sur du normal vérifié]], [[Rule - Évaluer une anomalie par événement, pas par point]], [[Surveillance conditionnelle et modes de défaillance]], [[Types d'anomalies et régimes de supervision]], [[T² et SPE]], [[time-series-anomaly-detector]], [[Évaluer une détection d'anomalies]]
 
 ### Segment Anything (SAM)  ·  notion
 - tags : `segmentation`, `computer-vision`, `transformers`, `deep-learning`
@@ -5889,6 +5904,11 @@
 - tags : `segmentation`, `computer-vision`, `deep-learning`
 - liens sortants : [[Anomalie visuelle par banque de mémoire]], [[Anomalie visuelle par reconstruction, distillation et flux]], [[Anomalie visuelle zero-shot et few-shot]], [[Augmentation d'images]], [[CNN]], [[Cross-entropy]], [[Détection d'anomalies visuelle]], [[Détection d'objets]], [[Métriques vision]], [[Segment Anything (SAM)]], [[Transfer learning vision]], [[Vision par ordinateur]]
 - liens entrants : [[CNN]], [[Classification d'images]], [[Detectron2]], [[Détection d'anomalies visuelle]], [[Détection d'objets]], [[Estimation de pose]], [[Métriques vision]], [[OCR]], [[Segment Anything (SAM)]], [[Vision]], [[Vision Transformers (ViT)]], [[Vision par ordinateur]], [[albumentations]], [[docTR]], [[supervision]]
+
+### Segmentation réseau et confiance zéro  ·  notion
+- tags : `networking`, `vpn`, `self-hosted`
+- liens sortants : [[Accès distant derrière un NAT]], [[Analyse du trafic réseau]], [[Authelia]], [[Authentik]], [[Comparatif - Accès distant]], [[Comparatif - Fournisseurs d'identité]], [[Détection d'intrusion]], [[Headscale]], [[Keycloak]], [[NetBird]], [[Reverse proxy et TLS]]
+- liens entrants : [[Accès distant]], [[Analyse du trafic réseau]], [[Comparatif - Accès distant]], [[Détection d'intrusion]], [[Headscale]], [[NetBird]], [[Réseau]], [[Sécurité]]
 
 ### Self-attention  ·  notion
 - tags : `attention`, `transformers`, `deep-learning`
@@ -6055,6 +6075,11 @@
 - liens sortants : [[Ce qui change derrière une API]], [[Effort de raisonnement et courbe coût-qualité]], [[Inference optimization]], [[LLM benchmarks]], [[LLM caching]], [[LLM observability]], [[Lire un score publié]], [[LiteLLM]], [[OpenRouter]], [[Reasoning models]], [[Routing and cascading]], [[prompt-caching]]
 - liens entrants : [[Ce qui change derrière une API]], [[Choisir entre règle, classifieur, modèle de décision et LLM]], [[Coller le corpus ou récupérer]], [[Effort de raisonnement et courbe coût-qualité]], [[LLM & IA générative]], [[Lire un score publié]], [[Modèles de langage]], [[Routing and cascading]]
 
+### Test d'intrusion  ·  notion
+- tags : `vulnerability-scanning`, `recon`, `agents`
+- liens sortants : [[Comparatif - Scanners de sécurité]], [[Détection d'intrusion]], [[Semgrep]], [[Strix]], [[Trivy]], [[Web-Check]], [[garak]]
+- liens entrants : [[Analyse de vulnérabilités]], [[Comparatif - Scanners de sécurité]], [[Détection d'intrusion]], [[Strix]], [[Sécurité]]
+
 ### Test du khi-deux  ·  notion
 - tags : `hypothesis-testing`, `p-value`
 - liens sortants : [[Analyse de puissance]], [[Test t et ANOVA]], [[Tests d'hypothèse]], [[Tests non paramétriques]]
@@ -6113,7 +6138,7 @@
 ### Tool use patterns  ·  notion
 - tags : `tool-use`, `agents`, `llm`
 - liens sortants : [[Advanced RAG]], [[Agent patterns]], [[CrewAI]], [[Instructor]], [[LangChain]], [[LangGraph]], [[Multi-agent systems]], [[PydanticAI]], [[RAG]], [[Reliability patterns]], [[Structured outputs]], [[agent-loops]], [[mcp-protocol]], [[tool-use]]
-- liens entrants : [[Agent patterns]], [[Agent skills]], [[Agents]], [[Agno]], [[AutoGen]], [[Browser Use]], [[Code Mode]], [[Context engineering]], [[CrewAI]], [[Generative UI]], [[Harnais d'agent]], [[Hermes Agent]], [[Human-in-the-loop]], [[LLM observability]], [[LM Studio Bionic]], [[LangGraph]], [[Letta]], [[Maka]], [[Multi-agent systems]], [[OpenAI Agents SDK]], [[OpenClaw]], [[OpenHands]], [[Pattern - Agent sur LLM auto-hébergé]], [[PraisonAI]], [[RAG agentique]], [[Reliability patterns]], [[Semantic Kernel]], [[Sous-agents et isolation du contexte]], [[Structured outputs]], [[agent-loops]], [[mcp-protocol]], [[smolagents]], [[tool-use]]
+- liens entrants : [[Agent patterns]], [[Agent skills]], [[Agents]], [[Agents de navigation web]], [[Agno]], [[AutoGen]], [[Browser Use]], [[Code Mode]], [[Context engineering]], [[CrewAI]], [[Generative UI]], [[Harnais d'agent]], [[Hermes Agent]], [[Human-in-the-loop]], [[LLM observability]], [[LM Studio Bionic]], [[LangGraph]], [[Letta]], [[Maka]], [[Multi-agent systems]], [[OpenAI Agents SDK]], [[OpenClaw]], [[OpenHands]], [[Pattern - Agent sur LLM auto-hébergé]], [[PraisonAI]], [[RAG agentique]], [[Reliability patterns]], [[Semantic Kernel]], [[Sous-agents et isolation du contexte]], [[Structured outputs]], [[agent-loops]], [[mcp-protocol]], [[smolagents]], [[tool-use]]
 
 ### tool-use  ·  notion
 - tags : `tool-use`, `structured-output`, `llm`
@@ -6248,7 +6273,7 @@
 ### Web scraping  ·  notion
 - tags : `web-scraping`, `data-pipeline`
 - liens sortants : [[Bases de données]], [[Comparatif - Scraping]], [[Crawlee]], [[EDA automatisée & profiling]], [[Firecrawl]], [[Fuzzy matching & similarité de chaînes]], [[Maxun]], [[Playwright]], [[Scrapling]], [[Scrapy]], [[cloudscraper]], [[curl_cffi]], [[selectolax]]
-- liens entrants : [[Browser Use]], [[Crawlee]], [[Documents]], [[EDA automatisée & profiling]], [[Firecrawl]], [[Fuzzy matching & similarité de chaînes]], [[Maxun]], [[Obscura]], [[Pattern - Pipeline scraping → matching → optimisation]], [[Playwright]], [[Scraping]], [[Scrapling]], [[Scrapy]], [[changedetection.io]], [[cloudscraper]], [[curl_cffi]], [[minim]], [[selectolax]]
+- liens entrants : [[Agents de navigation web]], [[Browser Use]], [[Crawlee]], [[Documents]], [[EDA automatisée & profiling]], [[Firecrawl]], [[Fuzzy matching & similarité de chaînes]], [[Maxun]], [[Obscura]], [[Pattern - Pipeline scraping → matching → optimisation]], [[Playwright]], [[Scraping]], [[Scrapling]], [[Scrapy]], [[changedetection.io]], [[cloudscraper]], [[curl_cffi]], [[minim]], [[selectolax]]
 
 ### Équité et biais algorithmique  ·  notion
 - tags : `model-evaluation`, `classification`, `supervised`
@@ -6392,13 +6417,13 @@
 - `adr` : ADR et design docs, Gestion de projet, MADR - le modèle de fiche, Rule - README, docs et décisions
 - `agent-memory` : Agents, Assistants, Cognee, Comparatif - Mémoire pour agents, Graphiti, Mem0, Mémoire des agents, OpenViking, ai-memory
 - `agent-skill` : Agent Skills - la spécification, Agents de code, Archify, Assistants, BMAD, BMAD - la méthode, BMAD - tour complet des skills, Fichiers de contexte pour agents, OpenSpec, Ponytail, Quel skill pour quelle étape, SkillSpector, Skills d'Addy Osmani, Skills d'Anthropic, Skills de Matt Pocock, Superpowers, awesome-claude-code, i-have-adhd, pm-skills, skills CLI
-- `agents` : ADR et design docs, AGENTS.md - le format, Activepieces, Agent OS, Agent Skills - la spécification, Agent evaluation, Agent memory, Agent patterns, Agent skills, Agents, Agents de code, Agno, AnythingLLM, Archify, Architecture deep agent, Assistants, AutoGen, BMAD, BMAD - la méthode, BMAD - tour complet des skills, Backlog, Kanban, Scrum et Shape Up, Backlog.md - l'outil, Beads, Boucle d'amélioration d'un agent, Boucle de Ralph, Branches courtes et worktrees pour agents, Browser Use, Chaîne d'approvisionnement des serveurs MCP et des skills, Checkpointing et reprise, Claude Agent SDK, Claude Squad, Claude-Code-Usage-Monitor, Cline, Code Mode, Cognee, Comparatif - Assistants de code IA, Comparatif - Automatisation no-code, Comparatif - Frameworks LLM, Comparatif - Frameworks text-to-SQL, Comparatif - Isolation d'exécution d'un agent, Comparatif - Mémoire pour agents, Comparatif - Plateformes LLM auto-hébergées, Context engineering, Continue, CrewAI, Cycle de vie d'un projet assisté par agent, Daytona, Deep Agents, Deep research, DeepSeek Harness, Dify, Développement piloté par la spécification, E2B, Excessive agency et lethal trifecta, Fichiers de contexte pour agents, Flowise, Garde-fous hors modèle, Generative UI, Goose, Graphiti, Harnais d'agent, Haystack, Hermes Agent, Human-in-the-loop, Inspect AI, Isolation par politique déclarative, Kilo Code, LLM & IA générative, LM Studio Bionic, LangChain, LangChain SQL agent, LangGraph, Langflow, Letta, LibreChat, LlamaIndex, Maka, Mem0, Modal, Multi-agent systems, Mémoire des agents, Obscura, Open Code Review, OpenAI Agents SDK, OpenClaw, OpenCode, OpenHands, OpenMAIC, OpenSandbox, OpenShell, OpenUI, OpenViking, Orca, PRD et user stories, Pattern - Agent sur LLM auto-hébergé, Pattern - RAG structuré graphe + human-in-the-loop, Ponytail, PraisonAI, Preuve formelle et assistant de preuve, PydanticAI, Quel skill pour quelle étape, Qwen Code, RAG agentique, Reliability patterns, Revue, tests et définition de terminé avec un agent, Rule - Projet assisté par agent, Référentiels de risques (OWASP, MITRE ATLAS), Sandboxing de code généré, Semantic Kernel, Serena, Skills d'Addy Osmani, Skills d'Anthropic, Skills de Matt Pocock, Sous-agents et isolation du contexte, Spec Kit, Strix, Superpowers, Sycophancy, Text-to-SQL, Tool use patterns, Vanna, Vibe coding contre ingénierie agentique, WrenAI, Zapier, Zoo Code, a2a-protocol, agent-loops, awesome-claude-code, bubblewrap, ccusage, fastmcp, freebuff, gumloop, i-have-adhd, mcp-protocol, n8n, open_deep_research, pi, pm-skills, sandbox-runtime, skills CLI, smolagents, swarm-forge, t3code  — pas de page concept dédiée
+- `agents` : ADR et design docs, AGENTS.md - le format, Activepieces, Agent OS, Agent Skills - la spécification, Agent evaluation, Agent memory, Agent patterns, Agent skills, Agents, Agents de code, Agents de navigation web, Agno, AnythingLLM, Archify, Architecture deep agent, Assistants, AutoGen, BMAD, BMAD - la méthode, BMAD - tour complet des skills, Backlog, Kanban, Scrum et Shape Up, Backlog.md - l'outil, Beads, Boucle d'amélioration d'un agent, Boucle de Ralph, Branches courtes et worktrees pour agents, Browser Use, Chaîne d'approvisionnement des serveurs MCP et des skills, Checkpointing et reprise, Claude Agent SDK, Claude Squad, Claude-Code-Usage-Monitor, Cline, Code Mode, Cognee, Comparatif - Assistants de code IA, Comparatif - Automatisation no-code, Comparatif - Frameworks LLM, Comparatif - Frameworks text-to-SQL, Comparatif - Isolation d'exécution d'un agent, Comparatif - Mémoire pour agents, Comparatif - Plateformes LLM auto-hébergées, Context engineering, Continue, CrewAI, Cycle de vie d'un projet assisté par agent, Daytona, Deep Agents, Deep research, DeepSeek Harness, Dify, Développement piloté par la spécification, E2B, Excessive agency et lethal trifecta, Fichiers de contexte pour agents, Flowise, Garde-fous hors modèle, Generative UI, Goose, Graphiti, Harnais d'agent, Haystack, Hermes Agent, Human-in-the-loop, Inspect AI, Isolation par politique déclarative, Kilo Code, LLM & IA générative, LM Studio Bionic, LangChain, LangChain SQL agent, LangGraph, Langflow, Letta, LibreChat, LlamaIndex, Maka, Mem0, Modal, Multi-agent systems, Mémoire des agents, Obscura, Open Code Review, OpenAI Agents SDK, OpenClaw, OpenCode, OpenHands, OpenMAIC, OpenSandbox, OpenShell, OpenUI, OpenViking, Orca, PRD et user stories, Pattern - Agent sur LLM auto-hébergé, Pattern - RAG structuré graphe + human-in-the-loop, Ponytail, PraisonAI, Preuve formelle et assistant de preuve, PydanticAI, Quel skill pour quelle étape, Qwen Code, RAG agentique, Reliability patterns, Revue, tests et définition de terminé avec un agent, Rule - Projet assisté par agent, Référentiels de risques (OWASP, MITRE ATLAS), Sandboxing de code généré, Semantic Kernel, Serena, Skills d'Addy Osmani, Skills d'Anthropic, Skills de Matt Pocock, Sous-agents et isolation du contexte, Spec Kit, Strix, Superpowers, Sycophancy, Test d'intrusion, Text-to-SQL, Tool use patterns, Vanna, Vibe coding contre ingénierie agentique, WrenAI, Zapier, Zoo Code, a2a-protocol, agent-loops, awesome-claude-code, bubblewrap, ccusage, fastmcp, freebuff, gumloop, i-have-adhd, mcp-protocol, n8n, open_deep_research, pi, pm-skills, sandbox-runtime, skills CLI, smolagents, swarm-forge, t3code  — pas de page concept dédiée
 - `ai-security` : AI security, Apprentissage fédéré, Chaîne d'approvisionnement des serveurs MCP et des skills, Cisco MCP Scanner, Comparatif - Isolation d'exécution d'un agent, Confidentialité différentielle, Daytona, Données personnelles et anonymisation pour LLM, Droits d'accès dans un RAG, E2B, Excessive agency et lethal trifecta, Garde-fous hors modèle, Guardrails AI, Isolation par politique déclarative, Maka, NeMo Guardrails, OPA, OpenSandbox, OpenShell, Presidio, Prompt injection, Référentiels de risques (OWASP, MITRE ATLAS), Sandboxing de code généré, SkillSpector, Systèmes IA, Sécurité, bubblewrap, gVisor, garak, promptfoo, sandbox-runtime
 - `alerting` : Alertmanager, Netdata, Prometheus, SLO et alerting, Uptime Kuma, Zabbix, changedetection.io
 - `alignment` : Comparatif - Fine-tuning LLM, Fine-tuning, GRPO, RL for LLMs, RLHF and DPO, Reasoning models, Reward modeling, Reward shaping and hacking, Récompense vérifiable (RLVR), Sycophancy, TRL, Vérificateur externe et loi de Goodhart  — pas de page concept dédiée
 - `ann` : Annoy, Faiss, Index ANN — internes, LEANN, Lucene, Milvus, Qdrant, Recherche vectorielle approximative, ScaNN, TurboQuant, Typesense, hnswlib
 - `annotation` : Active learning, Annotation de données, CVAT, Label Studio
-- `anomaly-detection` : Anomalie acoustique, Anomalie visuelle par banque de mémoire, Anomalie visuelle par reconstruction, distillation et flux, Anomalie visuelle zero-shot et few-shot, Anomalies multivariées par apprentissage profond, Cause racine d'une anomalie, Comparatif - Détection d'anomalies, Contrôle statistique de procédé (SPC), Distance de Mahalanobis, Détection d'anomalies, Détection d'anomalies en ligne, Détection d'anomalies visuelle, Détection d'outliers multivariée, Détection d'outliers univariée, Détection de ruptures, Détection hors distribution (OOD), Expliquer une anomalie (contribution des capteurs), Foundation models et anomalies de séries, Isolation Forest, Local Outlier Factor, Maintenance prédictive avec peu de pannes, Non supervisé, One-Class SVM, Pattern - Détection d'anomalies en deux étages, Pattern - Inspection visuelle en ligne de production, Pattern - Pipeline de maintenance prédictive on-prem, PyOD, Rule - Entraîner sur du normal vérifié, Rule - Évaluer une anomalie par événement, pas par point, STUMPY, Score et seuil d'alerte, Séries temporelles, Théorie des valeurs extrêmes, Time series anomaly detection, Types d'anomalies et régimes de supervision, T² et SPE, Évaluer une détection d'anomalies
+- `anomaly-detection` : Anomalie acoustique, Anomalie visuelle par banque de mémoire, Anomalie visuelle par reconstruction, distillation et flux, Anomalie visuelle zero-shot et few-shot, Anomalies multivariées par apprentissage profond, Cause racine d'une anomalie, Comparatif - Détection d'anomalies, Contrôle statistique de procédé (SPC), Distance de Mahalanobis, Détection d'anomalies, Détection d'anomalies en ligne, Détection d'anomalies visuelle, Détection d'intrusion, Détection d'outliers multivariée, Détection d'outliers univariée, Détection de ruptures, Détection hors distribution (OOD), Expliquer une anomalie (contribution des capteurs), Foundation models et anomalies de séries, Isolation Forest, Local Outlier Factor, Maintenance prédictive avec peu de pannes, Non supervisé, One-Class SVM, Pattern - Détection d'anomalies en deux étages, Pattern - Inspection visuelle en ligne de production, Pattern - Pipeline de maintenance prédictive on-prem, PyOD, Rule - Entraîner sur du normal vérifié, Rule - Évaluer une anomalie par événement, pas par point, STUMPY, Score et seuil d'alerte, Séries temporelles, Théorie des valeurs extrêmes, Time series anomaly detection, Types d'anomalies et régimes de supervision, T² et SPE, Évaluer une détection d'anomalies
 - `api-client` : Bruno, Comparatif - Clients d'API, Outils de développement, Postman, Web & API  — pas de page concept dédiée
 - `array` : Comparatif - Manipulation de données, CuPy, DataFrames, JAX, numpy, xarray  — pas de page concept dédiée
 - `attention` : Apprentissage profond, Architectures hybrides LLM, Attention Residuals, Attention linéaire, Contexte long, Flash Attention and efficient attention, Multi-head Latent Attention, Positional encoding, Self-attention, Taille du cache KV par token, Transformer architectures  — pas de page concept dédiée
@@ -6612,7 +6637,7 @@
 - `multivariate` : Distance de Mahalanobis, Indicateurs de santé, Kats, MANOVA et tests multivariés, time-series-anomaly-detector  — pas de page concept dédiée
 - `mutual-information` : Mutual information, Théorie de l'information
 - `ner` : Comparatif - NLP, Construction de graphes de connaissances, Données personnelles et anonymisation pour LLM, Label Studio, Liage d'entités, NER et étiquetage de séquence, NLP, Presidio, pytorch-crf, seqeval, spaCy
-- `networking` : Accès distant, Accès distant derrière un NAT, Headscale, NetBird, Protocoles de l'atelier - MQTT, OPC UA et Modbus, Réseau, Sniffnet, Web-Check, WireGuard, Wireshark, croc, frp  — pas de page concept dédiée
+- `networking` : Accès distant, Accès distant derrière un NAT, Analyse du trafic réseau, Détection d'intrusion, Headscale, NetBird, Protocoles de l'atelier - MQTT, OPC UA et Modbus, Réseau, Segmentation réseau et confiance zéro, Sniffnet, Web-Check, WireGuard, Wireshark, croc, frp  — pas de page concept dédiée
 - `neural-rendering` : Rendu neuronal 3D & estimation de profondeur  — pas de page concept dédiée
 - `newsvendor` : De la prévision probabiliste à la quantité commandée, Modèle du vendeur de journaux (newsvendor), Recherche opérationnelle
 - `nlp` : BM25, Classification de texte, Comparatif - NLP, DSPy, Decoding strategies, Fuzzy matching & similarité de chaînes, HuggingFace, LLM eval metrics, Liage d'entités, NER et étiquetage de séquence, NLP, NLTK, Perplexity, RAGatouille, Recherche d'information, SetFit, TF-IDF, Tokenization, Traitement du langage naturel, Transformer architectures, datasets, evaluate, interpreto, sentence-transformers, sentencepiece, seqeval, spaCy
@@ -6662,7 +6687,7 @@
 - `probability` : Chaînes de Markov, Indicateurs de stock (rotation, couverture, rupture), Inégalités de concentration, Loi de Weibull, Loi des grands nombres, Modèle du vendeur de journaux (newsvendor), Modèles graphiques probabilistes, Mouvement brownien, Probabilités, Processus de Poisson, Stock de sécurité et taux de service, Théorie des valeurs extrêmes, Théorème central limite  — pas de page concept dédiée
 - `project-management` : ADR et design docs, Apache DevLake, BMAD - la méthode, BMAD - tour complet des skills, Backlog, Kanban, Scrum et Shape Up, Backlog.md - l'outil, Beads, Boucle de Ralph, Branches courtes et worktrees pour agents, Claude-Code-Usage-Monitor, Commits conventionnels, versions et changelog, Comparatif - Suivi de projet auto-hébergé, Cycle de vie d'un projet assisté par agent, Diátaxis et docs-as-code, Développement piloté par la spécification, Fichiers de contexte pour agents, Gestion de projet, Kanboard, Kimai, MADR - le modèle de fiche, Mesurer un projet - DORA, coût des agents et temps passé, Modèle C4, OpenSpec, PRD et user stories, Quel skill pour quelle étape, Redmine, Revue, tests et définition de terminé avec un agent, Vibe Kanban, Vibe coding contre ingénierie agentique, Vikunja, Wekan, ccusage, pm-skills  — pas de page concept dédiée
 - `projection` : Algèbre linéaire, Analyse factorielle, Projections
-- `prompt-injection` : Excessive agency et lethal trifecta, Prompt injection, Systèmes IA, Sécurité, garak
+- `prompt-injection` : Agents de navigation web, Excessive agency et lethal trifecta, Prompt injection, Systèmes IA, Sécurité, garak
 - `prompt-optimization` : DSPy, Optimisation automatique de prompts, gepa
 - `prompting` : Chain-of-Thought, Optimisation automatique de prompts, Prompt engineering, Pré-entraînement, affinage et apprentissage en contexte, i-have-adhd  — pas de page concept dédiée
 - `property-based-testing` : Hypothesis, Rule - Tests Python avec pytest  — pas de page concept dédiée
@@ -6678,7 +6703,7 @@
 - `re-identification` : Metric learning & ré-identification
 - `reasoning` : Calculs adaptatifs, Chain-of-Thought, Code and math benchmarks, Effort de raisonnement et courbe coût-qualité, GRPO, Modèles de langage, Reasoning models, Récompense vérifiable (RLVR)  — pas de page concept dédiée
 - `recommender-systems` : Learning to rank, Systèmes de recommandation
-- `recon` : Sécurité, Web-Check  — pas de page concept dédiée
+- `recon` : Sécurité, Test d'intrusion, Web-Check  — pas de page concept dédiée
 - `red-teaming` : garak, promptfoo  — pas de page concept dédiée
 - `regression` : Analyse de survie, Apprentissage supervisé, Arbres de décision, Extra Trees, GAM, GLM, Gaussian Process, Maintenance prédictive et RUL, Modèles à effets mixtes, Modélisation d'uplift, Méthodes à noyau, Perceptron et MLP, RUL par analyse de survie, Regression metrics, Régression, Régression et classification multi-sorties, Régression linéaire, Régression quantile, SVM, Socle, Types de données et choix de modèle, k-NN, lifelines, Évaluation de modèles
 - `regret-minimization` : Counterfactual Regret Minimization  — pas de page concept dédiée
@@ -6711,7 +6736,7 @@
 - `secret-scanning` : Analyse de vulnérabilités, Gitleaks, Rule - Secrets hors du dépôt, Sécurité, Trivy  — pas de page concept dédiée
 - `secrets-management` : Gestion des secrets, Honeytokens, OpenBao, Rule - Image Docker minimale, Rule - Secrets hors du dépôt, SOPS, Sécurité
 - `segmentation` : CVAT, Comparatif - Détection & segmentation, Detectron2, Métriques vision, Segment Anything (SAM), Segmentation, Vision, albumentations
-- `self-hosted` : Accès distant derrière un NAT, ActivityWatch, Airbyte, Alertmanager, Annotation de données, AnythingLLM, Apache DevLake, Apache NiFi, Apache Superset, Argo CD, Authelia, Authentik, Automatisation no-code, Beszel, CVAT, Caddy, Choisir un modèle d'embedding, Comparatif - BI auto-hébergée, Comparatif - CI-CD auto-hébergé, Comparatif - Plateformes LLM auto-hébergées, Comparatif - Registres d'images, Dataiku, Debezium, DeepSeek Harness, DeepWiki-Open, Dependency-Track, EMQX, Forgejo, Forges & CI-CD, Gestion des secrets, GitLab CE, HAProxy, Harbor, Headscale, Honeytokens, Indra OCR, Infinity, Jaeger, Jenkins, Kafka, Kanboard, Keycloak, Kimai, Kroki, Kubeflow, Kubernetes, Label Studio, LibreChat, Licences de modèles open weights, Meilisearch, Metabase, Mosquitto, NATS, NetBird, Netdata, Nginx, Node-RED, Observabilité, Open WebUI, OpenBao, OpenMAIC, OpenSandbox, OpenShell, OpenTelemetry, PR-Agent, Pipelines CI-CD on-prem — runners, secrets et artefacts, Podman, Prometheus, RAG documentaire on-prem - clé en main ou assemblé, RAGFlow, RabbitMQ, Redmine, Redpanda, Reverse proxy et TLS, Stirling PDF, Stockage, Surya, Tempo, Text Embeddings Inference, Traefik, Typesense, Uptime Kuma, VictoriaMetrics, Vikunja, Web-Check, Wekan, WireGuard, Woodpecker CI, Zabbix, Zot, changedetection.io, croc, frp, k3s, lakeFS, olmOCR  — pas de page concept dédiée
+- `self-hosted` : Accès distant derrière un NAT, ActivityWatch, Airbyte, Alertmanager, Annotation de données, AnythingLLM, Apache DevLake, Apache NiFi, Apache Superset, Argo CD, Authelia, Authentik, Automatisation no-code, Beszel, CVAT, Caddy, Choisir un modèle d'embedding, Comparatif - BI auto-hébergée, Comparatif - CI-CD auto-hébergé, Comparatif - Plateformes LLM auto-hébergées, Comparatif - Registres d'images, Dataiku, Debezium, DeepSeek Harness, DeepWiki-Open, Dependency-Track, EMQX, Forgejo, Forges & CI-CD, Gestion des secrets, GitLab CE, HAProxy, Harbor, Headscale, Honeytokens, Indra OCR, Infinity, Jaeger, Jenkins, Kafka, Kanboard, Keycloak, Kimai, Kroki, Kubeflow, Kubernetes, Label Studio, LibreChat, Licences de modèles open weights, Meilisearch, Metabase, Mosquitto, NATS, NetBird, Netdata, Nginx, Node-RED, Observabilité, Open WebUI, OpenBao, OpenMAIC, OpenSandbox, OpenShell, OpenTelemetry, PR-Agent, Pipelines CI-CD on-prem — runners, secrets et artefacts, Podman, Prometheus, RAG documentaire on-prem - clé en main ou assemblé, RAGFlow, RabbitMQ, Redmine, Redpanda, Reverse proxy et TLS, Segmentation réseau et confiance zéro, Stirling PDF, Stockage, Surya, Tempo, Text Embeddings Inference, Traefik, Typesense, Uptime Kuma, VictoriaMetrics, Vikunja, Web-Check, Wekan, WireGuard, Woodpecker CI, Zabbix, Zot, changedetection.io, croc, frp, k3s, lakeFS, olmOCR  — pas de page concept dédiée
 - `self-play` : AlphaZero and self-play, Apprentissage par renforcement, Comparatif - Reinforcement learning, Counterfactual Regret Minimization, Pattern - Moteur de jeu pur + IA séparée
 - `self-supervised` : Anomalie acoustique, Apprentissage auto-supervisé en vision, Apprentissage contrastif, Dinomaly, Modèles de fondation vision, Pré-entraînement, affinage et apprentissage en contexte  — pas de page concept dédiée
 - `semantic-search` : Bases de données vectorielles, Choisir un modèle d'embedding, Comparatif - Embeddings, Embedding multimodal et modality gap, Embeddings & encodeurs, FastEmbed, Haystack, Hybrid retrieval, Infinity, LLM caching, Late-interaction retrieval, Marqo, Meilisearch, OpenSearch, Pinecone, RAG, RAG & retrieval, Recherche d'information, Recherche sémantique, Recherche vectorielle approximative, Text Embeddings Inference, embeddings, sentence-transformers, txtai
@@ -6754,12 +6779,12 @@
 - `thresholding` : Merlion, Pattern - Détection d'anomalies en deux étages, Politique de maintenance et coût, Rule - Entraîner sur du normal vérifié, Rule - Évaluer une anomalie par événement, pas par point, Score et seuil d'alerte, time-series-anomaly-detector  — pas de page concept dédiée
 - `time-tracking` : ActivityWatch, Kimai
 - `timeseries` : ARIMA SARIMA, Anomalies multivariées par apprentissage profond, Autocorrelation, Bases de données, CausalImpact, Causalité de Granger, Cause racine d'une anomalie, Comparatif - Bases temporelles, Comparatif - Détection d'anomalies en séries temporelles, Comparatif - Forecasting, Contrôle statistique de procédé (SPC), DeepOD, Détection d'anomalies en ligne, Détection de ruptures, Expliquer une anomalie (contribution des capteurs), Exponential smoothing, Forecasting framing, Forecasting metrics, Foundation models et anomalies de séries, Foundation models pour séries temporelles, Hierarchical forecasting, InfluxDB, Intermittent demand, Kats, LSTM et réseaux récurrents, Maintenance prédictive et RUL, Merlion, OEE et rendement global, Orion, Prophet, RUL par apprentissage profond, STUMPY, Santé de batterie (SOH et RUL), Stationarity, Séries temporelles, TSB-AD, Time series anomaly detection, Time series feature engineering, TimescaleDB, Walk-forward CV, aeon, darts, neuralforecast, pmdarima, ruptures, sktime, statsforecast, time-series-anomaly-detector, tsfresh  — pas de page concept dédiée
-- `tls` : Caddy, HAProxy, Nginx, Reverse proxies, Reverse proxy et TLS, Traefik  — pas de page concept dédiée
+- `tls` : Analyse du trafic réseau, Caddy, HAProxy, Nginx, Reverse proxies, Reverse proxy et TLS, Traefik  — pas de page concept dédiée
 - `token-optimization` : Gitingest, Headroom, Repomix  — pas de page concept dédiée
 - `tokenization` : Constrained decoding, Modèles de langage, NLP, NLTK, Tokenization, sentencepiece, spaCy
-- `tool-use` : Agent patterns, Agent skills, Agents, Agno, Architecture deep agent, AutoGen, Claude Agent SDK, Code Mode, CrewAI, Deep Agents, Goose, Harnais d'agent, Hermes Agent, LangChain, LangChain SQL agent, LangGraph, Letta, Maka, OpenAI Agents SDK, OpenClaw, OpenHands, Pattern - Agent sur LLM auto-hébergé, PraisonAI, PydanticAI, Semantic Kernel, Sous-agents et isolation du contexte, Structured outputs, Tool use patterns, a2a-protocol, agent-loops, fastmcp, mcp-protocol, mcpjam, pi, smolagents, tool-use
+- `tool-use` : Agent patterns, Agent skills, Agents, Agents de navigation web, Agno, Architecture deep agent, AutoGen, Claude Agent SDK, Code Mode, CrewAI, Deep Agents, Goose, Harnais d'agent, Hermes Agent, LangChain, LangChain SQL agent, LangGraph, Letta, Maka, OpenAI Agents SDK, OpenClaw, OpenHands, Pattern - Agent sur LLM auto-hébergé, PraisonAI, PydanticAI, Semantic Kernel, Sous-agents et isolation du contexte, Structured outputs, Tool use patterns, a2a-protocol, agent-loops, fastmcp, mcp-protocol, mcpjam, pi, smolagents, tool-use
 - `tracing` : Comparatif - Observabilité LLM, Helicone, Jaeger, Journalisation structurée et traçabilité, LLM observability, LangSmith, Langfuse, Métriques, logs et traces, Observabilité des LLM, OpenTelemetry, Phoenix Arize, Tempo, TruLens  — pas de page concept dédiée
-- `traffic-analysis` : Réseau, Sniffnet, Wireshark  — pas de page concept dédiée
+- `traffic-analysis` : Analyse du trafic réseau, Détection d'intrusion, Réseau, Sniffnet, Wireshark  — pas de page concept dédiée
 - `transfer-learning` : Adaptation de domaine, Anomalie visuelle par banque de mémoire, Fusion de modèles, Maintenance prédictive avec peu de pannes, Méta-apprentissage et few-shot learning, Transfer learning vision, Vision, timm, torchvision
 - `transformers` : Anomalies multivariées par apprentissage profond, Apprentissage profond, Architectures hybrides LLM, Attention Residuals, Attention linéaire, Calculs adaptatifs, Comparatif - Explicabilité, Flash Attention and efficient attention, Foundation models pour séries temporelles, Généalogie des modèles de langage (2011-GPT-3), HuggingFace, Interprétabilité, Mixture of Experts, Multi-Token Prediction, Multi-head Latent Attention, Positional encoding, Pré-entraînement, affinage et apprentissage en contexte, RUL par apprentissage profond, Segment Anything (SAM), Self-attention, TRL, Transformer architectures, Vision Language Models, Vision Transformers (ViT)  — pas de page concept dédiée
 - `tree-based` : AdaBoost, Arbres de décision, CatBoost, Comparatif - Boosting, Extra Trees, Gradient Boosting (GBDT), Isolation Forest, LightGBM, Random Forest, Tabulaire, XGBoost  — pas de page concept dédiée
@@ -6779,11 +6804,11 @@
 - `video-generation` : Video generation
 - `vision-language` : Anomalie visuelle zero-shot et few-shot, AnomalyCLIP, ColPali, Embedding multimodal et modality gap, MinerU, Modèles de fondation vision, OCR classique vs modèles vision-langage pour documents, OCR vision-langage en une passe avec grounding, RAG visuel - retrouver des documents sans OCR, Surya, Vision Language Models, olmOCR  — pas de page concept dédiée
 - `vit` : Vision, Vision Transformers (ViT), timm
-- `vpn` : Accès distant, Accès distant derrière un NAT, Comparatif - Accès distant, Headscale, NetBird, WireGuard
-- `vulnerability-scanning` : Analyse de vulnérabilités, Comparatif - Scanners de sécurité, Dependency-Track, Grype, Supply chain logicielle et SBOM, Sécurité, Trivy  — pas de page concept dédiée
+- `vpn` : Accès distant, Accès distant derrière un NAT, Comparatif - Accès distant, Headscale, NetBird, Segmentation réseau et confiance zéro, WireGuard
+- `vulnerability-scanning` : Analyse de vulnérabilités, Comparatif - Scanners de sécurité, Dependency-Track, Grype, Supply chain logicielle et SBOM, Sécurité, Test d'intrusion, Trivy  — pas de page concept dédiée
 - `wavelet` : Comparatif - Traitement du signal, Ondelettes, PyWavelets, Signal & audio, Traitement  — pas de page concept dédiée
 - `web-framework` : API REST, GraphQL et gRPC, Comparatif - Apps data & démos ML, Comparatif - Frontends web légers, Dash, FastAPI, Flask, Gradio, Programmation asynchrone en Python, Server-Sent Events & streaming LLM, Shiny for Python, Streamlit, Uvicorn, Web & API  — pas de page concept dédiée
-- `web-scraping` : Browser Use, Comparatif - Scraping, Crawlee, Data & pipelines, Documents, Firecrawl, Maxun, Obscura, Pattern - Pipeline scraping → matching → optimisation, Playwright, Scraping, Scrapling, Scrapy, Web scraping, changedetection.io, cloudscraper, curl_cffi, minim, selectolax
+- `web-scraping` : Agents de navigation web, Browser Use, Comparatif - Scraping, Crawlee, Data & pipelines, Documents, Firecrawl, Maxun, Obscura, Pattern - Pipeline scraping → matching → optimisation, Playwright, Scraping, Scrapling, Scrapy, Web scraping, changedetection.io, cloudscraper, curl_cffi, minim, selectolax
 - `whiteboard` : Comparatif - Diagrammes, Design & diagrammes, Diagrammes, Excalidraw  — pas de page concept dédiée
 - `wide-column` : Apache Cassandra  — pas de page concept dédiée
 - `zero-shot` : Anomalie visuelle zero-shot et few-shot, AnomalyCLIP, Foundation models et anomalies de séries, Pré-entraînement, affinage et apprentissage en contexte
@@ -6795,7 +6820,7 @@
 
 **Tags sans page concept dédiée** (sujets candidats à créer) :
 - `accessibility` (porté par : OpenDataLoader PDF)
-- `agents` (porté par : ADR et design docs, AGENTS.md - le format, Activepieces, Agent OS, Agent Skills - la spécification, Agent evaluation, Agent memory, Agent patterns, Agent skills, Agents, Agents de code, Agno, AnythingLLM, Archify, Architecture deep agent, Assistants, AutoGen, BMAD, BMAD - la méthode, BMAD - tour complet des skills, Backlog, Kanban, Scrum et Shape Up, Backlog.md - l'outil, Beads, Boucle d'amélioration d'un agent, Boucle de Ralph, Branches courtes et worktrees pour agents, Browser Use, Chaîne d'approvisionnement des serveurs MCP et des skills, Checkpointing et reprise, Claude Agent SDK, Claude Squad, Claude-Code-Usage-Monitor, Cline, Code Mode, Cognee, Comparatif - Assistants de code IA, Comparatif - Automatisation no-code, Comparatif - Frameworks LLM, Comparatif - Frameworks text-to-SQL, Comparatif - Isolation d'exécution d'un agent, Comparatif - Mémoire pour agents, Comparatif - Plateformes LLM auto-hébergées, Context engineering, Continue, CrewAI, Cycle de vie d'un projet assisté par agent, Daytona, Deep Agents, Deep research, DeepSeek Harness, Dify, Développement piloté par la spécification, E2B, Excessive agency et lethal trifecta, Fichiers de contexte pour agents, Flowise, Garde-fous hors modèle, Generative UI, Goose, Graphiti, Harnais d'agent, Haystack, Hermes Agent, Human-in-the-loop, Inspect AI, Isolation par politique déclarative, Kilo Code, LLM & IA générative, LM Studio Bionic, LangChain, LangChain SQL agent, LangGraph, Langflow, Letta, LibreChat, LlamaIndex, Maka, Mem0, Modal, Multi-agent systems, Mémoire des agents, Obscura, Open Code Review, OpenAI Agents SDK, OpenClaw, OpenCode, OpenHands, OpenMAIC, OpenSandbox, OpenShell, OpenUI, OpenViking, Orca, PRD et user stories, Pattern - Agent sur LLM auto-hébergé, Pattern - RAG structuré graphe + human-in-the-loop, Ponytail, PraisonAI, Preuve formelle et assistant de preuve, PydanticAI, Quel skill pour quelle étape, Qwen Code, RAG agentique, Reliability patterns, Revue, tests et définition de terminé avec un agent, Rule - Projet assisté par agent, Référentiels de risques (OWASP, MITRE ATLAS), Sandboxing de code généré, Semantic Kernel, Serena, Skills d'Addy Osmani, Skills d'Anthropic, Skills de Matt Pocock, Sous-agents et isolation du contexte, Spec Kit, Strix, Superpowers, Sycophancy, Text-to-SQL, Tool use patterns, Vanna, Vibe coding contre ingénierie agentique, WrenAI, Zapier, Zoo Code, a2a-protocol, agent-loops, awesome-claude-code, bubblewrap, ccusage, fastmcp, freebuff, gumloop, i-have-adhd, mcp-protocol, n8n, open_deep_research, pi, pm-skills, sandbox-runtime, skills CLI, smolagents, swarm-forge, t3code)
+- `agents` (porté par : ADR et design docs, AGENTS.md - le format, Activepieces, Agent OS, Agent Skills - la spécification, Agent evaluation, Agent memory, Agent patterns, Agent skills, Agents, Agents de code, Agents de navigation web, Agno, AnythingLLM, Archify, Architecture deep agent, Assistants, AutoGen, BMAD, BMAD - la méthode, BMAD - tour complet des skills, Backlog, Kanban, Scrum et Shape Up, Backlog.md - l'outil, Beads, Boucle d'amélioration d'un agent, Boucle de Ralph, Branches courtes et worktrees pour agents, Browser Use, Chaîne d'approvisionnement des serveurs MCP et des skills, Checkpointing et reprise, Claude Agent SDK, Claude Squad, Claude-Code-Usage-Monitor, Cline, Code Mode, Cognee, Comparatif - Assistants de code IA, Comparatif - Automatisation no-code, Comparatif - Frameworks LLM, Comparatif - Frameworks text-to-SQL, Comparatif - Isolation d'exécution d'un agent, Comparatif - Mémoire pour agents, Comparatif - Plateformes LLM auto-hébergées, Context engineering, Continue, CrewAI, Cycle de vie d'un projet assisté par agent, Daytona, Deep Agents, Deep research, DeepSeek Harness, Dify, Développement piloté par la spécification, E2B, Excessive agency et lethal trifecta, Fichiers de contexte pour agents, Flowise, Garde-fous hors modèle, Generative UI, Goose, Graphiti, Harnais d'agent, Haystack, Hermes Agent, Human-in-the-loop, Inspect AI, Isolation par politique déclarative, Kilo Code, LLM & IA générative, LM Studio Bionic, LangChain, LangChain SQL agent, LangGraph, Langflow, Letta, LibreChat, LlamaIndex, Maka, Mem0, Modal, Multi-agent systems, Mémoire des agents, Obscura, Open Code Review, OpenAI Agents SDK, OpenClaw, OpenCode, OpenHands, OpenMAIC, OpenSandbox, OpenShell, OpenUI, OpenViking, Orca, PRD et user stories, Pattern - Agent sur LLM auto-hébergé, Pattern - RAG structuré graphe + human-in-the-loop, Ponytail, PraisonAI, Preuve formelle et assistant de preuve, PydanticAI, Quel skill pour quelle étape, Qwen Code, RAG agentique, Reliability patterns, Revue, tests et définition de terminé avec un agent, Rule - Projet assisté par agent, Référentiels de risques (OWASP, MITRE ATLAS), Sandboxing de code généré, Semantic Kernel, Serena, Skills d'Addy Osmani, Skills d'Anthropic, Skills de Matt Pocock, Sous-agents et isolation du contexte, Spec Kit, Strix, Superpowers, Sycophancy, Test d'intrusion, Text-to-SQL, Tool use patterns, Vanna, Vibe coding contre ingénierie agentique, WrenAI, Zapier, Zoo Code, a2a-protocol, agent-loops, awesome-claude-code, bubblewrap, ccusage, fastmcp, freebuff, gumloop, i-have-adhd, mcp-protocol, n8n, open_deep_research, pi, pm-skills, sandbox-runtime, skills CLI, smolagents, swarm-forge, t3code)
 - `alignment` (porté par : Comparatif - Fine-tuning LLM, Fine-tuning, GRPO, RL for LLMs, RLHF and DPO, Reasoning models, Reward modeling, Reward shaping and hacking, Récompense vérifiable (RLVR), Sycophancy, TRL, Vérificateur externe et loi de Goodhart)
 - `api-client` (porté par : Bruno, Comparatif - Clients d'API, Outils de développement, Postman, Web & API)
 - `array` (porté par : Comparatif - Manipulation de données, CuPy, DataFrames, JAX, numpy, xarray)
@@ -6920,7 +6945,7 @@
 - `multi-armed-bandit` (porté par : Exploration vs exploitation, Multi-armed bandits, Optimisation bayésienne)
 - `multimodal` (porté par : Apprentissage contrastif, Claude Video, ColPali, Embedding multimodal et modality gap, Image generation, LanceDB, Marqo, Médias, RAG visuel - retrouver des documents sans OCR, Speech models, Superwhisper, Video generation, Vision Language Models)
 - `multivariate` (porté par : Distance de Mahalanobis, Indicateurs de santé, Kats, MANOVA et tests multivariés, time-series-anomaly-detector)
-- `networking` (porté par : Accès distant, Accès distant derrière un NAT, Headscale, NetBird, Protocoles de l'atelier - MQTT, OPC UA et Modbus, Réseau, Sniffnet, Web-Check, WireGuard, Wireshark, croc, frp)
+- `networking` (porté par : Accès distant, Accès distant derrière un NAT, Analyse du trafic réseau, Détection d'intrusion, Headscale, NetBird, Protocoles de l'atelier - MQTT, OPC UA et Modbus, Réseau, Segmentation réseau et confiance zéro, Sniffnet, Web-Check, WireGuard, Wireshark, croc, frp)
 - `neural-rendering` (porté par : Rendu neuronal 3D & estimation de profondeur)
 - `normalizing-flow` (porté par : Anomalie visuelle par reconstruction, distillation et flux)
 - `nosql` (porté par : Apache Cassandra, Bases de données, Comparatif - Bases NoSQL, DBeaver, DataGrip, MongoDB, MongoDB Compass, Redis)
@@ -6953,7 +6978,7 @@
 - `query-engine` (porté par : OLTP, OLAP et lakehouse, Trino)
 - `ranking` (porté par : BM25, Learning to rank, Ranking metrics, Recherche d'information, Reranking, Systèmes de recommandation, Vespa, bm25s, rank-bm25, Évaluation de modèles)
 - `reasoning` (porté par : Calculs adaptatifs, Chain-of-Thought, Code and math benchmarks, Effort de raisonnement et courbe coût-qualité, GRPO, Modèles de langage, Reasoning models, Récompense vérifiable (RLVR))
-- `recon` (porté par : Sécurité, Web-Check)
+- `recon` (porté par : Sécurité, Test d'intrusion, Web-Check)
 - `red-teaming` (porté par : garak, promptfoo)
 - `regret-minimization` (porté par : Counterfactual Regret Minimization)
 - `relation-extraction` (porté par : Construction de graphes de connaissances)
@@ -6971,7 +6996,7 @@
 - `search` (porté par : Apache Solr, BM25, Bases de données, Comparatif - Moteurs de recherche, Elasticsearch, Hybrid retrieval, Index inversé, Lucene, Marqo, Meilisearch, OpenSearch, Recherche sémantique, Recherche vectorielle approximative, Typesense, Vespa, bm25s, rank-bm25, txtai)
 - `second-order` (porté par : Newton & quasi-Newton, Optimisation)
 - `secret-scanning` (porté par : Analyse de vulnérabilités, Gitleaks, Rule - Secrets hors du dépôt, Sécurité, Trivy)
-- `self-hosted` (porté par : Accès distant derrière un NAT, ActivityWatch, Airbyte, Alertmanager, Annotation de données, AnythingLLM, Apache DevLake, Apache NiFi, Apache Superset, Argo CD, Authelia, Authentik, Automatisation no-code, Beszel, CVAT, Caddy, Choisir un modèle d'embedding, Comparatif - BI auto-hébergée, Comparatif - CI-CD auto-hébergé, Comparatif - Plateformes LLM auto-hébergées, Comparatif - Registres d'images, Dataiku, Debezium, DeepSeek Harness, DeepWiki-Open, Dependency-Track, EMQX, Forgejo, Forges & CI-CD, Gestion des secrets, GitLab CE, HAProxy, Harbor, Headscale, Honeytokens, Indra OCR, Infinity, Jaeger, Jenkins, Kafka, Kanboard, Keycloak, Kimai, Kroki, Kubeflow, Kubernetes, Label Studio, LibreChat, Licences de modèles open weights, Meilisearch, Metabase, Mosquitto, NATS, NetBird, Netdata, Nginx, Node-RED, Observabilité, Open WebUI, OpenBao, OpenMAIC, OpenSandbox, OpenShell, OpenTelemetry, PR-Agent, Pipelines CI-CD on-prem — runners, secrets et artefacts, Podman, Prometheus, RAG documentaire on-prem - clé en main ou assemblé, RAGFlow, RabbitMQ, Redmine, Redpanda, Reverse proxy et TLS, Stirling PDF, Stockage, Surya, Tempo, Text Embeddings Inference, Traefik, Typesense, Uptime Kuma, VictoriaMetrics, Vikunja, Web-Check, Wekan, WireGuard, Woodpecker CI, Zabbix, Zot, changedetection.io, croc, frp, k3s, lakeFS, olmOCR)
+- `self-hosted` (porté par : Accès distant derrière un NAT, ActivityWatch, Airbyte, Alertmanager, Annotation de données, AnythingLLM, Apache DevLake, Apache NiFi, Apache Superset, Argo CD, Authelia, Authentik, Automatisation no-code, Beszel, CVAT, Caddy, Choisir un modèle d'embedding, Comparatif - BI auto-hébergée, Comparatif - CI-CD auto-hébergé, Comparatif - Plateformes LLM auto-hébergées, Comparatif - Registres d'images, Dataiku, Debezium, DeepSeek Harness, DeepWiki-Open, Dependency-Track, EMQX, Forgejo, Forges & CI-CD, Gestion des secrets, GitLab CE, HAProxy, Harbor, Headscale, Honeytokens, Indra OCR, Infinity, Jaeger, Jenkins, Kafka, Kanboard, Keycloak, Kimai, Kroki, Kubeflow, Kubernetes, Label Studio, LibreChat, Licences de modèles open weights, Meilisearch, Metabase, Mosquitto, NATS, NetBird, Netdata, Nginx, Node-RED, Observabilité, Open WebUI, OpenBao, OpenMAIC, OpenSandbox, OpenShell, OpenTelemetry, PR-Agent, Pipelines CI-CD on-prem — runners, secrets et artefacts, Podman, Prometheus, RAG documentaire on-prem - clé en main ou assemblé, RAGFlow, RabbitMQ, Redmine, Redpanda, Reverse proxy et TLS, Segmentation réseau et confiance zéro, Stirling PDF, Stockage, Surya, Tempo, Text Embeddings Inference, Traefik, Typesense, Uptime Kuma, VictoriaMetrics, Vikunja, Web-Check, Wekan, WireGuard, Woodpecker CI, Zabbix, Zot, changedetection.io, croc, frp, k3s, lakeFS, olmOCR)
 - `self-supervised` (porté par : Anomalie acoustique, Apprentissage auto-supervisé en vision, Apprentissage contrastif, Dinomaly, Modèles de fondation vision, Pré-entraînement, affinage et apprentissage en contexte)
 - `sequential-analysis` (porté par : Sequential testing)
 - `serialization` (porté par : API REST, GraphQL et gRPC, Apache Arrow, Avro)
@@ -6998,10 +7023,10 @@
 - `text-to-sql` (porté par : Comparatif - Frameworks text-to-SQL, Couche sémantique, DB-GPT, Interroger un graphe en langage naturel, LangChain SQL agent, LlamaIndex NLSQLTableQueryEngine, Text-to-SQL, Vanna, WrenAI)
 - `thresholding` (porté par : Merlion, Pattern - Détection d'anomalies en deux étages, Politique de maintenance et coût, Rule - Entraîner sur du normal vérifié, Rule - Évaluer une anomalie par événement, pas par point, Score et seuil d'alerte, time-series-anomaly-detector)
 - `timeseries` (porté par : ARIMA SARIMA, Anomalies multivariées par apprentissage profond, Autocorrelation, Bases de données, CausalImpact, Causalité de Granger, Cause racine d'une anomalie, Comparatif - Bases temporelles, Comparatif - Détection d'anomalies en séries temporelles, Comparatif - Forecasting, Contrôle statistique de procédé (SPC), DeepOD, Détection d'anomalies en ligne, Détection de ruptures, Expliquer une anomalie (contribution des capteurs), Exponential smoothing, Forecasting framing, Forecasting metrics, Foundation models et anomalies de séries, Foundation models pour séries temporelles, Hierarchical forecasting, InfluxDB, Intermittent demand, Kats, LSTM et réseaux récurrents, Maintenance prédictive et RUL, Merlion, OEE et rendement global, Orion, Prophet, RUL par apprentissage profond, STUMPY, Santé de batterie (SOH et RUL), Stationarity, Séries temporelles, TSB-AD, Time series anomaly detection, Time series feature engineering, TimescaleDB, Walk-forward CV, aeon, darts, neuralforecast, pmdarima, ruptures, sktime, statsforecast, time-series-anomaly-detector, tsfresh)
-- `tls` (porté par : Caddy, HAProxy, Nginx, Reverse proxies, Reverse proxy et TLS, Traefik)
+- `tls` (porté par : Analyse du trafic réseau, Caddy, HAProxy, Nginx, Reverse proxies, Reverse proxy et TLS, Traefik)
 - `token-optimization` (porté par : Gitingest, Headroom, Repomix)
 - `tracing` (porté par : Comparatif - Observabilité LLM, Helicone, Jaeger, Journalisation structurée et traçabilité, LLM observability, LangSmith, Langfuse, Métriques, logs et traces, Observabilité des LLM, OpenTelemetry, Phoenix Arize, Tempo, TruLens)
-- `traffic-analysis` (porté par : Réseau, Sniffnet, Wireshark)
+- `traffic-analysis` (porté par : Analyse du trafic réseau, Détection d'intrusion, Réseau, Sniffnet, Wireshark)
 - `transformers` (porté par : Anomalies multivariées par apprentissage profond, Apprentissage profond, Architectures hybrides LLM, Attention Residuals, Attention linéaire, Calculs adaptatifs, Comparatif - Explicabilité, Flash Attention and efficient attention, Foundation models pour séries temporelles, Généalogie des modèles de langage (2011-GPT-3), HuggingFace, Interprétabilité, Mixture of Experts, Multi-Token Prediction, Multi-head Latent Attention, Positional encoding, Pré-entraînement, affinage et apprentissage en contexte, RUL par apprentissage profond, Segment Anything (SAM), Self-attention, TRL, Transformer architectures, Vision Language Models, Vision Transformers (ViT))
 - `tree-based` (porté par : AdaBoost, Arbres de décision, CatBoost, Comparatif - Boosting, Extra Trees, Gradient Boosting (GBDT), Isolation Forest, LightGBM, Random Forest, Tabulaire, XGBoost)
 - `type-checker` (porté par : Comparatif - Vérificateurs de types Python, Pyright, Qualité du code, Typage statique en Python, mypy)
@@ -7012,7 +7037,7 @@
 - `version-control` (porté par : Aider, Branches courtes et worktrees pour agents, Bruno, Claude Squad, Commitizen, Comparatif - Clients d'API, Forgejo, Forges & CI-CD, GitLab CE, Notebooks, Notebooks-as-code, Orca, Rule - Commits conventionnels et versions automatiques, Rule - Git et identité, Vibe Kanban, git-cliff, jupytext, python-semantic-release, release-please, swarm-forge)
 - `video-editing` (porté par : Médias, OpenCut)
 - `vision-language` (porté par : Anomalie visuelle zero-shot et few-shot, AnomalyCLIP, ColPali, Embedding multimodal et modality gap, MinerU, Modèles de fondation vision, OCR classique vs modèles vision-langage pour documents, OCR vision-langage en une passe avec grounding, RAG visuel - retrouver des documents sans OCR, Surya, Vision Language Models, olmOCR)
-- `vulnerability-scanning` (porté par : Analyse de vulnérabilités, Comparatif - Scanners de sécurité, Dependency-Track, Grype, Supply chain logicielle et SBOM, Sécurité, Trivy)
+- `vulnerability-scanning` (porté par : Analyse de vulnérabilités, Comparatif - Scanners de sécurité, Dependency-Track, Grype, Supply chain logicielle et SBOM, Sécurité, Test d'intrusion, Trivy)
 - `wavelet` (porté par : Comparatif - Traitement du signal, Ondelettes, PyWavelets, Signal & audio, Traitement)
 - `web-framework` (porté par : API REST, GraphQL et gRPC, Comparatif - Apps data & démos ML, Comparatif - Frontends web légers, Dash, FastAPI, Flask, Gradio, Programmation asynchrone en Python, Server-Sent Events & streaming LLM, Shiny for Python, Streamlit, Uvicorn, Web & API)
 - `whiteboard` (porté par : Comparatif - Diagrammes, Design & diagrammes, Diagrammes, Excalidraw)

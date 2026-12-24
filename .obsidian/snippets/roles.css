@@ -812,7 +812,7 @@
   [data-path="Web & API/public-apis.md"]
 ) { --role-color: var(--role-brique); }
 
-/* notion : 484 */
+/* notion : 489 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Bases de données/Bases de graphes/Bases graphe — modèles et langages de requête.md"],
   [data-path="Bases de données/Migrations de schéma.md"],
@@ -861,6 +861,7 @@
   [data-path="LLM & IA générative/Agents de code/BMAD - tour complet des skills.md"],
   [data-path="LLM & IA générative/Agents/Agent patterns.md"],
   [data-path="LLM & IA générative/Agents/Agent skills.md"],
+  [data-path="LLM & IA générative/Agents/Agents de navigation web.md"],
   [data-path="LLM & IA générative/Agents/Architecture deep agent.md"],
   [data-path="LLM & IA générative/Agents/Boucle d'amélioration d'un agent.md"],
   [data-path="LLM & IA générative/Agents/Checkpointing et reprise.md"],
@@ -1227,6 +1228,9 @@
   [data-path="Outils de développement/Packaging Python et environnements reproductibles.md"],
   [data-path="Outils de développement/Qualité du code/Typage statique en Python.md"],
   [data-path="Réseau/Accès distant/Accès distant derrière un NAT.md"],
+  [data-path="Réseau/Accès distant/Segmentation réseau et confiance zéro.md"],
+  [data-path="Réseau/Analyse du trafic réseau.md"],
+  [data-path="Réseau/Détection d'intrusion.md"],
   [data-path="Signal & audio/Traitement/Analyse vibratoire.md"],
   [data-path="Signal & audio/Traitement/Filtrage numérique.md"],
   [data-path="Signal & audio/Traitement/Ondelettes.md"],
@@ -1281,6 +1285,7 @@
   [data-path="Statistiques & inférence/Tests & estimation/Tests non paramétriques.md"],
   [data-path="Stockage/Stockage objet et API S3.md"],
   [data-path="Sécurité/Analyse de vulnérabilités/Supply chain logicielle et SBOM.md"],
+  [data-path="Sécurité/Analyse de vulnérabilités/Test d'intrusion.md"],
   [data-path="Sécurité/Authentification/OAuth2 et OpenID Connect.md"],
   [data-path="Sécurité/Gestion des secrets.md"],
   [data-path="Sécurité/Honeytokens.md"],

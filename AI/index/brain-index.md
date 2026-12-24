@@ -1,7 +1,7 @@
 # Index — DevBrain
 
 > Document généré par `AI/scripts/build_index.py`. Ne pas éditer à la main.
-> 1276 pages actives. Réservoir v1 (0 pages Wiki) : référence, non indexé.
+> 1281 pages actives. Réservoir v1 (0 pages Wiki) : référence, non indexé.
 
 ## Briques — ce qu'on déploie ou importe
 
@@ -949,6 +949,7 @@
 - **Agent patterns** — domaines : ai-eng · alias : patrons d'agents, agent design patterns, agentic patterns
 - **Agent skills** — domaines : ai-eng · alias : skill, skills, agent skill, mémoire procédurale, procedural memory, SKILL.md
 - **agent-loops** — domaines : ai-eng · alias : agent loop, boucle d'agent, boucle perception-action, agentic loop
+- **Agents de navigation web** — domaines : ai-eng · alias : agent de navigation, agent navigateur, browser agent, web agent, computer use, agents qui naviguent sur le web
 - **Architecture deep agent** — domaines : ai-eng · alias : deep agent, agent profond, agents profonds, agents à planification
 - **Boucle d'amélioration d'un agent** — domaines : ai-eng, ml-eng · alias : auto-amélioration récursive, recursive self-improvement, RSI, auto-amélioration d'un agent, boucle d'auto-amélioration, scaffold improvement, évolution dirigée
 - **Checkpointing et reprise** — domaines : ai-eng · alias : checkpointing, checkpoint, point de reprise, reprise après panne, durable execution, exécution durable, idempotence des outils d'agent, rejeu d'un nœud
@@ -1375,6 +1376,11 @@
 
 ### network/acces-distant
 - **Accès distant derrière un NAT** — domaines : infra-ops · alias : accès distant, traversée de NAT, VPN maillé, tunnel inverse
+- **Segmentation réseau et confiance zéro** — domaines : infra-ops · alias : segmentation du réseau, segmentation réseau, cloisonnement réseau, VLAN, microsegmentation, confiance zéro, zero trust, ZTNA
+
+### network/analyse
+- **Analyse du trafic réseau** — domaines : infra-ops · alias : analyse de trafic, capture de paquets, analyse de flux, NetFlow, IPFIX, sniffing, pcap
+- **Détection d'intrusion** — domaines : infra-ops · alias : IDS, IPS, NIDS, HIDS, IDPS, système de détection d'intrusion, détection d'intrusions
 
 ### observability/supervision
 - **Journalisation structurée et traçabilité** — domaines : infra-ops, mlops · alias : logs structurés, structured logging, logging Python, structlog, loguru, identifiant de corrélation, correlation id, canonical log lines, wide events, journalisation, syslog
@@ -1383,6 +1389,7 @@
 
 ### security/analyse
 - **Supply chain logicielle et SBOM** — domaines : infra-ops, mlops · alias : sbom, software bill of materials, supply chain logicielle, chaîne d'approvisionnement logicielle, vex, cyclonedx, spdx, nomenclature logicielle, provenance
+- **Test d'intrusion** — domaines : infra-ops, ai-eng · alias : pentest, penetration testing, test de pénétration, tests d'intrusion, pentesting
 
 ### security/auth
 - **OAuth2 et OpenID Connect** — domaines : infra-ops, ai-eng · alias : oauth2, oauth 2.0, oidc, openid connect, authorization code pkce, jeton d'accès, id token

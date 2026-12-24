@@ -1,7 +1,7 @@
 # Carte — DevBrain
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 1177 pages décrites dans 22 dossiers. À lire d'abord : le fichier du dossier voulu détaille chaque page.
+> 1182 pages décrites dans 22 dossiers. À lire d'abord : le fichier du dossier voulu détaille chaque page.
 
 - **Automatisation no-code** — 5 briques · 1 comparatif → [détail](carte/Automatisation%20no-code.md)
 - **Bases de données** — 72 briques · 18 notions · 12 comparatifs → [détail](carte/Bases%20de%20donn%C3%A9es.md)
@@ -30,8 +30,8 @@
   - Forges & CI-CD — 6 briques · 1 notion · 1 comparatif
 - **Documents** — 2 briques → [détail](carte/Documents.md)
 - **Interfaces & apps data** — 4 briques · 2 comparatifs → [détail](carte/Interfaces%20%26%20apps%20data.md)
-- **LLM & IA générative** — 107 briques · 100 notions · 10 comparatifs → [1/2](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md) · [2/2](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
-  - Agents — 13 briques · 16 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
+- **LLM & IA générative** — 107 briques · 101 notions · 10 comparatifs → [1/2](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md) · [2/2](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
+  - Agents — 13 briques · 17 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
   - Agents de code — 26 briques · 2 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
   - Assistants — 8 briques · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
   - Fine-tuning — 5 briques · 12 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
@@ -78,8 +78,8 @@
   - Qualité du code — 5 briques · 1 notion · 1 comparatif
 - **Patterns** — 10 patterns → [détail](carte/Patterns.md)
 - **Rules** — 14 règles → [détail](carte/Rules.md)
-- **Réseau** — 7 briques · 1 notion · 1 comparatif → [détail](carte/R%C3%A9seau.md)
-  - Accès distant — 4 briques · 1 notion · 1 comparatif
+- **Réseau** — 7 briques · 4 notions · 1 comparatif → [détail](carte/R%C3%A9seau.md)
+  - Accès distant — 4 briques · 2 notions · 1 comparatif
 - **Signal & audio** — 3 briques · 6 notions · 1 comparatif → [détail](carte/Signal%20%26%20audio.md)
   - Traitement — 2 briques · 6 notions · 1 comparatif
 - **Statistiques & inférence** — 10 briques · 46 notions · 1 comparatif → [détail](carte/Statistiques%20%26%20inf%C3%A9rence.md)
@@ -89,8 +89,8 @@
   - Probabilités — 9 notions
   - Tests & estimation — 4 briques · 14 notions · 1 comparatif
 - **Stockage** — 12 briques · 1 notion · 1 comparatif → [détail](carte/Stockage.md)
-- **Sécurité** — 25 briques · 15 notions · 3 comparatifs → [détail](carte/S%C3%A9curit%C3%A9.md)
-  - Analyse de vulnérabilités — 6 briques · 1 notion · 1 comparatif
+- **Sécurité** — 25 briques · 16 notions · 3 comparatifs → [détail](carte/S%C3%A9curit%C3%A9.md)
+  - Analyse de vulnérabilités — 6 briques · 2 notions · 1 comparatif
   - Authentification — 5 briques · 1 notion · 1 comparatif
   - Systèmes IA — 10 briques · 11 notions · 1 comparatif
 - **Web & API** — 10 briques · 3 notions · 1 comparatif → [détail](carte/Web%20%26%20API.md)

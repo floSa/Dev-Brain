@@ -9,8 +9,8 @@ pitch: Axe métier **Infrastructure & Ops** (`infra-ops`) — explorer par sous-
 <!-- AUTO:START -->
 Axe métier **Infrastructure & Ops** (`infra-ops`) — explorer par sous-domaine, puis descendre via le graphe local.
 
-- [[Sécurité]] — 13 page(s)
-- [[Réseau]] — 7 page(s)
+- [[Sécurité]] — 14 page(s)
+- [[Réseau]] — 10 page(s)
 - [[DevOps]] — 3 page(s)
 - [[Observabilité]] — 3 page(s)
 - [[Data & pipelines]] — 2 page(s)

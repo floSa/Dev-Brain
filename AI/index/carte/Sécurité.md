@@ -1,7 +1,7 @@
 # Sécurité — carte
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 43 pages, chacune avec son chemin et une ligne.
+> 44 pages, chacune avec son chemin et une ligne.
 > Couvre : Analyse de vulnérabilités, Authentification, Systèmes IA.
 
 ## Au niveau du dossier
@@ -20,6 +20,7 @@
 - [[Strix]] · brique · `Sécurité/Analyse de vulnérabilités/Strix.md` — Outil de test d'intrusion par agents LLM (Apache-2.0, Python) — attaque une application depuis son code, son URL ou son contrat d'API, dans un bac à sable…
 - [[Trivy]] · brique · `Sécurité/Analyse de vulnérabilités/Trivy.md` — Scanner tout-en-un d'Aqua Security (Apache-2.0, Go) : vulnérabilités, secrets, configurations IaC et licences d'une image, d'un dépôt, d'un système de fichiers…
 - [[Supply chain logicielle et SBOM]] · notion · `Sécurité/Analyse de vulnérabilités/Supply chain logicielle et SBOM.md` — Un SBOM (Software Bill of Materials) est la liste des composants qu'un logiciel contient, avec leurs versions et leurs relations de dépendance.
+- [[Test d'intrusion]] · notion · `Sécurité/Analyse de vulnérabilités/Test d'intrusion.md` — Un test d'intrusion (pentest) imite un attaquant, avec l'accord du propriétaire, pour trouver les failles avant lui.
 - [[Comparatif - Scanners de sécurité]] · comparatif · `Sécurité/Analyse de vulnérabilités/Comparatif - Scanners de sécurité.md` — l'usage (composants d'une image ou d'un dépôt, secrets, code source, suivi dans la durée), le fonctionnement hors ligne, la licence de ce que l'outil charge en…
 
 ## Authentification

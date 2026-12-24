@@ -1,7 +1,7 @@
 # LLM & IA générative — carte (1 sur 2)
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 115 pages, chacune avec son chemin et une ligne.
+> 116 pages, chacune avec son chemin et une ligne.
 > Couvre : Agents, Agents de code, Assistants, Fine-tuning, Modèles de langage.
 
 ## Au niveau du dossier
@@ -39,6 +39,7 @@
 - [[Agent patterns]] · notion · `LLM & IA générative/Agents/Agent patterns.md` — Catalogue des structures récurrentes pour bâtir un agent LLM : comment enchaîner raisonnement, appels d'outils et décisions pour accomplir une tâche.
 - [[Agent skills]] · notion · `LLM & IA générative/Agents/Agent skills.md` — Un skill est une procédure réutilisable donnée à un agent : des instructions rédigées, éventuellement accompagnées de scripts, de gabarits et de ressources…
 - [[agent-loops]] · notion · `LLM & IA générative/Agents/agent-loops.md` — La boucle qui fait tourner un agent : le LLM observe, décide d'une action (souvent un appel d'outil), lit le résultat, recommence — jusqu'à une condition…
+- [[Agents de navigation web]] · notion · `LLM & IA générative/Agents/Agents de navigation web.md` — Un agent de navigation est un modèle de langage qui pilote un vrai navigateur.
 - [[Architecture deep agent]] · notion · `LLM & IA générative/Agents/Architecture deep agent.md` — Un deep agent est un agent conçu pour les tâches longues et à plusieurs étapes — recherche, rédaction, développement — qu'une boucle ReAct nue ne mène pas au…
 - [[Boucle d'amélioration d'un agent]] · notion · `LLM & IA générative/Agents/Boucle d'amélioration d'un agent.md` — Une boucle d'amélioration d'un agent est un dispositif où un agent propose des changements à son propre échafaudage (code, prompts, outils, algorithmes), les…
 - [[Checkpointing et reprise]] · notion · `LLM & IA générative/Agents/Checkpointing et reprise.md` — Un checkpoint est un instantané de l'état d'un agent, pris à un point précis de l'exécution, qui permet de reprendre là où l'on s'est arrêté après une panne…

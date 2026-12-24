@@ -27,7 +27,7 @@
     "Web & API"
   ],
   "scope": "v2-only (réservoir v1 exclu)",
-  "count": 1276,
+  "count": 1281,
   "tags_index": {
     "ab-testing": [
       "A/B testing",
@@ -87,6 +87,7 @@
       "Agent skills",
       "Agents",
       "Agents de code",
+      "Agents de navigation web",
       "Agno",
       "AnythingLLM",
       "Archify",
@@ -194,6 +195,7 @@
       "Strix",
       "Superpowers",
       "Sycophancy",
+      "Test d'intrusion",
       "Text-to-SQL",
       "Tool use patterns",
       "Vanna",
@@ -310,6 +312,7 @@
       "Détection d'anomalies",
       "Détection d'anomalies en ligne",
       "Détection d'anomalies visuelle",
+      "Détection d'intrusion",
       "Détection d'outliers multivariée",
       "Détection d'outliers univariée",
       "Détection de ruptures",
@@ -3037,10 +3040,13 @@
     "networking": [
       "Accès distant",
       "Accès distant derrière un NAT",
+      "Analyse du trafic réseau",
+      "Détection d'intrusion",
       "Headscale",
       "NetBird",
       "Protocoles de l'atelier - MQTT, OPC UA et Modbus",
       "Réseau",
+      "Segmentation réseau et confiance zéro",
       "Sniffnet",
       "Web-Check",
       "WireGuard",
@@ -3546,6 +3552,7 @@
       "Projections"
     ],
     "prompt-injection": [
+      "Agents de navigation web",
       "Excessive agency et lethal trifecta",
       "Prompt injection",
       "Systèmes IA",
@@ -3737,6 +3744,7 @@
     ],
     "recon": [
       "Sécurité",
+      "Test d'intrusion",
       "Web-Check"
     ],
     "red-teaming": [
@@ -4215,6 +4223,7 @@
       "Redmine",
       "Redpanda",
       "Reverse proxy et TLS",
+      "Segmentation réseau et confiance zéro",
       "Stirling PDF",
       "Stockage",
       "Surya",
@@ -4705,6 +4714,7 @@
       "tsfresh"
     ],
     "tls": [
+      "Analyse du trafic réseau",
       "Caddy",
       "HAProxy",
       "Nginx",
@@ -4730,6 +4740,7 @@
       "Agent patterns",
       "Agent skills",
       "Agents",
+      "Agents de navigation web",
       "Agno",
       "Architecture deep agent",
       "AutoGen",
@@ -4780,6 +4791,8 @@
       "TruLens"
     ],
     "traffic-analysis": [
+      "Analyse du trafic réseau",
+      "Détection d'intrusion",
       "Réseau",
       "Sniffnet",
       "Wireshark"
@@ -5011,6 +5024,7 @@
       "Comparatif - Accès distant",
       "Headscale",
       "NetBird",
+      "Segmentation réseau et confiance zéro",
       "WireGuard"
     ],
     "vulnerability-scanning": [
@@ -5020,6 +5034,7 @@
       "Grype",
       "Supply chain logicielle et SBOM",
       "Sécurité",
+      "Test d'intrusion",
       "Trivy"
     ],
     "wavelet": [
@@ -5045,6 +5060,7 @@
       "Web & API"
     ],
     "web-scraping": [
+      "Agents de navigation web",
       "Browser Use",
       "Comparatif - Scraping",
       "Crawlee",
@@ -14710,6 +14726,35 @@
         "llm",
         "tool-use",
         "context-engineering"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "LLM & IA générative/Agents/Agents de navigation web.md",
+      "nom": "Agents de navigation web",
+      "alias": [
+        "agent de navigation",
+        "agent navigateur",
+        "browser agent",
+        "web agent",
+        "computer use",
+        "agents qui naviguent sur le web"
+      ],
+      "role": "notion",
+      "categorie": "llm/agents",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "ai-eng"
+      ],
+      "pitch": null,
+      "tags": [
+        "agents",
+        "tool-use",
+        "web-scraping",
+        "prompt-injection"
       ],
       "alternatives": null,
       "complements": null,
@@ -36360,6 +36405,36 @@
       "maturite": "production"
     },
     {
+      "path": "Réseau/Accès distant/Segmentation réseau et confiance zéro.md",
+      "nom": "Segmentation réseau et confiance zéro",
+      "alias": [
+        "segmentation du réseau",
+        "segmentation réseau",
+        "cloisonnement réseau",
+        "VLAN",
+        "microsegmentation",
+        "confiance zéro",
+        "zero trust",
+        "ZTNA"
+      ],
+      "role": "notion",
+      "categorie": "network/acces-distant",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": null,
+      "tags": [
+        "networking",
+        "vpn",
+        "self-hosted"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
       "path": "Réseau/Accès distant/WireGuard.md",
       "nom": "WireGuard",
       "alias": [
@@ -36411,6 +36486,64 @@
       ],
       "complements": [],
       "maturite": "production"
+    },
+    {
+      "path": "Réseau/Analyse du trafic réseau.md",
+      "nom": "Analyse du trafic réseau",
+      "alias": [
+        "analyse de trafic",
+        "capture de paquets",
+        "analyse de flux",
+        "NetFlow",
+        "IPFIX",
+        "sniffing",
+        "pcap"
+      ],
+      "role": "notion",
+      "categorie": "network/analyse",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": null,
+      "tags": [
+        "networking",
+        "traffic-analysis",
+        "tls"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "Réseau/Détection d'intrusion.md",
+      "nom": "Détection d'intrusion",
+      "alias": [
+        "IDS",
+        "IPS",
+        "NIDS",
+        "HIDS",
+        "IDPS",
+        "système de détection d'intrusion",
+        "détection d'intrusions"
+      ],
+      "role": "notion",
+      "categorie": "network/analyse",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": null,
+      "tags": [
+        "networking",
+        "traffic-analysis",
+        "anomaly-detection"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
     },
     {
       "path": "Réseau/Réseau.md",
@@ -39260,6 +39393,34 @@
         "sbom",
         "supply-chain",
         "vulnerability-scanning"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "Sécurité/Analyse de vulnérabilités/Test d'intrusion.md",
+      "nom": "Test d'intrusion",
+      "alias": [
+        "pentest",
+        "penetration testing",
+        "test de pénétration",
+        "tests d'intrusion",
+        "pentesting"
+      ],
+      "role": "notion",
+      "categorie": "security/analyse",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "infra-ops",
+        "ai-eng"
+      ],
+      "pitch": null,
+      "tags": [
+        "vulnerability-scanning",
+        "recon",
+        "agents"
       ],
       "alternatives": null,
       "complements": null,
