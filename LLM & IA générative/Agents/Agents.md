@@ -32,6 +32,7 @@ tags: [agents, multi-agent, tool-use, agent-memory, llm]
 - Trop d'outils ou de résultats intermédiaires dans le contexte → [[Code Mode]] : le modèle écrit un script qui les appelle, dans un bac à sable.
 - Une tâche longue qui déborde la fenêtre, avec fichiers et sous-agents déjà câblés, sur le modèle de son choix → [[Deep Agents]].
 - Le même harnais que Claude Code, embarqué dans mon application, sur Claude uniquement → [[Claude Agent SDK]].
+- Faire agir un agent dans un navigateur, et savoir quand un simple script suffit → [[Agents de navigation web]], puis [[Browser Use]].
 - Un agent de recherche approfondie à étudier de bout en bout → [[open_deep_research]], en sachant que son dépôt est archivé ; pour construire, partir de [[Deep Agents]].
 - Une équipe d'agents à rôles, vite montée → [[CrewAI]].
 - Déclarer agents et tâches en YAML sans écrire de code → [[PraisonAI]].
@@ -48,6 +49,7 @@ tags: [agents, multi-agent, tool-use, agent-memory, llm]
 - [[Agent patterns]] — domaines : ai-eng
 - [[Agent skills]] — domaines : ai-eng
 - [[agent-loops]] — domaines : ai-eng
+- [[Agents de navigation web]] — domaines : ai-eng
 - [[Architecture deep agent]] — domaines : ai-eng
 - [[Boucle d'amélioration d'un agent]] — domaines : ai-eng, ml-eng
 - [[Checkpointing et reprise]] — domaines : ai-eng

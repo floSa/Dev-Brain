@@ -20,10 +20,12 @@ tags: [vpn, networking]
 - Quelques machines, une adresse joignable → [[WireGuard]].
 - Une équipe ou un parc → [[Headscale]] ou [[NetBird]] ([[Comparatif - Accès distant]]).
 - Un seul service à publier → [[frp]].
+- Décider qui accède à quoi, et isoler les appareils peu sûrs → [[Segmentation réseau et confiance zéro]].
 
 <!-- AUTO:START -->
 ### Notions
 - [[Accès distant derrière un NAT]] — domaines : infra-ops
+- [[Segmentation réseau et confiance zéro]] — domaines : infra-ops
 
 ### Briques
 - [[frp]] — Tunnel inverse (Apache-2.0) : publier un service placé derrière un NAT à travers un serveur joignable, en TCP, UDP, HTTP ou HTTPS.
