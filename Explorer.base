@@ -7,7 +7,9 @@ properties:
   note.pitch:
     displayName: En une phrase
   note.categorie:
-    displayName: Rayon
+    displayName: Thème
+  file.folder:
+    displayName: Dossier
   note.famille:
     displayName: Nature
   note.maturite:
@@ -15,7 +17,7 @@ properties:
   note.alternatives:
     displayName: Alternatives
 views:
-  - type: cards
+  - type: table
     name: Au hasard
     filters:
       and:
@@ -29,14 +31,18 @@ views:
       - property: formula.hasard
         direction: ASC
     limit: 12
+    rowHeight: tall
+    columnSize:
+      file.name: 170
+      note.pitch: 520
   - type: table
-    name: Outils par rayon
+    name: Outils par dossier
     filters:
       and:
         - role == "brique"
         - maturite != "deprecated"
     groupBy:
-      property: categorie
+      property: file.folder
       direction: ASC
     order:
       - file.name

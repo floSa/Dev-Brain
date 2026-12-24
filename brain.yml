@@ -3001,7 +3001,7 @@ racine:
       role_editorial: vues
       motif: >
         Les vues transverses pour parcourir le vault (outils au hasard, outils
-        par rayon, wiki, comparatifs, abandonnes). Elle embarque Explorer.base et
+        par dossier, wiki, comparatifs, abandonnes). Elle embarque Explorer.base et
         ne cite pas les hubs : c est Home.md qui aiguille.
 
     - fichier: Inbox.md

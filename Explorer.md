@@ -5,9 +5,13 @@ tags: [meta]
 
 # Explorer
 
-Dans l'arborescence : **bleu** = outil ou package, **vert** = page wiki, **rouge** = comparatif, **orange** = page d'accueil d'un dossier. Barré = outil abandonné.
+Mode d'emploi en images : [[guide-obsidian|se repérer dans le DevBrain]].
 
-Le bouton de vue du tableau, en haut à gauche, change de liste : *Au hasard* (12 outils tirés à chaque ouverture), *Outils par rayon*, *Wiki par dossier*, *Comparatifs*, *Outils abandonnés*.
+- [[Explorer.base#Au hasard|12 outils au hasard]] — pour retomber sur ce qu'on a oublié ; la liste change à chaque ouverture
+- [[Explorer.base#Outils par dossier|Tous les outils, par dossier]]
+- [[Explorer.base#Wiki par dossier|Tout le wiki, par dossier]]
+- [[Explorer.base#Comparatifs|Tous les comparatifs]]
+- [[Explorer.base#Outils abandonnés|Les outils abandonnés]], avec leurs remplaçants
 
 ![[Explorer.base]]
 

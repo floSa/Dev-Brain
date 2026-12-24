@@ -1,10 +1,12 @@
 # À garder ouvert dans le panneau de droite : la liste suit la page affichée au centre.
+formulas:
+  type: 'if(role == "brique", "Outil", if(role == "notion", "Wiki", if(role == "hub", "Dossier", if(role == "comparatif", "Comparatif", "Règle ou pattern"))))'
 properties:
   file.name:
     displayName: Page
   note.pitch:
     displayName: En une phrase
-  note.role:
+  formula.type:
     displayName: Type
 views:
   - type: table
@@ -17,7 +19,7 @@ views:
             - file.hasLink(this.file)
             - this.file.hasLink(file)
     groupBy:
-      property: role
+      property: formula.type
       direction: ASC
     order:
       - file.name
@@ -25,10 +27,10 @@ views:
     sort:
       - property: file.name
         direction: ASC
-    rowHeight: tall
+    rowHeight: medium
     columnSize:
       file.name: 150
-      note.pitch: 380
+      note.pitch: 500
   - type: table
     name: Même dossier
     filters:
@@ -37,7 +39,7 @@ views:
         - file.folder == this.file.folder
         - file.path != this.file.path
     groupBy:
-      property: role
+      property: formula.type
       direction: ASC
     order:
       - file.name
@@ -45,7 +47,7 @@ views:
     sort:
       - property: file.name
         direction: ASC
-    rowHeight: tall
+    rowHeight: medium
     columnSize:
       file.name: 150
-      note.pitch: 380
+      note.pitch: 500
