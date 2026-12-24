@@ -34,7 +34,7 @@ Qdrant dans `Bases de données/Vectoriel/` détermine, sans rien deviner :
 | # | À mettre à jour | Comment il est trouvé | Qui le fait |
 |---|---|---|---|
 | **P1** | Le hub du dossier — `Vectoriel/Vectoriel.md` | c'est le dossier d'accueil | **généré** (zone AUTO) + corps à relire |
-| **P2** | Les hubs parents — `Bases de données/Bases de données.md` | remontée de chemin | **généré** (zone AUTO) + corps à relire |
+| **P2** | Les hubs parents — `Bases de données/Bases de données.md` | remontée de chemin ; `Home.md` | **généré** (zone AUTO) + corps à relire ; ligne « — N briques » de `Home.md` **à écrire** (`uv run AI/scripts/audit_inventaire.py \| grep N3`) |
 | **P3** | Le comparatif du dossier — la **page** `role: comparatif`, et le `.base` qu'elle embarque | `ls "<dossier>"/'Comparatif - '*` — les deux fichiers portent le même nom | vue : **automatique** (le `.base` filtre par `categorie`) ; puce de « Ce qui départage » dans la **page** : **à écrire**. Si le comparatif est **créé**, il a un consommateur de plus : le hub `Comparatifs/Comparatifs.md` — zone AUTO **générée**, et son `## Voir aussi` **à écrire** |
 | **P4** | La notion du sujet | le `role: notion` du sujet, dans le même `ls` | **à écrire**, dans les deux sens |
 | **P5** | Les briques pairs — les autres `role: brique` du dossier | `ls <dossier>/*.md` | **à écrire**, réciprocité obligatoire |
@@ -257,7 +257,7 @@ ne l'est pas : proposer, et attendre.
    |---|---|
    | Fichier du dossier **touché** | normal, il est dans le rayon |
    | Fichier du dossier **non touché** | **déclarer pourquoi** (« pas une alternative de X »). Le silence n'est pas une réponse |
-   | Fichier touché **hors du dossier** | légitime pour P2 (hubs parents), P4 (notion), les cibles de `alternatives:` / `complements:` rangées ailleurs et, si un comparatif a été **créé**, `Comparatifs/Comparatifs.md` (P3) ; **suspect** partout ailleurs — l'expliquer ou le défaire |
+   | Fichier touché **hors du dossier** | légitime pour P2 (hubs parents, `Home.md`), P4 (notion), les cibles de `alternatives:` / `complements:` rangées ailleurs et, si un comparatif a été **créé**, `Comparatifs/Comparatifs.md` (P3) ; **suspect** partout ailleurs — l'expliquer ou le défaire |
 
    Un écart se **signale**, il ne se tait pas. C'est la sortie attendue de ce skill, pas une
    formalité.
