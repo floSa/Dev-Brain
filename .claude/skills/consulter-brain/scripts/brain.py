@@ -190,6 +190,8 @@ def projets(vault: Path) -> dict[str, set[str]]:
                 except OSError:
                     continue
                 for m in re.findall(motif, t, re.M):
+                    if cle(m) == "minio" and "compose" not in f:
+                        continue      # la librairie Python `minio` est un client S3 générique, pas le serveur
                     usage[cle(m)].add(depot)
     return usage
 
