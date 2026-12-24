@@ -81,6 +81,7 @@ tags: [learning-theory, deep-learning, regularization]
 - [[Perceptron et MLP]] — le réseau à une couche cachée de l'expérience de Belkin et al.
 - [[Apprentissage supervisé]] — le cadre général de la généralisation à partir d'exemples étiquetés.
 - *Briques voisines* : sans objet, aucune brique du vault n'implémente cette notion.
+- [[Grokking]] — une autre généralisation tardive : la précision de test monte longtemps après le surapprentissage, sur de petits jeux algorithmiques.
 
 ## Pour aller plus loin
 
