@@ -29,6 +29,7 @@ tags: [web-scraping, data-pipeline]
 - Cible qui change souvent, sélecteurs à ne pas maintenir → [[Scrapling]].
 - Du Markdown prêt pour un LLM, sans rien écrire → [[Firecrawl]].
 - Un robot construit sans code, à faire tenir par un non-développeur → [[Maxun]].
+- Être prévenu quand une page change, sans rien collecter en masse → [[changedetection.io]].
 - Des métadonnées musicales, déjà exposées par des API → [[minim]], et non du scraping.
 
 <!-- AUTO:START -->
