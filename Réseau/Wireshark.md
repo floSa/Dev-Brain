@@ -19,6 +19,14 @@ url_repo: https://gitlab.com/wireshark/wireshark
 
 # Wireshark
 
+<!-- AUTO:BANDEAU:START -->
+> Analyseur de paquets de référence (GPL-2.0, C) : capture en direct ou lecture de fichiers, dissection protocole par protocole, filtres d'affichage et statistiques, avec TShark en ligne de commande.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Application C | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+<!-- AUTO:BANDEAU:END -->
+
 ## Définition
 
 Analyseur de paquets réseau : il capture ce qui passe sur une interface (Ethernet, Wi-Fi,

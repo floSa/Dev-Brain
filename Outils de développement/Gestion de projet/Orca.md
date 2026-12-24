@@ -23,6 +23,10 @@ url_repo: https://github.com/stablyai/orca
 
 <!-- AUTO:BANDEAU:START -->
 > Environnement de bureau et mobile (MIT, TypeScript) qui pilote une flotte d'agents de code en CLI avec ses propres abonnements — un worktree git par tâche, orchestration d'agents, revue de diff annotée, pilotage depuis le téléphone, sur la machine locale ou distante.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Application TypeScript | open-source | self-hébergé · mono-nœud | production | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

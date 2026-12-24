@@ -38,6 +38,7 @@ tags: [authentication, sso, identity-provider, secrets-management, vulnerability
 
 ### Notions
 - [[Gestion des secrets]] — domaines : infra-ops, mlops
+- [[Honeytokens]] — domaines : infra-ops
 
 ### Briques
 - [[OpenBao]] — Serveur de secrets sous MPL-2.0, fork communautaire de HashiCorp Vault (LF Edge puis OpenSSF, Go) : coffre clé-valeur, secrets dynamiques de bases de données, PKI, Transit, scellement Shamir ou auto-unseal, Raft intégré — sans fonction gardée en payant, mais qui diverge volontairement de Vault et ne corrige que sa dernière version.

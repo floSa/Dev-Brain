@@ -27,7 +27,7 @@
     "Web & API"
   ],
   "scope": "v2-only (réservoir v1 exclu)",
-  "count": 1248,
+  "count": 1269,
   "tags_index": {
     "ab-testing": [
       "A/B testing",
@@ -65,13 +65,15 @@
       "OpenSpec",
       "Ponytail",
       "Quel skill pour quelle étape",
+      "SkillSpector",
       "Skills d'Addy Osmani",
       "Skills d'Anthropic",
       "Skills de Matt Pocock",
       "Superpowers",
       "awesome-claude-code",
       "i-have-adhd",
-      "pm-skills"
+      "pm-skills",
+      "skills CLI"
     ],
     "agents": [
       "ADR et design docs",
@@ -100,12 +102,14 @@
       "Boucle d'amélioration d'un agent",
       "Boucle de Ralph",
       "Branches courtes et worktrees pour agents",
+      "Browser Use",
       "Chaîne d'approvisionnement des serveurs MCP et des skills",
       "Checkpointing et reprise",
       "Claude Agent SDK",
       "Claude Squad",
       "Claude-Code-Usage-Monitor",
       "Cline",
+      "Code Mode",
       "Cognee",
       "Comparatif - Assistants de code IA",
       "Comparatif - Automatisation no-code",
@@ -129,6 +133,7 @@
       "Fichiers de contexte pour agents",
       "Flowise",
       "Garde-fous hors modèle",
+      "Generative UI",
       "Goose",
       "Graphiti",
       "Harnais d'agent",
@@ -152,13 +157,18 @@
       "Modal",
       "Multi-agent systems",
       "Mémoire des agents",
+      "Obscura",
+      "Open Code Review",
       "OpenAI Agents SDK",
       "OpenClaw",
       "OpenCode",
       "OpenHands",
       "OpenMAIC",
+      "OpenSandbox",
       "OpenShell",
+      "OpenUI",
       "OpenViking",
+      "Orca",
       "PRD et user stories",
       "Pattern - Agent sur LLM auto-hébergé",
       "Pattern - RAG structuré graphe + human-in-the-loop",
@@ -181,6 +191,7 @@
       "Skills de Matt Pocock",
       "Sous-agents et isolation du contexte",
       "Spec Kit",
+      "Strix",
       "Superpowers",
       "Sycophancy",
       "Text-to-SQL",
@@ -205,6 +216,7 @@
       "pi",
       "pm-skills",
       "sandbox-runtime",
+      "skills CLI",
       "smolagents",
       "swarm-forge",
       "t3code"
@@ -227,11 +239,13 @@
       "Maka",
       "NeMo Guardrails",
       "OPA",
+      "OpenSandbox",
       "OpenShell",
       "Presidio",
       "Prompt injection",
       "Référentiels de risques (OWASP, MITRE ATLAS)",
       "Sandboxing de code généré",
+      "SkillSpector",
       "Systèmes IA",
       "Sécurité",
       "bubblewrap",
@@ -246,7 +260,8 @@
       "Prometheus",
       "SLO et alerting",
       "Uptime Kuma",
-      "Zabbix"
+      "Zabbix",
+      "changedetection.io"
     ],
     "alignment": [
       "Comparatif - Fine-tuning LLM",
@@ -266,11 +281,13 @@
       "Annoy",
       "Faiss",
       "Index ANN — internes",
+      "LEANN",
       "Lucene",
       "Milvus",
       "Qdrant",
       "Recherche vectorielle approximative",
       "ScaNN",
+      "TurboQuant",
       "Typesense",
       "hnswlib"
     ],
@@ -445,6 +462,7 @@
     "bi": [
       "Apache Superset",
       "Comparatif - BI auto-hébergée",
+      "Couche sémantique",
       "Metabase"
     ],
     "boosting": [
@@ -677,6 +695,7 @@
       "t3code"
     ],
     "code-review": [
+      "Open Code Review",
       "PR-Agent",
       "Rule - Projet assisté par agent"
     ],
@@ -820,6 +839,7 @@
       "Grype",
       "Kubernetes",
       "Modal",
+      "OpenSandbox",
       "Pattern - Stack démo ML locale multi-services",
       "Pipelines CI-CD on-prem — runners, secrets et artefacts",
       "Podman",
@@ -847,6 +867,7 @@
       "Architecture deep agent",
       "Boucle de Ralph",
       "Claude Video",
+      "Code Mode",
       "Coller le corpus ou récupérer",
       "Context engineering",
       "Contexte long",
@@ -952,6 +973,7 @@
     "data-governance": [
       "Catalogue de données et lignage",
       "Comparatif - Plateformes data & IA",
+      "Couche sémantique",
       "DataHub",
       "DataRobot",
       "Databricks",
@@ -988,6 +1010,7 @@
     ],
     "data-modeling": [
       "Architecture médaillon",
+      "Couche sémantique",
       "LinkML",
       "Modélisation dimensionnelle"
     ],
@@ -1166,6 +1189,7 @@
       "GANs",
       "Gradient checkpointing",
       "Graph Neural Networks",
+      "Grokking",
       "Généalogie des modèles de langage (2011-GPT-3)",
       "Histoire de l'IA (1943-2026)",
       "HuggingFace",
@@ -1378,6 +1402,7 @@
       "Docling",
       "EasyOCR",
       "Indra OCR",
+      "LiteParse",
       "LlamaParse",
       "Marker",
       "MinerU",
@@ -1473,6 +1498,7 @@
       "Chroma",
       "DuckDB",
       "Faiss",
+      "LEANN",
       "LanceDB",
       "LiteRT",
       "Lucene",
@@ -1492,6 +1518,7 @@
       "HuggingFace",
       "Index ANN — internes",
       "Infinity",
+      "LEANN",
       "Late-interaction retrieval",
       "LlamaIndex",
       "Plongements de graphe et prédiction de liens",
@@ -1501,6 +1528,7 @@
       "Recherche sémantique",
       "Systèmes de recommandation",
       "Text Embeddings Inference",
+      "TurboQuant",
       "embeddings",
       "sentence-transformers",
       "txtai"
@@ -2304,6 +2332,7 @@
       "Flowise",
       "Fusion de modèles",
       "GRPO",
+      "Generative UI",
       "GitDiagram",
       "Google Cloud Vertex AI",
       "GraphRAG",
@@ -2362,6 +2391,7 @@
       "NeMo Guardrails",
       "Ollama",
       "OmniRoute",
+      "Open Code Review",
       "Open WebUI",
       "OpenAI Agents SDK",
       "OpenClaw",
@@ -2369,6 +2399,7 @@
       "OpenHands",
       "OpenMAIC",
       "OpenRouter",
+      "OpenUI",
       "Optimisation automatique de prompts",
       "Outlines",
       "PEFT",
@@ -2539,6 +2570,7 @@
       "Small Language Models",
       "Superwhisper",
       "Vanna",
+      "Voicebox",
       "Zoo Code",
       "llama.cpp",
       "llmfit",
@@ -2650,10 +2682,12 @@
       "Agents de code",
       "AnythingLLM",
       "Assistants",
+      "Browser Use",
       "Chaîne d'approvisionnement des serveurs MCP et des skills",
       "Cisco MCP Scanner",
       "Claude Agent SDK",
       "Cline",
+      "Code Mode",
       "Comparatif - Automatisation no-code",
       "Deep Agents",
       "GitDiagram",
@@ -2662,15 +2696,19 @@
       "Headroom",
       "Hermes Agent",
       "Kilo Code",
+      "LEANN",
       "LLM & IA générative",
       "LM Studio Bionic",
       "LibreChat",
+      "Obscura",
       "OpenClaw",
       "OpenViking",
       "PraisonAI",
       "Qwen Code",
       "Repomix",
       "Serena",
+      "SkillSpector",
+      "Voicebox",
       "Zoo Code",
       "ai-memory",
       "fastmcp",
@@ -2935,8 +2973,10 @@
       "Multi-agent systems",
       "OpenAI Agents SDK",
       "OpenMAIC",
+      "Orca",
       "PraisonAI",
       "Sous-agents et isolation du contexte",
+      "Strix",
       "Vibe Kanban",
       "a2a-protocol",
       "freebuff",
@@ -2998,6 +3038,7 @@
       "Réseau",
       "Sniffnet",
       "Web-Check",
+      "Wireshark",
       "croc"
     ],
     "neural-rendering": [
@@ -3120,6 +3161,7 @@
       "Alertmanager",
       "Beszel",
       "Grafana",
+      "Jaeger",
       "Journalisation structurée et traçabilité",
       "Kibana",
       "Loki",
@@ -3142,6 +3184,7 @@
       "Documents",
       "EasyOCR",
       "Indra OCR",
+      "LiteParse",
       "LlamaParse",
       "Marker",
       "MinerU",
@@ -3341,6 +3384,7 @@
       "Couche de texte d'un PDF contre OCR",
       "Documents",
       "Indra OCR",
+      "LiteParse",
       "Marker",
       "MinerU",
       "OpenDataLoader PDF",
@@ -3536,6 +3580,7 @@
       "Runtimes",
       "TensorRT",
       "TensorRT-LLM",
+      "TurboQuant",
       "Unsloth",
       "llama.cpp",
       "llmfit",
@@ -3578,12 +3623,14 @@
       "GraphRAG",
       "Haystack",
       "Hybrid retrieval",
+      "LEANN",
       "LLM & IA générative",
       "LangChain",
       "Langflow",
       "Late-interaction retrieval",
       "LibreChat",
       "LightRAG",
+      "LiteParse",
       "LlamaIndex",
       "LlamaIndex NLSQLTableQueryEngine",
       "LlamaParse",
@@ -3721,6 +3768,7 @@
     "regularization": [
       "Augmentation d'images",
       "Double descente et généralisation des grands modèles",
+      "Grokking",
       "Régularisation",
       "Vector norms"
     ],
@@ -3974,6 +4022,7 @@
       "Sycophancy"
     ],
     "sandbox": [
+      "Code Mode",
       "Comparatif - Isolation d'exécution d'un agent",
       "Daytona",
       "DeepSeek Harness",
@@ -3981,6 +4030,7 @@
       "Garde-fous hors modèle",
       "Isolation par politique déclarative",
       "Modal",
+      "OpenSandbox",
       "OpenShell",
       "bubblewrap",
       "gVisor",
@@ -3989,6 +4039,7 @@
     "sast": [
       "Analyse de vulnérabilités",
       "Semgrep",
+      "Strix",
       "Sécurité"
     ],
     "sbom": [
@@ -4064,6 +4115,7 @@
     ],
     "secrets-management": [
       "Gestion des secrets",
+      "Honeytokens",
       "OpenBao",
       "Rule - Image Docker minimale",
       "Rule - Secrets hors du dépôt",
@@ -4113,8 +4165,10 @@
       "GitLab CE",
       "HAProxy",
       "Harbor",
+      "Honeytokens",
       "Indra OCR",
       "Infinity",
+      "Jaeger",
       "Jenkins",
       "Kafka",
       "Kanboard",
@@ -4137,6 +4191,7 @@
       "Open WebUI",
       "OpenBao",
       "OpenMAIC",
+      "OpenSandbox",
       "OpenShell",
       "OpenTelemetry",
       "PR-Agent",
@@ -4164,6 +4219,7 @@
       "Woodpecker CI",
       "Zabbix",
       "Zot",
+      "changedetection.io",
       "croc",
       "k3s",
       "lakeFS",
@@ -4255,7 +4311,8 @@
       "Skills de Matt Pocock",
       "Superpowers",
       "awesome-claude-code",
-      "pm-skills"
+      "pm-skills",
+      "skills CLI"
     ],
     "slo": [
       "SLO et alerting"
@@ -4306,7 +4363,8 @@
       "Claude Video",
       "Médias",
       "Speech models",
-      "Superwhisper"
+      "Superwhisper",
+      "Voicebox"
     ],
     "sso": [
       "Authelia",
@@ -4376,8 +4434,10 @@
       "Debezium",
       "Détection d'anomalies en ligne",
       "Flink",
+      "Generative UI",
       "Kafka",
       "Messagerie",
+      "OpenUI",
       "Redpanda",
       "River",
       "Server-Sent Events & streaming LLM",
@@ -4396,11 +4456,13 @@
       "Constrained decoding",
       "Décomposer une question en signaux étroits",
       "Entraîner pour la calibration",
+      "Generative UI",
       "Guardrails AI",
       "Guidance",
       "Instructor",
       "LLM & IA générative",
       "Modèle de décision",
+      "OpenUI",
       "Outlines",
       "PydanticAI",
       "Sortie typée",
@@ -4473,6 +4535,7 @@
       "Harbor",
       "Pipelines CI-CD on-prem — runners, secrets et artefacts",
       "Semgrep",
+      "SkillSpector",
       "Supply chain logicielle et SBOM",
       "Sécurité",
       "Trivy",
@@ -4554,6 +4617,7 @@
     ],
     "text-to-sql": [
       "Comparatif - Frameworks text-to-SQL",
+      "Couche sémantique",
       "DB-GPT",
       "Interroger un graphe en langage naturel",
       "LangChain SQL agent",
@@ -4656,6 +4720,7 @@
       "Architecture deep agent",
       "AutoGen",
       "Claude Agent SDK",
+      "Code Mode",
       "CrewAI",
       "Deep Agents",
       "Goose",
@@ -4688,6 +4753,7 @@
     "tracing": [
       "Comparatif - Observabilité LLM",
       "Helicone",
+      "Jaeger",
       "Journalisation structurée et traçabilité",
       "LLM observability",
       "LangSmith",
@@ -4701,7 +4767,8 @@
     ],
     "traffic-analysis": [
       "Réseau",
-      "Sniffnet"
+      "Sniffnet",
+      "Wireshark"
     ],
     "transfer-learning": [
       "Adaptation de domaine",
@@ -4847,12 +4914,14 @@
       "Droits d'accès dans un RAG",
       "Faiss",
       "Index ANN — internes",
+      "LEANN",
       "LanceDB",
       "Marqo",
       "Milvus",
       "Pinecone",
       "Qdrant",
       "ScaNN",
+      "TurboQuant",
       "Vespa",
       "Weaviate",
       "hnswlib",
@@ -4882,6 +4951,7 @@
       "GitLab CE",
       "Notebooks",
       "Notebooks-as-code",
+      "Orca",
       "Rule - Commits conventionnels et versions automatiques",
       "Rule - Git et identité",
       "Vibe Kanban",
@@ -4953,18 +5023,21 @@
       "Web & API"
     ],
     "web-scraping": [
+      "Browser Use",
       "Comparatif - Scraping",
       "Crawlee",
       "Data & pipelines",
       "Documents",
       "Firecrawl",
       "Maxun",
+      "Obscura",
       "Pattern - Pipeline scraping → matching → optimisation",
       "Playwright",
       "Scraping",
       "Scrapling",
       "Scrapy",
       "Web scraping",
+      "changedetection.io",
       "cloudscraper",
       "curl_cffi",
       "minim",
@@ -7717,7 +7790,8 @@
         "[[hnswlib]]",
         "[[Annoy]]",
         "[[ScaNN]]",
-        "[[Chroma]]"
+        "[[Chroma]]",
+        "[[LEANN]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -7752,6 +7826,34 @@
       "alternatives": null,
       "complements": null,
       "maturite": null
+    },
+    {
+      "path": "Bases de données/Vectoriel/LEANN.md",
+      "nom": "LEANN",
+      "alias": [
+        "leann",
+        "LEANN vector index"
+      ],
+      "role": "brique",
+      "categorie": "database/vecteur",
+      "famille": "paquet",
+      "langage": "Python",
+      "domaines": null,
+      "pitch": "Index vectoriel en bibliothèque Python qui ne stocke pas les embeddings mais les recalcule à la recherche sur un graphe élagué : un index bien plus petit pour du RAG sur poste personnel ; MIT.",
+      "tags": [
+        "vector-db",
+        "ann",
+        "rag",
+        "embedded",
+        "embeddings",
+        "mcp"
+      ],
+      "alternatives": [
+        "[[Faiss]]",
+        "[[hnswlib]]"
+      ],
+      "complements": [],
+      "maturite": "beta"
     },
     {
       "path": "Bases de données/Vectoriel/LanceDB.md",
@@ -7893,6 +7995,33 @@
       "maturite": "production"
     },
     {
+      "path": "Bases de données/Vectoriel/TurboQuant.md",
+      "nom": "TurboQuant",
+      "alias": [
+        "turboquant",
+        "turbo quantization",
+        "quantification TurboQuant"
+      ],
+      "role": "notion",
+      "categorie": "database/vecteur",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "data-eng",
+        "ai-eng"
+      ],
+      "pitch": null,
+      "tags": [
+        "quantization",
+        "embeddings",
+        "vector-db",
+        "ann"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
       "path": "Bases de données/Vectoriel/Vectoriel.md",
       "nom": "Vectoriel",
       "alias": null,
@@ -7961,7 +8090,8 @@
         "[[Faiss]]",
         "[[Annoy]]",
         "[[ScaNN]]",
-        "[[Chroma]]"
+        "[[Chroma]]",
+        "[[LEANN]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -8199,7 +8329,8 @@
         "[[Modal]]",
         "[[Daytona]]",
         "[[OpenShell]]",
-        "[[sandbox-runtime]]"
+        "[[sandbox-runtime]]",
+        "[[OpenSandbox]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -8229,6 +8360,36 @@
       "alternatives": [
         "[[E2B]]",
         "[[Daytona]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
+      "path": "Calcul distribué/OpenSandbox.md",
+      "nom": "OpenSandbox",
+      "alias": [
+        "opensandbox",
+        "opensandbox-group/OpenSandbox",
+        "alibaba/OpenSandbox"
+      ],
+      "role": "brique",
+      "categorie": "compute/a-la-demande",
+      "famille": "plateforme",
+      "langage": "Go, Python",
+      "domaines": [
+        "ai-eng",
+        "infra-ops"
+      ],
+      "pitch": "Plateforme de bacs à sable pour agents d'IA (Apache-2.0, projet de l'Agentic AI Foundation) — une API unique pour créer des environnements isolés qui exécutent code, commandes, fichiers, navigateurs ou bureaux, sous Docker en local puis Kubernetes, avec runtimes à machine virtuelle, filtrage du réseau sortant et coffre d'identifiants.",
+      "tags": [
+        "sandbox",
+        "ai-security",
+        "agents",
+        "container",
+        "self-hosted"
+      ],
+      "alternatives": [
+        "[[E2B]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -8441,6 +8602,36 @@
       "tags": [
         "data-transformation",
         "data-pipeline"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "Data & pipelines/Couche sémantique.md",
+      "nom": "Couche sémantique",
+      "alias": [
+        "couche sémantique",
+        "semantic layer",
+        "couche de métriques",
+        "metrics layer",
+        "headless BI"
+      ],
+      "role": "notion",
+      "categorie": "data/bi",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "data-eng",
+        "data-sci",
+        "ai-eng"
+      ],
+      "pitch": null,
+      "tags": [
+        "bi",
+        "data-modeling",
+        "data-governance",
+        "text-to-sql"
       ],
       "alternatives": null,
       "complements": null,
@@ -10710,7 +10901,8 @@
         "[[pdf-inspector]]",
         "[[OpenDataLoader PDF]]",
         "[[MinerU]]",
-        "[[olmOCR]]"
+        "[[olmOCR]]",
+        "[[LiteParse]]"
       ],
       "complements": [
         "[[PyMuPDF]]",
@@ -10787,6 +10979,33 @@
       "maturite": "beta"
     },
     {
+      "path": "Data & pipelines/Parsing/LiteParse.md",
+      "nom": "LiteParse",
+      "alias": [
+        "liteparse",
+        "run-llama/liteparse"
+      ],
+      "role": "brique",
+      "categorie": "data/parsing",
+      "famille": "paquet",
+      "langage": "Rust",
+      "domaines": null,
+      "pitch": "Parseur de documents local de LlamaIndex (Apache-2.0, cœur Rust) : texte positionné, Markdown et JSON à boîtes englobantes depuis PDF, Office et images, OCR sélectif sur CPU ; liaisons Python, Node et WASM.",
+      "tags": [
+        "document-parsing",
+        "pdf",
+        "ocr",
+        "rag"
+      ],
+      "alternatives": [
+        "[[LlamaParse]]",
+        "[[Docling]]",
+        "[[pdf-inspector]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
       "path": "Data & pipelines/Parsing/LlamaParse.md",
       "nom": "LlamaParse",
       "alias": [
@@ -10808,7 +11027,8 @@
       "alternatives": [
         "[[Unstructured]]",
         "[[Docling]]",
-        "[[Marker]]"
+        "[[Marker]]",
+        "[[LiteParse]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -11262,7 +11482,8 @@
         "[[pdfplumber]]",
         "[[Docling]]",
         "[[Marker]]",
-        "[[OpenDataLoader PDF]]"
+        "[[OpenDataLoader PDF]]",
+        "[[LiteParse]]"
       ],
       "complements": [],
       "maturite": "beta"
@@ -11556,6 +11777,33 @@
       "maturite": "beta"
     },
     {
+      "path": "Data & pipelines/Scraping/Obscura.md",
+      "nom": "Obscura",
+      "alias": [
+        "obscura",
+        "h4ckf0r0day/obscura"
+      ],
+      "role": "brique",
+      "categorie": "data/scraping",
+      "famille": "cli",
+      "langage": "Rust",
+      "domaines": [
+        "data-eng",
+        "ai-eng"
+      ],
+      "pitch": "Navigateur headless écrit en Rust (Apache-2.0) pour agents et extraction web — exécute le JavaScript avec V8, sans processus Chromium, et se pilote par Puppeteer, Playwright (CDP), en ligne de commande ou en serveur MCP.",
+      "tags": [
+        "web-scraping",
+        "agents",
+        "mcp"
+      ],
+      "alternatives": [
+        "[[Playwright]]"
+      ],
+      "complements": [],
+      "maturite": "beta"
+    },
+    {
       "path": "Data & pipelines/Scraping/Playwright.md",
       "nom": "Playwright",
       "alias": [
@@ -11575,7 +11823,9 @@
         "[[curl_cffi]]",
         "[[cloudscraper]]",
         "[[Crawlee]]",
-        "[[Scrapling]]"
+        "[[Scrapling]]",
+        "[[Obscura]]",
+        "[[Browser Use]]"
       ],
       "complements": [
         "[[selectolax]]",
@@ -11676,6 +11926,29 @@
       "alternatives": null,
       "complements": null,
       "maturite": null
+    },
+    {
+      "path": "Data & pipelines/Scraping/changedetection.io.md",
+      "nom": "changedetection.io",
+      "alias": [
+        "changedetection",
+        "change detection",
+        "changedetection-io"
+      ],
+      "role": "brique",
+      "categorie": "data/scraping",
+      "famille": "application",
+      "langage": "Python",
+      "domaines": null,
+      "pitch": "Surveillance auto-hébergée des changements de pages web (Apache-2.0, Python) : sélecteurs CSS, XPath ou JSONPath, navigateur headless en option, diff et notifications ; signale qu'un contenu a changé, ne crawle pas un site.",
+      "tags": [
+        "web-scraping",
+        "alerting",
+        "self-hosted"
+      ],
+      "alternatives": [],
+      "complements": [],
+      "maturite": "production"
     },
     {
       "path": "Data & pipelines/Scraping/cloudscraper.md",
@@ -14283,6 +14556,32 @@
       "maturite": null
     },
     {
+      "path": "LLM & IA générative/Agents de code/skills CLI.md",
+      "nom": "skills CLI",
+      "alias": [
+        "npx skills",
+        "vercel-labs/skills",
+        "skills.sh",
+        "find-skills"
+      ],
+      "role": "brique",
+      "categorie": "llm/agent-de-code",
+      "famille": "cli",
+      "langage": "TypeScript",
+      "domaines": null,
+      "pitch": "CLI open-source de Vercel (MIT, TypeScript) : `npx skills` cherche, installe, verrouille et met à jour des skills d'agents depuis un dépôt Git, une URL ou un dossier local, pour Claude Code, Codex, Cursor, OpenCode et des dizaines d'autres.",
+      "tags": [
+        "agent-skill",
+        "skills",
+        "agents"
+      ],
+      "alternatives": [],
+      "complements": [
+        "[[Agent Skills - la spécification]]"
+      ],
+      "maturite": "production"
+    },
+    {
       "path": "LLM & IA générative/Agents de code/swarm-forge.md",
       "nom": "swarm-forge",
       "alias": [
@@ -14334,7 +14633,8 @@
         "[[Cline]]",
         "[[Aider]]",
         "[[Continue]]",
-        "[[Maka]]"
+        "[[Maka]]",
+        "[[Orca]]"
       ],
       "complements": [],
       "maturite": null
@@ -14539,6 +14839,31 @@
       "maturite": null
     },
     {
+      "path": "LLM & IA générative/Agents/Browser Use.md",
+      "nom": "Browser Use",
+      "alias": [
+        "browser-use",
+        "browser-use/browser-use",
+        "browseruse"
+      ],
+      "role": "brique",
+      "categorie": "llm/agents",
+      "famille": "paquet",
+      "langage": "Python",
+      "domaines": null,
+      "pitch": "Agent de navigation open-source (MIT, Python) : on donne une tâche, un LLM la réalise dans un vrai navigateur en écrivant du Python contre le Chrome DevTools Protocol ; bibliothèque, CLI et serveur MCP, navigateur local ou cloud payant.",
+      "tags": [
+        "agents",
+        "web-scraping",
+        "mcp"
+      ],
+      "alternatives": [
+        "[[Playwright]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
       "path": "LLM & IA générative/Agents/Checkpointing et reprise.md",
       "nom": "Checkpointing et reprise",
       "alias": [
@@ -14597,6 +14922,34 @@
       ],
       "complements": [],
       "maturite": "beta"
+    },
+    {
+      "path": "LLM & IA générative/Agents/Code Mode.md",
+      "nom": "Code Mode",
+      "alias": [
+        "code execution with MCP",
+        "programmatic tool calling",
+        "appel d'outils par code",
+        "exécution de code avec MCP"
+      ],
+      "role": "notion",
+      "categorie": "llm/agents",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "ai-eng"
+      ],
+      "pitch": null,
+      "tags": [
+        "tool-use",
+        "mcp",
+        "agents",
+        "sandbox",
+        "context-engineering"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
     },
     {
       "path": "LLM & IA générative/Agents/Comparatif - Frameworks LLM.md",
@@ -18960,6 +19313,32 @@
       "maturite": null
     },
     {
+      "path": "LLM & IA générative/Sortie typée/Generative UI.md",
+      "nom": "Generative UI",
+      "alias": [
+        "GenUI",
+        "interfaces génératives",
+        "interface générée par le modèle"
+      ],
+      "role": "notion",
+      "categorie": "llm/sortie-structuree",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "ai-eng"
+      ],
+      "pitch": null,
+      "tags": [
+        "llm",
+        "structured-output",
+        "agents",
+        "streaming"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
       "path": "LLM & IA générative/Sortie typée/Guidance.md",
       "nom": "Guidance",
       "alias": [
@@ -19038,6 +19417,31 @@
       "alternatives": null,
       "complements": null,
       "maturite": null
+    },
+    {
+      "path": "LLM & IA générative/Sortie typée/OpenUI.md",
+      "nom": "OpenUI",
+      "alias": [
+        "OpenUI Lang",
+        "thesysdev openui"
+      ],
+      "role": "brique",
+      "categorie": "llm/sortie-structuree",
+      "famille": "paquet",
+      "langage": "TypeScript",
+      "domaines": [
+        "ai-eng"
+      ],
+      "pitch": "Framework de Generative UI de Thesys : un langage compact lisible en flux (OpenUI Lang) par lequel un LLM compose une interface avec les seuls composants déclarés, rendus en React, Vue, Svelte, Angular, SwiftUI ou Jetpack Compose ; MIT.",
+      "tags": [
+        "llm",
+        "structured-output",
+        "streaming",
+        "agents"
+      ],
+      "alternatives": [],
+      "complements": [],
+      "maturite": "production"
     },
     {
       "path": "LLM & IA générative/Sortie typée/Outlines.md",
@@ -21387,6 +21791,30 @@
         "gnn",
         "deep-learning",
         "representation-learning"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
+      "path": "Machine Learning/Apprentissage profond/Grokking.md",
+      "nom": "Grokking",
+      "alias": [
+        "généralisation retardée",
+        "delayed generalization"
+      ],
+      "role": "notion",
+      "categorie": "ml/apprentissage-profond",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "ml-eng",
+        "data-sci"
+      ],
+      "pitch": null,
+      "tags": [
+        "deep-learning",
+        "regularization"
       ],
       "alternatives": null,
       "complements": null,
@@ -32211,9 +32639,35 @@
         "multimodal",
         "local-llm"
       ],
-      "alternatives": [],
+      "alternatives": [
+        "[[Voicebox]]"
+      ],
       "complements": [],
       "maturite": null
+    },
+    {
+      "path": "Médias/Voicebox.md",
+      "nom": "Voicebox",
+      "alias": [
+        "voicebox",
+        "jamiepine/voicebox"
+      ],
+      "role": "brique",
+      "categorie": "media/ingestion",
+      "famille": "application",
+      "langage": "Python",
+      "domaines": null,
+      "pitch": "Studio vocal local open-source (code MIT) : clonage et synthèse par plusieurs moteurs, dictée par raccourci avec Whisper, API REST et serveur MCP pour donner une voix à un agent ; macOS, Windows, Linux, Docker.",
+      "tags": [
+        "speech",
+        "local-llm",
+        "mcp"
+      ],
+      "alternatives": [
+        "[[Superwhisper]]"
+      ],
+      "complements": [],
+      "maturite": "production"
     },
     {
       "path": "Métiers/AI Engineering.md",
@@ -32384,6 +32838,33 @@
         "[[Keycloak]]",
         "[[Redpanda]]",
         "[[RabbitMQ]]"
+      ],
+      "maturite": "production"
+    },
+    {
+      "path": "Observabilité/Jaeger.md",
+      "nom": "Jaeger",
+      "alias": [
+        "jaeger",
+        "jaegertracing",
+        "jaegertracing/jaeger"
+      ],
+      "role": "brique",
+      "categorie": "observability/supervision",
+      "famille": "plateforme",
+      "langage": "Go",
+      "domaines": null,
+      "pitch": "Plateforme de traçage distribué open-source (Apache-2.0, Go), projet gradué de la CNCF — Jaeger v2 est une distribution du Collector OpenTelemetry avec son interface web ; reçoit OTLP, Jaeger et Zipkin, stocke dans OpenSearch, Elasticsearch ou Cassandra.",
+      "tags": [
+        "observability",
+        "tracing",
+        "self-hosted"
+      ],
+      "alternatives": [
+        "[[Tempo]]"
+      ],
+      "complements": [
+        "[[OpenTelemetry]]"
       ],
       "maturite": "production"
     },
@@ -32582,7 +33063,8 @@
       "alternatives": [],
       "complements": [
         "[[Tempo]]",
-        "[[Prometheus]]"
+        "[[Prometheus]]",
+        "[[Jaeger]]"
       ],
       "maturite": "production"
     },
@@ -32675,7 +33157,9 @@
         "tracing",
         "self-hosted"
       ],
-      "alternatives": [],
+      "alternatives": [
+        "[[Jaeger]]"
+      ],
       "complements": [
         "[[Grafana]]",
         "[[Loki]]",
@@ -32813,7 +33297,8 @@
       "alternatives": [],
       "complements": [
         "[[AGENTS.md - le format]]",
-        "[[Skills d'Anthropic]]"
+        "[[Skills d'Anthropic]]",
+        "[[skills CLI]]"
       ],
       "maturite": null
     },
@@ -33384,7 +33869,8 @@
         "agents"
       ],
       "alternatives": [
-        "[[Vibe Kanban]]"
+        "[[Vibe Kanban]]",
+        "[[Orca]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -33825,6 +34311,63 @@
       "maturite": null
     },
     {
+      "path": "Outils de développement/Gestion de projet/Open Code Review.md",
+      "nom": "Open Code Review",
+      "alias": [
+        "open-code-review",
+        "OpenCodeReview",
+        "ocr review",
+        "alibaba/open-code-review"
+      ],
+      "role": "brique",
+      "categorie": "devtools/projet",
+      "famille": "cli",
+      "langage": "Go",
+      "domaines": [
+        "ai-eng"
+      ],
+      "pitch": "Outil de revue de code en ligne de commande d'Alibaba (Apache-2.0, Go) — des étapes déterministes choisissent les fichiers, les regroupent et leur associent des règles, puis un agent LLM produit des commentaires placés à la ligne, sur un diff Git ou des fichiers entiers, avec un modèle au choix ou celui de l'agent de code hôte.",
+      "tags": [
+        "code-review",
+        "llm",
+        "agents"
+      ],
+      "alternatives": [
+        "[[PR-Agent]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
+      "path": "Outils de développement/Gestion de projet/Orca.md",
+      "nom": "Orca",
+      "alias": [
+        "orca",
+        "Orca ADE",
+        "stablyai/orca"
+      ],
+      "role": "brique",
+      "categorie": "devtools/projet",
+      "famille": "application",
+      "langage": "TypeScript",
+      "domaines": [
+        "ai-eng"
+      ],
+      "pitch": "Environnement de bureau et mobile (MIT, TypeScript) qui pilote une flotte d'agents de code en CLI avec ses propres abonnements — un worktree git par tâche, orchestration d'agents, revue de diff annotée, pilotage depuis le téléphone, sur la machine locale ou distante.",
+      "tags": [
+        "multi-agent",
+        "version-control",
+        "agents"
+      ],
+      "alternatives": [
+        "[[Claude Squad]]",
+        "[[Vibe Kanban]]",
+        "[[t3code]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
       "path": "Outils de développement/Gestion de projet/PR-Agent.md",
       "nom": "PR-Agent",
       "alias": [
@@ -33846,7 +34389,9 @@
         "llm",
         "self-hosted"
       ],
-      "alternatives": [],
+      "alternatives": [
+        "[[Open Code Review]]"
+      ],
       "complements": [],
       "maturite": "beta"
     },
@@ -34072,7 +34617,8 @@
         "version-control"
       ],
       "alternatives": [
-        "[[Claude Squad]]"
+        "[[Claude Squad]]",
+        "[[Orca]]"
       ],
       "complements": [],
       "maturite": "beta"
@@ -35712,9 +36258,35 @@
         "networking",
         "traffic-analysis"
       ],
-      "alternatives": [],
+      "alternatives": [
+        "[[Wireshark]]"
+      ],
       "complements": [],
       "maturite": null
+    },
+    {
+      "path": "Réseau/Wireshark.md",
+      "nom": "Wireshark",
+      "alias": [
+        "wireshark",
+        "tshark",
+        "wireshark/wireshark"
+      ],
+      "role": "brique",
+      "categorie": "network/analyse",
+      "famille": "application",
+      "langage": "C",
+      "domaines": null,
+      "pitch": "Analyseur de paquets de référence (GPL-2.0, C) : capture en direct ou lecture de fichiers, dissection protocole par protocole, filtres d'affichage et statistiques, avec TShark en ligne de commande.",
+      "tags": [
+        "networking",
+        "traffic-analysis"
+      ],
+      "alternatives": [
+        "[[Sniffnet]]"
+      ],
+      "complements": [],
+      "maturite": "production"
     },
     {
       "path": "Réseau/croc.md",
@@ -38431,7 +39003,36 @@
       "complements": [
         "[[GitHub Actions]]",
         "[[Ruff]]",
-        "[[pre-commit]]"
+        "[[pre-commit]]",
+        "[[Strix]]"
+      ],
+      "maturite": "production"
+    },
+    {
+      "path": "Sécurité/Analyse de vulnérabilités/Strix.md",
+      "nom": "Strix",
+      "alias": [
+        "strix",
+        "strix-agent",
+        "usestrix/strix"
+      ],
+      "role": "brique",
+      "categorie": "security/analyse",
+      "famille": "cli",
+      "langage": "Python",
+      "domaines": [
+        "ai-eng",
+        "infra-ops"
+      ],
+      "pitch": "Outil de test d'intrusion par agents LLM (Apache-2.0, Python) — attaque une application depuis son code, son URL ou son contrat d'API, dans un bac à sable Docker, et valide les failles trouvées par une preuve d'exploitation, avec un modèle au choix, dont un modèle local.",
+      "tags": [
+        "sast",
+        "agents",
+        "multi-agent"
+      ],
+      "alternatives": [],
+      "complements": [
+        "[[Semgrep]]"
       ],
       "maturite": "production"
     },
@@ -38760,6 +39361,33 @@
       "maturite": null
     },
     {
+      "path": "Sécurité/Honeytokens.md",
+      "nom": "Honeytokens",
+      "alias": [
+        "honeytoken",
+        "canary tokens",
+        "canarytokens",
+        "jetons canari",
+        "faux secrets",
+        "leurres"
+      ],
+      "role": "notion",
+      "categorie": "security/secrets",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": null,
+      "tags": [
+        "secrets-management",
+        "self-hosted"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
       "path": "Sécurité/OpenBao.md",
       "nom": "OpenBao",
       "alias": [
@@ -38899,7 +39527,8 @@
       ],
       "alternatives": [],
       "complements": [
-        "[[sandbox-runtime]]"
+        "[[sandbox-runtime]]",
+        "[[SkillSpector]]"
       ],
       "maturite": "production"
     },
@@ -39296,6 +39925,35 @@
       "alternatives": null,
       "complements": null,
       "maturite": null
+    },
+    {
+      "path": "Sécurité/Systèmes IA/SkillSpector.md",
+      "nom": "SkillSpector",
+      "alias": [
+        "skillspector",
+        "NVIDIA SkillSpector",
+        "NVIDIA/SkillSpector"
+      ],
+      "role": "brique",
+      "categorie": "security/ia",
+      "famille": "cli",
+      "langage": "Python",
+      "domaines": [
+        "ai-eng",
+        "infra-ops"
+      ],
+      "pitch": "Scanner de skills d'agent de NVIDIA (Apache-2.0, Python) — avant installation, cherche injections de prompt, exfiltration, code dangereux et risques de chaîne d'approvisionnement, par analyse statique puis, en option, par un LLM, avec un score de 0 à 100 et des rapports JSON ou SARIF.",
+      "tags": [
+        "ai-security",
+        "agent-skill",
+        "supply-chain",
+        "mcp"
+      ],
+      "alternatives": [],
+      "complements": [
+        "[[Cisco MCP Scanner]]"
+      ],
+      "maturite": "production"
     },
     {
       "path": "Sécurité/Systèmes IA/Systèmes IA.md",

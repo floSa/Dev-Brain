@@ -1,7 +1,7 @@
 # Bases de données — carte
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 100 pages, chacune avec son chemin et une ligne.
+> 102 pages, chacune avec son chemin et une ligne.
 > Couvre : Administration, Bases de graphes, Ontologies et RDF, Recherche, Relationnel, Vectoriel.
 
 ## Au niveau du dossier
@@ -108,6 +108,7 @@
 - [[Faiss]] · brique · `Bases de données/Vectoriel/Faiss.md` — Bibliothèque ANN de référence (Meta), index en mémoire CPU/GPU — le moteur derrière beaucoup de vector stores.
 - [[hnswlib]] · brique · `Bases de données/Vectoriel/hnswlib.md` — Implémentation HNSW C++/Python header-only — rapide, minimale, faite pour embarquer l'ANN dans une app.
 - [[LanceDB]] · brique · `Bases de données/Vectoriel/LanceDB.md` — Base vectorielle embarquée et multimodale écrite en Rust sur le format colonnaire Lance — du notebook au lakehouse sur stockage objet, sans serveur à gérer.
+- [[LEANN]] · brique · `Bases de données/Vectoriel/LEANN.md` — Index vectoriel en bibliothèque Python qui ne stocke pas les embeddings mais les recalcule à la recherche sur un graphe élagué : un index bien plus petit pour…
 - [[Milvus]] · brique · `Bases de données/Vectoriel/Milvus.md` — Base vectorielle distribuée costaude, pour gros volumes (multi-index HNSW/IVF/DiskANN).
 - [[pgvector]] · brique · `Bases de données/Vectoriel/pgvector.md` — Extension Postgres qui ajoute le type vector — idéale quand du Postgres est déjà en place.
 - [[Pinecone]] · brique · `Bases de données/Vectoriel/Pinecone.md` — Base vectorielle 100 % managée et serverless — zéro infra à gérer, scaling automatique, propriétaire.
@@ -116,4 +117,5 @@
 - [[Weaviate]] · brique · `Bases de données/Vectoriel/Weaviate.md` — Base vectorielle orientée production, recherche hybride dense+BM25, self-host ou managé.
 - [[Bases de données vectorielles]] · notion · `Bases de données/Vectoriel/Bases de données vectorielles.md` — Stocke des embeddings (vecteurs de flottants) et retrouve les plus proches d'un vecteur requête.
 - [[Index ANN — internes]] · notion · `Bases de données/Vectoriel/Index ANN — internes.md` — Comment les index de recherche vectorielle trouvent les plus proches voisins sans comparer la requête à tous les vecteurs : ils échangent un peu de rappel…
+- [[TurboQuant]] · notion · `Bases de données/Vectoriel/TurboQuant.md` — Méthode de quantification vectorielle publiée par Google Research et ses coauteurs (Zandieh, Daliri, Hadian, Mirrokni ; arXiv 2025, présentée à ICLR 2026)…
 - [[Comparatif - Bases vectorielles]] · comparatif · `Bases de données/Vectoriel/Comparatif - Bases vectorielles.md` — serveur ou index embarqué, self-host ou managé, filtrage pendant la recherche, volume, et ce que l'équipe devra exploiter une fois le RAG en production.

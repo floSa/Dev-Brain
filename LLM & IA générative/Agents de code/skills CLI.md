@@ -17,6 +17,14 @@ url_repo: https://github.com/vercel-labs/skills
 
 # skills CLI
 
+<!-- AUTO:BANDEAU:START -->
+> CLI open-source de Vercel (MIT, TypeScript) : `npx skills` cherche, installe, verrouille et met à jour des skills d'agents depuis un dépôt Git, une URL ou un dossier local, pour Claude Code, Codex, Cursor, OpenCode et des dizaines d'autres.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| CLI TypeScript | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
+<!-- AUTO:BANDEAU:END -->
+
 ## Définition
 
 Gestionnaire de paquets pour les skills d'agents. `npx skills add <source>` copie un skill

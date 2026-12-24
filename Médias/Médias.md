@@ -31,4 +31,5 @@ tags: [video-editing, media-player, speech, multimodal]
 - [[OpenCut]] — Éditeur de montage vidéo open-source (MIT), alternative déclarée à CapCut : cœur Rust, frontend TypeScript/Next.js, médias traités en local. Réécriture en cours — serveur MCP, mode headless et plugins sont annoncés, pas livrés.
 - [[SmartTube]] — Client YouTube alternatif pour Android TV et box (MIT, Java) : lecture sans publicité, SponsorBlock, sans Google Services. Distribué hors magasin par APK à installer soi-même.
 - [[Superwhisper]] — Application propriétaire de dictée vocale (macOS, Windows, iOS) qui transcrit en local via whisper.cpp (modèles de 75 Mo à 3 Go) ou WhisperKit/Parakeet, avec repli sur des modèles cloud ; freemium, Pro à 8,49 $/mois ou 249,99 $ à vie.
+- [[Voicebox]] — Studio vocal local open-source (code MIT) : clonage et synthèse par plusieurs moteurs, dictée par raccourci avec Whisper, API REST et serveur MCP pour donner une voix à un agent ; macOS, Windows, Linux, Docker.
 <!-- AUTO:END -->

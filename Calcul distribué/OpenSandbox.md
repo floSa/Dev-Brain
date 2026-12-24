@@ -22,6 +22,10 @@ url_repo: https://github.com/opensandbox-group/OpenSandbox
 
 <!-- AUTO:BANDEAU:START -->
 > Plateforme de bacs à sable pour agents d'IA (Apache-2.0, projet de l'Agentic AI Foundation) — une API unique pour créer des environnements isolés qui exécutent code, commandes, fichiers, navigateurs ou bureaux, sous Docker en local puis Kubernetes, avec runtimes à machine virtuelle, filtrage du réseau sortant et coffre d'identifiants.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Plateforme Go, Python | open-source | self-hébergé · distribué | production | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

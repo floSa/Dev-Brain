@@ -57,6 +57,7 @@ tags: [deep-learning, gpu, autograd, transformers, attention, distributed-traini
 - [[GANs]] — domaines : ml-eng, ai-eng
 - [[Gradient checkpointing]] — domaines : ml-eng
 - [[Graph Neural Networks]] — domaines : ml-eng, data-sci
+- [[Grokking]] — domaines : ml-eng, data-sci
 - [[Image generation]] — domaines : ml-eng, ai-eng
 - [[Kolmogorov-Arnold Networks]] — domaines : ml-eng
 - [[LSTM et réseaux récurrents]] — domaines : ml-eng, data-sci

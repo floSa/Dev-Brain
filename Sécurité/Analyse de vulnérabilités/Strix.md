@@ -20,6 +20,10 @@ url_repo: https://github.com/usestrix/strix
 
 <!-- AUTO:BANDEAU:START -->
 > Outil de test d'intrusion par agents LLM (Apache-2.0, Python) — attaque une application depuis son code, son URL ou son contrat d'API, dans un bac à sable Docker, et valide les failles trouvées par une preuve d'exploitation, avec un modèle au choix, dont un modèle local.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| CLI Python | open-source | en ligne de commande, rien à héberger | production | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

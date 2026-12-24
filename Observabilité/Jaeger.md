@@ -19,6 +19,14 @@ url_repo: https://github.com/jaegertracing/jaeger
 
 # Jaeger
 
+<!-- AUTO:BANDEAU:START -->
+> Plateforme de traçage distribué open-source (Apache-2.0, Go), projet gradué de la CNCF — Jaeger v2 est une distribution du Collector OpenTelemetry avec son interface web ; reçoit OTLP, Jaeger et Zipkin, stocke dans OpenSearch, Elasticsearch ou Cassandra.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Plateforme Go | open-source | self-hébergé · distribué | production | amont non sondé |
+<!-- AUTO:BANDEAU:END -->
+
 ## Définition
 
 Plateforme de traçage distribué née chez Uber, donnée à la CNCF et projet gradué depuis

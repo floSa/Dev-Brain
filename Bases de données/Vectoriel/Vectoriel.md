@@ -31,6 +31,7 @@ domaines: [data-eng, ai-eng]
 ### Notions
 - [[Bases de données vectorielles]] — domaines : data-eng, ai-eng
 - [[Index ANN — internes]] — domaines : data-eng, ai-eng
+- [[TurboQuant]] — domaines : data-eng, ai-eng
 
 ### Briques
 - [[Annoy]] — Bibliothèque ANN de Spotify, index sur disque mmap — simple et stable, désormais en mode maintenance.
@@ -38,6 +39,7 @@ domaines: [data-eng, ai-eng]
 - [[Faiss]] — Bibliothèque ANN de référence (Meta), index en mémoire CPU/GPU — le moteur derrière beaucoup de vector stores.
 - [[hnswlib]] — Implémentation HNSW C++/Python header-only — rapide, minimale, faite pour embarquer l'ANN dans une app.
 - [[LanceDB]] — Base vectorielle embarquée et multimodale écrite en Rust sur le format colonnaire Lance — du notebook au lakehouse sur stockage objet, sans serveur à gérer.
+- [[LEANN]] — Index vectoriel en bibliothèque Python qui ne stocke pas les embeddings mais les recalcule à la recherche sur un graphe élagué : un index bien plus petit pour du RAG sur poste personnel ; MIT.
 - [[Milvus]] — Base vectorielle distribuée costaude, pour gros volumes (multi-index HNSW/IVF/DiskANN).
 - [[pgvector]] — Extension Postgres qui ajoute le type vector — idéale quand du Postgres est déjà en place.
 - [[Pinecone]] — Base vectorielle 100 % managée et serverless — zéro infra à gérer, scaling automatique, propriétaire.

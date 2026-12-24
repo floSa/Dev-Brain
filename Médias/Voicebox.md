@@ -19,6 +19,14 @@ url_repo: https://github.com/jamiepine/voicebox
 
 # Voicebox
 
+<!-- AUTO:BANDEAU:START -->
+> Studio vocal local open-source (code MIT) : clonage et synthèse par plusieurs moteurs, dictée par raccourci avec Whisper, API REST et serveur MCP pour donner une voix à un agent ; macOS, Windows, Linux, Docker.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Application Python | open-source | self-hébergé · mono-nœud | production | amont non sondé |
+<!-- AUTO:BANDEAU:END -->
+
 ## Définition
 
 Application de bureau (Tauri) qui réunit les deux sens de la voix, sur la machine : **synthèse**

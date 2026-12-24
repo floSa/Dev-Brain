@@ -20,6 +20,11 @@ url_repo: https://github.com/dgtlmoon/changedetection.io
 # changedetection.io
 
 <!-- AUTO:BANDEAU:START -->
+> Surveillance auto-hébergée des changements de pages web (Apache-2.0, Python) : sélecteurs CSS, XPath ou JSONPath, navigateur headless en option, diff et notifications ; signale qu'un contenu a changé, ne crawle pas un site.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Application Python | open-source | self-hébergé ou managé · mono-nœud | production | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

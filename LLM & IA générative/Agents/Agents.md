@@ -51,6 +51,7 @@ tags: [agents, multi-agent, tool-use, agent-memory, llm]
 - [[Architecture deep agent]] — domaines : ai-eng
 - [[Boucle d'amélioration d'un agent]] — domaines : ai-eng, ml-eng
 - [[Checkpointing et reprise]] — domaines : ai-eng
+- [[Code Mode]] — domaines : ai-eng
 - [[Deep research]] — domaines : ai-eng
 - [[Harnais d'agent]] — domaines : ai-eng
 - [[Human-in-the-loop]] — domaines : ai-eng
@@ -64,6 +65,7 @@ tags: [agents, multi-agent, tool-use, agent-memory, llm]
 ### Briques
 - [[Agno]] — Framework d'agents Python haute performance (ex-phidata, Apache-2.0) — instanciation d'agent ultra-légère, mémoire/connaissance/raisonnement intégrés ; livré avec AgentOS, runtime self-host pour exécuter des systèmes multi-agents en production.
 - [[AutoGen]] — Framework multi-agents de Microsoft Research — agents conversationnels qui collaborent et appellent des outils ; en maintenance depuis fin 2025 (successeur : Microsoft Agent Framework ; fork communautaire : AG2).
+- [[Browser Use]] — Agent de navigation open-source (MIT, Python) : on donne une tâche, un LLM la réalise dans un vrai navigateur en écrivant du Python contre le Chrome DevTools Protocol ; bibliothèque, CLI et serveur MCP, navigateur local ou cloud payant.
 - [[Claude Agent SDK]] — SDK d'Anthropic qui expose la boucle d'agent de Claude Code comme bibliothèque (Python, TypeScript) — outils intégrés (fichiers, shell, web), sous-agents, hooks, permissions, sessions, MCP, skills ; réservé aux modèles Claude, sous conditions commerciales d'Anthropic.
 - [[CrewAI]] — Framework multi-agents Python autonome (indépendant de LangChain) — orchestre des agents en rôles via des Crews et des Flows ; open-source avec une plateforme Enterprise managée pour la production.
 - [[Deep Agents]] — Harnais d'agent « batteries incluses » de l'équipe LangChain (MIT), construit sur LangGraph — système de fichiers à backends interchangeables, sous-agents à contexte isolé (outil `task`), résumé et déport du contexte sur disque, planification en option (`write_todos`) ; agnostique du modèle, Python et TypeScript.

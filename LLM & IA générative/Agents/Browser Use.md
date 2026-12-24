@@ -17,6 +17,14 @@ url_repo: https://github.com/browser-use/browser-use
 
 # Browser Use
 
+<!-- AUTO:BANDEAU:START -->
+> Agent de navigation open-source (MIT, Python) : on donne une tâche, un LLM la réalise dans un vrai navigateur en écrivant du Python contre le Chrome DevTools Protocol ; bibliothèque, CLI et serveur MCP, navigateur local ou cloud payant.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Librairie Python | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+<!-- AUTO:BANDEAU:END -->
+
 ## Définition
 
 Bibliothèque qui fait exécuter à un LLM une tâche dans un navigateur : remplir un formulaire,

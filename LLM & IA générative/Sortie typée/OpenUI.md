@@ -19,6 +19,11 @@ url_repo: https://github.com/thesysdev/openui
 # OpenUI
 
 <!-- AUTO:BANDEAU:START -->
+> Framework de Generative UI de Thesys : un langage compact lisible en flux (OpenUI Lang) par lequel un LLM compose une interface avec les seuls composants déclarés, rendus en React, Vue, Svelte, Angular, SwiftUI ou Jetpack Compose ; MIT.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Librairie TypeScript | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

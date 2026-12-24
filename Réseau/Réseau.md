@@ -28,4 +28,5 @@ tags: [networking, traffic-analysis, file-transfer]
 ### Briques
 - [[croc]] — Transfert de fichiers de machine à machine par phrase de passe : chiffrement de bout en bout via PAKE, relais public ou auto-hébergé, reprise sur interruption, un seul binaire.
 - [[Sniffnet]] — Moniteur de trafic réseau en Rust avec interface graphique multiplateforme : qui parle à qui, ports, protocoles, volumes, filtres, notifications et import/export PCAP.
+- [[Wireshark]] — Analyseur de paquets de référence (GPL-2.0, C) : capture en direct ou lecture de fichiers, dissection protocole par protocole, filtres d'affichage et statistiques, avec TShark en ligne de commande.
 <!-- AUTO:END -->

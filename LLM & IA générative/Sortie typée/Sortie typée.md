@@ -34,11 +34,13 @@ tags: [structured-output, decoding, data-validation]
 - [[Constrained decoding]] — domaines : ai-eng
 - [[Décomposer une question en signaux étroits]] — domaines : ai-eng, ml-eng
 - [[Entraîner pour la calibration]] — domaines : ai-eng, ml-eng
+- [[Generative UI]] — domaines : ai-eng
 - [[Modèle de décision]] — domaines : ai-eng, ml-eng
 - [[Structured outputs]] — domaines : ai-eng
 
 ### Briques
 - [[Guidance]] — Langage de contrôle de LLM (guidance-ai, ex-Microsoft Research) : entrelace génération et contrôle (conditionnels, boucles, outils) et contraint la sortie par regex/grammaire, avec token healing.
 - [[Instructor]] — Bibliothèque de sorties structurées pour LLM (Jason Liu) — emballe le client du fournisseur pour extraire des objets Pydantic validés, avec re-tentatives automatiques sur erreur de validation ; 15+ fournisseurs, multi-langages.
+- [[OpenUI]] — Framework de Generative UI de Thesys : un langage compact lisible en flux (OpenUI Lang) par lequel un LLM compose une interface avec les seuls composants déclarés, rendus en React, Vue, Svelte, Angular, SwiftUI ou Jetpack Compose ; MIT.
 - [[Outlines]] — Bibliothèque de génération structurée (.txt / dottxt-ai) : garantit une sortie conforme à un schéma JSON, une regex ou une grammaire par décodage contraint — masquage des tokens invalides à chaque pas.
 <!-- AUTO:END -->

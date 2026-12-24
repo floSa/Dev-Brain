@@ -17,6 +17,14 @@ url_repo: https://github.com/run-llama/liteparse
 
 # LiteParse
 
+<!-- AUTO:BANDEAU:START -->
+> Parseur de documents local de LlamaIndex (Apache-2.0, cœur Rust) : texte positionné, Markdown et JSON à boîtes englobantes depuis PDF, Office et images, OCR sélectif sur CPU ; liaisons Python, Node et WASM.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Librairie Rust | open-source | en bibliothèque, rien à héberger | production | amont non sondé |
+<!-- AUTO:BANDEAU:END -->
+
 ## Définition
 
 Outil autonome de parsing de documents publié par LlamaIndex, distinct du service cloud

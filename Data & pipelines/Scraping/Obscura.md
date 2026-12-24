@@ -21,6 +21,10 @@ url_repo: https://github.com/h4ckf0r0day/obscura
 
 <!-- AUTO:BANDEAU:START -->
 > Navigateur headless écrit en Rust (Apache-2.0) pour agents et extraction web — exécute le JavaScript avec V8, sans processus Chromium, et se pilote par Puppeteer, Playwright (CDP), en ligne de commande ou en serveur MCP.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| CLI Rust | open-source | en ligne de commande, rien à héberger | beta | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

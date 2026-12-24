@@ -18,6 +18,11 @@ url_repo: https://github.com/StarTrail-org/LEANN
 # LEANN
 
 <!-- AUTO:BANDEAU:START -->
+> Index vectoriel en bibliothèque Python qui ne stocke pas les embeddings mais les recalcule à la recherche sur un graphe élagué : un index bien plus petit pour du RAG sur poste personnel ; MIT.
+
+| Nature | Licence | Exécution | Maturité | Fraîcheur |
+|---|---|---|---|---|
+| Librairie Python | open-source | en bibliothèque, rien à héberger | beta | amont non sondé |
 <!-- AUTO:BANDEAU:END -->
 
 ## Définition

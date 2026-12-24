@@ -24,8 +24,8 @@ pitch: Amener la donnée d'où elle naît jusqu'où elle sert, de façon répét
 <!-- AUTO:START -->
 Axe métier **Data Engineering** (`data-eng`) — explorer par sous-domaine, puis descendre via le graphe local.
 
-- [[Bases de données]] — 24 page(s)
-- [[Data & pipelines]] — 20 page(s)
+- [[Bases de données]] — 25 page(s)
+- [[Data & pipelines]] — 22 page(s)
 - [[Outils de développement]] — 8 page(s)
 - [[Machine Learning]] — 7 page(s)
 - [[Web & API]] — 3 page(s)

@@ -1,18 +1,18 @@
 # Carte — DevBrain
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 1150 pages décrites dans 22 dossiers. À lire d'abord : le fichier du dossier voulu détaille chaque page.
+> 1171 pages décrites dans 22 dossiers. À lire d'abord : le fichier du dossier voulu détaille chaque page.
 
 - **Automatisation no-code** — 5 briques · 1 comparatif → [détail](carte/Automatisation%20no-code.md)
-- **Bases de données** — 71 briques · 17 notions · 12 comparatifs → [détail](carte/Bases%20de%20donn%C3%A9es.md)
+- **Bases de données** — 72 briques · 18 notions · 12 comparatifs → [détail](carte/Bases%20de%20donn%C3%A9es.md)
   - Administration — 7 briques · 1 comparatif
   - Bases de graphes — 7 briques · 1 notion · 1 comparatif
   - Ontologies et RDF — 13 briques · 8 notions · 2 comparatifs
   - Recherche — 11 briques · 3 notions · 1 comparatif
   - Relationnel — 6 briques · 1 comparatif
-  - Vectoriel — 11 briques · 2 notions · 1 comparatif
-- **Calcul distribué** — 7 briques · 2 comparatifs → [détail](carte/Calcul%20distribu%C3%A9.md)
-- **Data & pipelines** — 87 briques · 21 notions · 14 comparatifs → [1/2](carte/Data%20%26%20pipelines%20-%201%20sur%202.md) · [2/2](carte/Data%20%26%20pipelines%20-%202%20sur%202.md)
+  - Vectoriel — 12 briques · 3 notions · 1 comparatif
+- **Calcul distribué** — 8 briques · 2 comparatifs → [détail](carte/Calcul%20distribu%C3%A9.md)
+- **Data & pipelines** — 90 briques · 22 notions · 14 comparatifs → [1/2](carte/Data%20%26%20pipelines%20-%201%20sur%202.md) · [2/2](carte/Data%20%26%20pipelines%20-%202%20sur%202.md)
   - DataFrames — 5 briques · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%201%20sur%202.md)
   - Données industrielles — 6 briques · 3 notions · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%201%20sur%202.md)
   - Fiabilité des données — 5 briques · 5 notions · 2 comparatifs → [détail](carte/Data%20%26%20pipelines%20-%201%20sur%202.md)
@@ -20,8 +20,8 @@
   - Ingestion de données — 7 briques · 2 notions · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%201%20sur%202.md)
   - Messagerie — 5 briques · 1 notion · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%201%20sur%202.md)
   - Orchestration — 6 briques · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%201%20sur%202.md)
-  - Parsing — 19 briques · 5 notions · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%201%20sur%202.md)
-  - Scraping — 10 briques · 1 notion · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%202%20sur%202.md)
+  - Parsing — 20 briques · 5 notions · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%201%20sur%202.md)
+  - Scraping — 12 briques · 1 notion · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%202%20sur%202.md)
   - Visualisation — 5 briques · 1 comparatif → [détail](carte/Data%20%26%20pipelines%20-%202%20sur%202.md)
 - **Design & diagrammes** — 12 briques · 2 comparatifs → [détail](carte/Design%20%26%20diagrammes.md)
   - Diagrammes — 10 briques · 1 comparatif
@@ -30,9 +30,9 @@
   - Forges & CI-CD — 6 briques · 1 notion · 1 comparatif
 - **Documents** — 2 briques → [détail](carte/Documents.md)
 - **Interfaces & apps data** — 4 briques · 2 comparatifs → [détail](carte/Interfaces%20%26%20apps%20data.md)
-- **LLM & IA générative** — 104 briques · 98 notions · 10 comparatifs → [1/2](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md) · [2/2](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
-  - Agents — 12 briques · 15 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
-  - Agents de code — 25 briques · 2 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
+- **LLM & IA générative** — 107 briques · 100 notions · 10 comparatifs → [1/2](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md) · [2/2](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
+  - Agents — 13 briques · 16 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
+  - Agents de code — 26 briques · 2 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
   - Assistants — 8 briques · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
   - Fine-tuning — 5 briques · 12 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
   - Modèles de langage — 13 notions → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%201%20sur%202.md)
@@ -41,12 +41,12 @@
   - Passerelles — 3 briques · 2 notions → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
   - RAG & retrieval — 9 briques · 15 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
   - Runtimes — 8 briques · 13 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
-  - Sortie typée — 3 briques · 6 notions → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
+  - Sortie typée — 4 briques · 7 notions → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
   - Text-to-SQL — 5 briques · 1 notion · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
   - Évaluation — 7 briques · 9 notions · 1 comparatif → [détail](carte/LLM%20%26%20IA%20g%C3%A9n%C3%A9rative%20-%202%20sur%202.md)
-- **Machine Learning** — 117 briques · 207 notions · 18 comparatifs → [1/4](carte/Machine%20Learning%20-%201%20sur%204.md) · [2/4](carte/Machine%20Learning%20-%202%20sur%204.md) · [3/4](carte/Machine%20Learning%20-%203%20sur%204.md) · [4/4](carte/Machine%20Learning%20-%204%20sur%204.md)
+- **Machine Learning** — 117 briques · 208 notions · 18 comparatifs → [1/4](carte/Machine%20Learning%20-%201%20sur%204.md) · [2/4](carte/Machine%20Learning%20-%202%20sur%204.md) · [3/4](carte/Machine%20Learning%20-%203%20sur%204.md) · [4/4](carte/Machine%20Learning%20-%204%20sur%204.md)
   - Apprentissage par renforcement — 6 briques · 17 notions · 1 comparatif → [détail](carte/Machine%20Learning%20-%201%20sur%204.md)
-  - Apprentissage profond — 8 briques · 34 notions → [détail](carte/Machine%20Learning%20-%201%20sur%204.md)
+  - Apprentissage profond — 8 briques · 35 notions → [détail](carte/Machine%20Learning%20-%201%20sur%204.md)
   - Détection d'anomalies — 15 briques · 24 notions · 3 comparatifs → [détail](carte/Machine%20Learning%20-%202%20sur%204.md)
   - Embeddings & encodeurs — 4 briques · 3 notions · 1 comparatif → [détail](carte/Machine%20Learning%20-%202%20sur%204.md)
   - Interprétabilité — 7 briques · 7 notions · 1 comparatif → [détail](carte/Machine%20Learning%20-%202%20sur%204.md)
@@ -69,16 +69,16 @@
   - Recherche opérationnelle — 1 brique · 12 notions
   - Théorie de l'apprentissage — 6 notions
   - Théorie de l'information — 7 notions
-- **Médias** — 4 briques → [détail](carte/M%C3%A9dias.md)
-- **Observabilité** — 12 briques · 3 notions → [détail](carte/Observabilit%C3%A9.md)
-- **Outils de développement** — 61 briques · 18 notions · 7 comparatifs → [détail](carte/Outils%20de%20d%C3%A9veloppement.md)
+- **Médias** — 5 briques → [détail](carte/M%C3%A9dias.md)
+- **Observabilité** — 13 briques · 3 notions → [détail](carte/Observabilit%C3%A9.md)
+- **Outils de développement** — 63 briques · 18 notions · 7 comparatifs → [détail](carte/Outils%20de%20d%C3%A9veloppement.md)
   - Documentation technique — 5 briques · 1 notion · 1 comparatif
-  - Gestion de projet — 26 briques · 14 notions · 2 comparatifs
+  - Gestion de projet — 28 briques · 14 notions · 2 comparatifs
   - Notebooks — 5 briques · 1 notion
   - Qualité du code — 5 briques · 1 notion · 1 comparatif
 - **Patterns** — 10 patterns → [détail](carte/Patterns.md)
 - **Rules** — 14 règles → [détail](carte/Rules.md)
-- **Réseau** — 2 briques → [détail](carte/R%C3%A9seau.md)
+- **Réseau** — 3 briques → [détail](carte/R%C3%A9seau.md)
 - **Signal & audio** — 3 briques · 6 notions · 1 comparatif → [détail](carte/Signal%20%26%20audio.md)
   - Traitement — 2 briques · 6 notions · 1 comparatif
 - **Statistiques & inférence** — 10 briques · 46 notions · 1 comparatif → [détail](carte/Statistiques%20%26%20inf%C3%A9rence.md)
@@ -88,9 +88,9 @@
   - Probabilités — 9 notions
   - Tests & estimation — 4 briques · 14 notions · 1 comparatif
 - **Stockage** — 12 briques · 1 notion · 1 comparatif → [détail](carte/Stockage.md)
-- **Sécurité** — 23 briques · 14 notions · 3 comparatifs → [détail](carte/S%C3%A9curit%C3%A9.md)
-  - Analyse de vulnérabilités — 5 briques · 1 notion · 1 comparatif
+- **Sécurité** — 25 briques · 15 notions · 3 comparatifs → [détail](carte/S%C3%A9curit%C3%A9.md)
+  - Analyse de vulnérabilités — 6 briques · 1 notion · 1 comparatif
   - Authentification — 5 briques · 1 notion · 1 comparatif
-  - Systèmes IA — 9 briques · 11 notions · 1 comparatif
+  - Systèmes IA — 10 briques · 11 notions · 1 comparatif
 - **Web & API** — 10 briques · 3 notions · 1 comparatif → [détail](carte/Web%20%26%20API.md)
   - Reverse proxies — 4 briques · 1 notion · 1 comparatif

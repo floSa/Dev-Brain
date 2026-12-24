@@ -57,6 +57,7 @@ tags: [data-pipeline, dataframe, web-scraping, document-parsing, dataviz, data-t
 
 ### Notions
 - [[Catalogue de données et lignage]] — domaines : data-eng
+- [[Couche sémantique]] — domaines : data-eng, data-sci, ai-eng
 - [[EDA automatisée & profiling]] — domaines : data-sci, data-eng
 - [[Stream processing]] — domaines : data-eng
 

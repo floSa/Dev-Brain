@@ -1,7 +1,7 @@
 # Machine Learning — carte (1 sur 4)
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 82 pages, chacune avec son chemin et une ligne.
+> 83 pages, chacune avec son chemin et une ligne.
 > Couvre : Apprentissage par renforcement, Apprentissage profond.
 
 ## Au niveau du dossier
@@ -73,6 +73,7 @@
 - [[GANs]] · notion · `Machine Learning/Apprentissage profond/GANs.md` — Deux réseaux en jeu adversarial : un générateur $G$ fabrique des images à partir de bruit, un discriminateur $D$ tente de distinguer le vrai du faux.
 - [[Gradient checkpointing]] · notion · `Machine Learning/Apprentissage profond/Gradient checkpointing.md` — Échanger du calcul contre de la mémoire : au lieu de garder en VRAM toutes les activations du forward (nécessaires au backward), on n'en conserve que…
 - [[Graph Neural Networks]] · notion · `Machine Learning/Apprentissage profond/Graph Neural Networks.md` — Réseaux de neurones opérant directement sur des graphes (nœuds + arêtes), là où CNN et Transformers supposent une grille ou une séquence régulière.
+- [[Grokking]] · notion · `Machine Learning/Apprentissage profond/Grokking.md` — Un réseau atteint d'abord une précision parfaite sur ses données d'entraînement en les mémorisant, avec une généralisation au niveau du hasard ; bien plus…
 - [[Image generation]] · notion · `Machine Learning/Apprentissage profond/Image generation.md` — Synthèse d'images à partir d'une description (text-to-image) ou d'une autre image (image-to-image, inpainting, outpainting).
 - [[Kolmogorov-Arnold Networks]] · notion · `Machine Learning/Apprentissage profond/Kolmogorov-Arnold Networks.md` — Architecture de réseau de neurones proposée en 2024 comme alternative au perceptron multicouche (MLP) : au lieu de poids linéaires fixes + activations fixes…
 - [[LSTM et réseaux récurrents]] · notion · `Machine Learning/Apprentissage profond/LSTM et réseaux récurrents.md` — Un réseau récurrent (RNN) lit une séquence pas à pas et résume ce qu'il a vu dans un état caché réinjecté au pas suivant.

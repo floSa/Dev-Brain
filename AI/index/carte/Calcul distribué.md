@@ -1,7 +1,7 @@
 # Calcul distribué — carte
 
 > Généré par `AI/scripts/build_carte.py`. Ne pas éditer à la main.
-> 9 pages, chacune avec son chemin et une ligne.
+> 10 pages, chacune avec son chemin et une ligne.
 
 ## Au niveau du dossier
 - [[CuPy]] · brique · `Calcul distribué/CuPy.md` — NumPy/SciPy sur GPU : tableau ndarray compatible drop-in exécuté sur CUDA/ROCm, pour accélérer le calcul numérique existant sans réécrire le code.
@@ -9,6 +9,7 @@
 - [[Daytona]] · brique · `Calcul distribué/Daytona.md` — Bacs à sable managés pour code généré par IA — kernel dédié, snapshots d'état et démarrage annoncé sous 90 ms ; passé closed-source en juin 2026, le dépôt…
 - [[E2B]] · brique · `Calcul distribué/E2B.md` — Bacs à sable pour code généré par IA (Apache-2.0) — microVM Firecracker démarrant en moins de 200 ms, pilotée par SDK Python et TypeScript ; cloud managé ou…
 - [[Modal]] · brique · `Calcul distribué/Modal.md` — Plateforme de calcul serverless Python-first (propriétaire) — décorateurs à la place des Dockerfiles, démarrage à froid sous la seconde et facturation à la…
+- [[OpenSandbox]] · brique · `Calcul distribué/OpenSandbox.md` — Plateforme de bacs à sable pour agents d'IA (Apache-2.0, projet de l'Agentic AI Foundation) — une API unique pour créer des environnements isolés qui exécutent…
 - [[Ray]] · brique · `Calcul distribué/Ray.md` — Moteur de calcul distribué Python (« AI compute engine ») : un runtime de tâches et d'acteurs scalant du laptop au cluster, surmonté de bibliothèques ML…
 - [[Spark]] · brique · `Calcul distribué/Spark.md` — Moteur unifié de traitement de données à grande échelle (JVM) : SQL, DataFrames, streaming structuré et MLlib sur cluster, exécution en mémoire et API PySpark.
 - [[Comparatif - Calcul distribué]] · comparatif · `Calcul distribué/Comparatif - Calcul distribué.md` — ce qu'on distribue — une table, un tableau, du code Python quelconque — ou bien on ne distribue rien du tout et l'on descend simplement sur le GPU.

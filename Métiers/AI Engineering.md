@@ -25,15 +25,16 @@ pitch: Construire une application autour d'un modèle de langage — contexte, o
 <!-- AUTO:START -->
 Axe métier **AI Engineering** (`ai-eng`) — explorer par sous-domaine, puis descendre via le graphe local.
 
-- [[LLM & IA générative]] — 125 page(s)
+- [[LLM & IA générative]] — 128 page(s)
 - [[Machine Learning]] — 50 page(s)
-- [[Outils de développement]] — 46 page(s)
-- [[Bases de données]] — 14 page(s)
-- [[Sécurité]] — 12 page(s)
-- [[Data & pipelines]] — 5 page(s)
+- [[Outils de développement]] — 48 page(s)
+- [[Bases de données]] — 15 page(s)
+- [[Sécurité]] — 14 page(s)
+- [[Data & pipelines]] — 7 page(s)
 - [[Design & diagrammes]] — 5 page(s)
 - [[Mathématiques]] — 3 page(s)
 - [[Web & API]] — 3 page(s)
 - [[Médias]] — 2 page(s)
+- [[Calcul distribué]] — 1 page(s)
 - [[Documents]] — 1 page(s)
 <!-- AUTO:END -->
