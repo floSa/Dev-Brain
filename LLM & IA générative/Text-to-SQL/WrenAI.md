@@ -69,4 +69,5 @@ ClickHouse, Redshift, Databricks, DuckDB. Moteur en Rust (Wren Engine), services
 ## Voir aussi
 
 - [[Text-to-SQL]] — la notion du dossier
+- [[Couche sémantique]] — la notion derrière le MDL : métriques définies une fois
 - [[Comparatif - Frameworks text-to-SQL]] — ce qui départage les frameworks du dossier
