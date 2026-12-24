@@ -24,9 +24,9 @@
 
   Aucun comparatif dans le dossier et ≥ 2 briques de la catégorie → en proposer un, page
   **et** `.base` (`check_brain` le réclame déjà en `[WARN] R8a`). **Un comparatif créé a un
-  consommateur que le dossier ne rend pas** — le seul de toute la table : le hub
+  consommateur que le dossier ne rend pas**, à la racine : le hub
   `Comparatifs/Comparatifs.md`, qui les réunit tous et n'est dans le rayon d'aucune
-  insertion, puisqu'il vit à la racine.
+  insertion.
 
   - **`Home.md`** — son compte « N comparatifs » est écrit à la main : l'augmenter.
   - **Le hub — généré.** Sa zone AUTO se remplit depuis `role: comparatif` : `cloturer-brain`
