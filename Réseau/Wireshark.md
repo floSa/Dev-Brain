@@ -38,8 +38,9 @@ Foundation ; le dépôt de référence est sur GitLab, GitHub n'en est qu'un mir
 
 La branche **5.0** ajoute l'attribution d'un paquet au processus qui l'a émis ou reçu sur la
 machine de capture : option `--process-info`, sous Windows, Linux et macOS, enregistrée dans le
-fichier pcapng. En mode `full`, le chemin, la ligne de commande et l'utilisateur sont aussi
-conservés.
+fichier pcapng. Dans Wireshark, l'identifiant et le nom du processus sont
+enregistrés par défaut ; en mode `full`, le chemin, la ligne de commande et l'utilisateur le sont
+aussi. `editcap --discard-process-info` les retire avant de partager une capture.
 
 ## Prendre si / Écarter si
 
@@ -56,7 +57,7 @@ conservés.
 - Point d'entrée — interface graphique Qt, ou `tshark` en ligne de commande
 - Prérequis — Npcap sous Windows, libpcap ailleurs ; des droits de capture, à accorder à `dumpcap` plutôt que de lancer toute l'application en administrateur
 - Exécution — sur le poste, en local
-- Coût — gratuit, GPL
+- Coût — gratuit, GPL-2.0 ou ultérieure
 
 ## Écosystème
 
