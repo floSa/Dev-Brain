@@ -8,7 +8,7 @@ description: |
   Creates the requested page AND updates the folder's comparatif, notion and peer
   bricks, wires links both ways, keeps alternatives and pitches in sync. CAPTURE
   ONLY: closing the write (regenerate, validate, commit) belongs to the companion
-  skill `cloturer-brain`. Also owns the NEW CATEGORY VALUE procedure (brain.yml + taxonomie.md + tags.md, same commit as the pages) and the UPDATE path — "le pitch de X a change",
+  skill `cloturer-brain`. Also owns the NEW CATEGORY VALUE procedure (brain.yml + taxonomie.md + tags.md, same commit series as the pages) and the UPDATE path — "le pitch de X a change",
   "X est abandonne", "reclasse X", a rename or a deletion: propagate the side
   effects of a changed field to its consumers (see *Procedure — mode mise a jour*).
 ---
