@@ -14689,7 +14689,7 @@
       "domaines": [
         "ai-eng"
       ],
-      "pitch": "Plan de contrôle au-dessus des CLI d'agents de code installées localement (Claude Code, Codex, Cursor, OpenCode, Grok) : desktop, web et mobile, sans parler lui-même à un LLM.",
+      "pitch": "Plan de contrôle open source au-dessus des agents de code installés sur la machine (Claude Code, Codex, OpenCode, Pi, GitHub Copilot, tout agent ACP) : desktop, web et mobile ; le code est écrit par l'agent piloté, avec son modèle.",
       "tags": [
         "code-assistant",
         "agents",
