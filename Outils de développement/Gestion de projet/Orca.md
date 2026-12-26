@@ -56,7 +56,7 @@ Orca n'est pas un agent : il lance ceux qui tournent en terminal (Claude Code, C
 
 - [[Claude Squad]] — Application de terminal (AGPL-3.0, Go) qui gère plusieurs agents de code en parallèle, chacun dans une session tmux et un worktree git à lui, avec aperçu, diff, validation et poussée de la branche — mais tmux et gh sont requis, et l'AGPL pèse si l'outil est offert en service. — tient dans un terminal, sur tmux ; Orca est une application graphique avec accès mobile.
 - [[Vibe Kanban]] — Application locale (Apache-2.0, Rust) : un tableau Kanban où chaque carte lance un agent de code dans un espace de travail isolé — branche, terminal, serveur de développement — avec revue de diff commentée et création de pull request — mais la société bloop qui la portait a fermé le 2026-04-10 et le projet vit en maintenance communautaire. — organise le travail en cartes d'un tableau ; Orca, en espaces de travail par worktree.
-- [[t3code]] — Plan de contrôle au-dessus des CLI d'agents de code installées localement (Claude Code, Codex, Cursor, OpenCode, Grok) : desktop, web et mobile, sans parler lui-même à un LLM. — même place au-dessus des CLI d'agents, en plus sobre.
+- [[t3code]] — Plan de contrôle open source au-dessus des agents de code installés sur la machine (Claude Code, Codex, OpenCode, Pi, GitHub Copilot, tout agent ACP) : desktop, web et mobile ; le code est écrit par l'agent piloté, avec son modèle. — même place au-dessus des CLI d'agents, en plus sobre.
 
 ## Ressources
 
