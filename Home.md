@@ -30,7 +30,7 @@ Un dossier par domaine, à la racine ; sa page `role: hub` porte son nom.
 - [[Observabilité]] — 13 briques
 - [[Réseau]] — 7 briques, 1 sous-domaine : [[Accès distant]]
 - [[Documents]] — 2 briques
-- [[DevOps]] — 16 briques, 2 sous-domaines
+- [[DevOps]] — 17 briques, 2 sous-domaines
 
 ## Métiers — les 6 axes transverses
 
