@@ -219,7 +219,7 @@
   [data-path="Web & API/Reverse proxies/Comparatif - Reverse proxies.md"]
 ) { --role-color: var(--role-comparatif); }
 
-/* brique : 589 */
+/* brique : 590 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Automatisation no-code/Activepieces.md"],
   [data-path="Automatisation no-code/Windmill.md"],
@@ -424,6 +424,7 @@
   [data-path="DevOps/Forges & CI-CD/Jenkins.md"],
   [data-path="DevOps/Forges & CI-CD/Woodpecker CI.md"],
   [data-path="DevOps/OpenTofu.md"],
+  [data-path="DevOps/Proxmox VE.md"],
   [data-path="Documents/Page to Markdown.md"],
   [data-path="Documents/Stirling PDF.md"],
   [data-path="Interfaces & apps data/Dash.md"],

@@ -27,7 +27,7 @@
     "Web & API"
   ],
   "scope": "v2-only (réservoir v1 exclu)",
-  "count": 1282,
+  "count": 1283,
   "tags_index": {
     "ab-testing": [
       "A/B testing",
@@ -4217,6 +4217,7 @@
       "Pipelines CI-CD on-prem — runners, secrets et artefacts",
       "Podman",
       "Prometheus",
+      "Proxmox VE",
       "RAG documentaire on-prem - clé en main ou assemblé",
       "RAGFlow",
       "RabbitMQ",
@@ -12811,7 +12812,8 @@
         "[[OpenTofu]]",
         "[[Docker]]",
         "[[Kubernetes]]",
-        "[[SOPS]]"
+        "[[SOPS]]",
+        "[[Proxmox VE]]"
       ],
       "maturite": "production"
     },
@@ -13519,7 +13521,35 @@
         "[[Ansible]]",
         "[[OpenBao]]",
         "[[Kubernetes]]",
-        "[[Harbor]]"
+        "[[Harbor]]",
+        "[[Proxmox VE]]"
+      ],
+      "maturite": "production"
+    },
+    {
+      "path": "DevOps/Proxmox VE.md",
+      "nom": "Proxmox VE",
+      "alias": [
+        "proxmox",
+        "pve",
+        "proxmox virtual environment"
+      ],
+      "role": "brique",
+      "categorie": "devops/infrastructure",
+      "famille": "plateforme",
+      "langage": "Perl, Rust, JavaScript",
+      "domaines": [
+        "infra-ops"
+      ],
+      "pitch": "Hyperviseur libre prêt à installer (AGPL-3.0, sur base Debian) : machines virtuelles KVM et conteneurs LXC pilotés depuis le navigateur, avec instantanés, sauvegardes, cluster, haute disponibilité, ZFS et Ceph intégrés — l'abonnement, facultatif, paie le dépôt de paquets stable et le support ; de trop pour une seule petite machine où Docker suffit.",
+      "tags": [
+        "self-hosted"
+      ],
+      "alternatives": [],
+      "complements": [
+        "[[OpenTofu]]",
+        "[[Ansible]]",
+        "[[Ceph]]"
       ],
       "maturite": "production"
     },
@@ -38861,7 +38891,8 @@
       ],
       "complements": [
         "[[lakeFS]]",
-        "[[DVC]]"
+        "[[DVC]]",
+        "[[Proxmox VE]]"
       ],
       "maturite": "production"
     },

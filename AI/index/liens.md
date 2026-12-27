@@ -1,7 +1,7 @@
 # Carte des liens — DevBrain
 
 > Généré par `AI/scripts/build_links.py`. Ne pas éditer à la main.
-> 1282 pages actives.
+> 1283 pages actives.
 
 ## Par page
 
@@ -122,8 +122,8 @@
 
 ### Ansible  ·  brique
 - tags : `infrastructure-as-code`, `reproducibility`
-- liens sortants : [[DevOps]], [[Docker]], [[Gestion des secrets]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Kubernetes]], [[OpenTofu]], [[SOPS]]
-- liens entrants : [[DevOps]], [[Docker]], [[Gestion des secrets]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Inférence en bordure - modèles sur du matériel d'atelier]], [[Kubernetes]], [[OpenTofu]], [[SOPS]]
+- liens sortants : [[DevOps]], [[Docker]], [[Gestion des secrets]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Kubernetes]], [[OpenTofu]], [[Proxmox VE]], [[SOPS]]
+- liens entrants : [[DevOps]], [[Docker]], [[Gestion des secrets]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Inférence en bordure - modèles sur du matériel d'atelier]], [[Kubernetes]], [[OpenTofu]], [[Proxmox VE]], [[SOPS]]
 
 ### AnythingLLM  ·  brique
 - tags : `llm`, `local-llm`, `rag`, `agents`, `mcp`, `self-hosted`
@@ -342,8 +342,8 @@
 
 ### Ceph  ·  brique
 - tags : `object-storage`, `s3-compatible`
-- liens sortants : [[AWS S3]], [[Apache Ozone]], [[Cloudflare R2]], [[Comparatif - Stockage objet]], [[DVC]], [[Garage]], [[MinIO]], [[OpenStack Swift]], [[RustFS]], [[SeaweedFS]], [[Stockage]], [[Stockage objet et API S3]], [[lakeFS]]
-- liens entrants : [[AWS S3]], [[Apache Iceberg]], [[Apache Ozone]], [[Cloudflare R2]], [[Comparatif - Stockage objet]], [[DVC]], [[Garage]], [[MLflow]], [[MinIO]], [[Métriques, logs et traces]], [[OLTP, OLAP et lakehouse]], [[OpenStack Swift]], [[Parquet]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[RustFS]], [[SeaweedFS]], [[Stockage]], [[Stockage objet et API S3]], [[Tempo]], [[Trino]], [[croc]], [[lakeFS]]
+- liens sortants : [[AWS S3]], [[Apache Ozone]], [[Cloudflare R2]], [[Comparatif - Stockage objet]], [[DVC]], [[Garage]], [[MinIO]], [[OpenStack Swift]], [[Proxmox VE]], [[RustFS]], [[SeaweedFS]], [[Stockage]], [[Stockage objet et API S3]], [[lakeFS]]
+- liens entrants : [[AWS S3]], [[Apache Iceberg]], [[Apache Ozone]], [[Cloudflare R2]], [[Comparatif - Stockage objet]], [[DVC]], [[Garage]], [[MLflow]], [[MinIO]], [[Métriques, logs et traces]], [[OLTP, OLAP et lakehouse]], [[OpenStack Swift]], [[Parquet]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[Proxmox VE]], [[RustFS]], [[SeaweedFS]], [[Stockage]], [[Stockage objet et API S3]], [[Tempo]], [[Trino]], [[croc]], [[lakeFS]]
 
 ### changedetection.io  ·  brique
 - tags : `web-scraping`, `alerting`, `self-hosted`
@@ -638,7 +638,7 @@
 ### Docker Compose  ·  brique
 - tags : `container`
 - liens sortants : [[CVAT]], [[Caddy]], [[Comparatif - Orchestration de conteneurs]], [[Conteneurs & orchestration]], [[Docker]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[Kubernetes]], [[Label Studio]], [[Nginx]], [[Node-RED]], [[Podman]], [[Traefik]], [[k3s]]
-- liens entrants : [[CVAT]], [[Caddy]], [[Comparatif - Orchestration de conteneurs]], [[Conteneurs & orchestration]], [[Docker]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[Gestion des secrets]], [[Inférence en bordure - modèles sur du matériel d'atelier]], [[Kubernetes]], [[Label Studio]], [[Nginx]], [[Node-RED]], [[Podman]], [[Reverse proxy et TLS]], [[Traefik]], [[k3s]]
+- liens entrants : [[CVAT]], [[Caddy]], [[Comparatif - Orchestration de conteneurs]], [[Conteneurs & orchestration]], [[DevOps]], [[Docker]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[Gestion des secrets]], [[Inférence en bordure - modèles sur du matériel d'atelier]], [[Kubernetes]], [[Label Studio]], [[Nginx]], [[Node-RED]], [[Podman]], [[Proxmox VE]], [[Reverse proxy et TLS]], [[Traefik]], [[k3s]]
 
 ### Docling  ·  brique
 - tags : `document-parsing`, `rag`, `table-extraction`, `layout-analysis`
@@ -1183,7 +1183,7 @@
 ### Kubernetes  ·  brique
 - tags : `container`, `kubernetes`, `self-hosted`
 - liens sortants : [[Ansible]], [[Argo CD]], [[BentoML]], [[CVAT]], [[Comparatif - Orchestration de conteneurs]], [[Conteneurs & orchestration]], [[DataHub]], [[Docker Compose]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[EMQX]], [[GitLab CE]], [[HAProxy]], [[Harbor]], [[Helm]], [[Jenkins]], [[KServe]], [[Keycloak]], [[Kubeflow]], [[Label Studio]], [[NATS]], [[Nginx]], [[OpenBao]], [[OpenMetadata]], [[OpenTofu]], [[RabbitMQ]], [[Ray Serve]], [[Redpanda]], [[SOPS]], [[Seldon Core]], [[Traefik]], [[Trivy]], [[Woodpecker CI]], [[Zot]], [[k3s]], [[lakeFS]]
-- liens entrants : [[Ansible]], [[Apache Superset]], [[Argo CD]], [[BentoML]], [[CVAT]], [[Comparatif - Orchestration de conteneurs]], [[Conteneurs & orchestration]], [[DataHub]], [[DevOps]], [[Docker Compose]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[EMQX]], [[Gestion des secrets]], [[GitLab CE]], [[HAProxy]], [[Harbor]], [[Helm]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Jenkins]], [[KServe]], [[Keycloak]], [[Kubeflow]], [[Label Studio]], [[NATS]], [[Nginx]], [[OpenBao]], [[OpenMetadata]], [[OpenTofu]], [[Plateformes data & IA]], [[RabbitMQ]], [[Ray Serve]], [[Redpanda]], [[Reverse proxy et TLS]], [[SOPS]], [[Seldon Core]], [[Traefik]], [[Trino]], [[Trivy]], [[Woodpecker CI]], [[Zot]], [[k3s]], [[lakeFS]]
+- liens entrants : [[Ansible]], [[Apache Superset]], [[Argo CD]], [[BentoML]], [[CVAT]], [[Comparatif - Orchestration de conteneurs]], [[Conteneurs & orchestration]], [[DataHub]], [[DevOps]], [[Docker Compose]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[EMQX]], [[Gestion des secrets]], [[GitLab CE]], [[HAProxy]], [[Harbor]], [[Helm]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Jenkins]], [[KServe]], [[Keycloak]], [[Kubeflow]], [[Label Studio]], [[NATS]], [[Nginx]], [[OpenBao]], [[OpenMetadata]], [[OpenTofu]], [[Plateformes data & IA]], [[Proxmox VE]], [[RabbitMQ]], [[Ray Serve]], [[Redpanda]], [[Reverse proxy et TLS]], [[SOPS]], [[Seldon Core]], [[Traefik]], [[Trino]], [[Trivy]], [[Woodpecker CI]], [[Zot]], [[k3s]], [[lakeFS]]
 
 ### Label Studio  ·  brique
 - tags : `annotation`, `human-in-the-loop`, `self-hosted`, `computer-vision`, `ner`
@@ -1787,8 +1787,8 @@
 
 ### OpenTofu  ·  brique
 - tags : `infrastructure-as-code`, `reproducibility`
-- liens sortants : [[Ansible]], [[DevOps]], [[Gestion des secrets]], [[Harbor]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Kubernetes]], [[OpenBao]]
-- liens entrants : [[Ansible]], [[DevOps]], [[Gestion des secrets]], [[Harbor]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Kubernetes]], [[OpenBao]]
+- liens sortants : [[Ansible]], [[DevOps]], [[Gestion des secrets]], [[Harbor]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Kubernetes]], [[OpenBao]], [[Proxmox VE]]
+- liens entrants : [[Ansible]], [[DevOps]], [[Gestion des secrets]], [[Harbor]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Kubernetes]], [[OpenBao]], [[Proxmox VE]]
 
 ### OpenUI  ·  brique
 - tags : `llm`, `structured-output`, `streaming`, `agents`
@@ -2044,6 +2044,11 @@
 - tags : `ontology`
 - liens sortants : [[Apache Jena]], [[LinkML]], [[OWL et raisonnement]], [[Ontologie]], [[Ontologies et RDF]], [[Ontologies industrielles]], [[Ontop]], [[Owlready2]], [[RDF4J]]
 - liens entrants : [[Comparatif - Outils RDF et OWL en Python]], [[Graphe de connaissances]], [[LinkML]], [[OWL et raisonnement]], [[Ontologie]], [[Ontologies et RDF]], [[Ontop]], [[Owlready2]], [[Pattern - Graphe de connaissances industriel sur site]]
+
+### Proxmox VE  ·  brique
+- tags : `self-hosted`
+- liens sortants : [[Ansible]], [[Ceph]], [[DevOps]], [[Docker Compose]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Kubernetes]], [[OpenTofu]], [[Sauvegarde 3-2-1]]
+- liens entrants : [[Ansible]], [[Ceph]], [[DevOps]], [[OpenTofu]]
 
 ### psycopg2  ·  brique
 - tags : `postgres`, `relational`, `db-driver`
@@ -3472,8 +3477,8 @@
 
 ### DevOps  ·  hub
 - tags : `container`, `ci-cd`, `deployment-strategy`
-- liens sortants : [[Ansible]], [[Argo CD]], [[Comparatif - CI-CD auto-hébergé]], [[Comparatif - Registres d'images]], [[Conteneurs & orchestration]], [[Docker]], [[Forgejo]], [[Forges & CI-CD]], [[GitHub Actions]], [[GitLab CE]], [[Harbor]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Jenkins]], [[Kubernetes]], [[OpenTofu]], [[Outils de développement]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[Reverse proxies]], [[Sauvegarde 3-2-1]], [[Woodpecker CI]], [[Zot]], [[testcontainers]]
-- liens entrants : [[Ansible]], [[Argo CD]], [[Comparatif - CI-CD auto-hébergé]], [[Forgejo]], [[GitHub Actions]], [[GitLab CE]], [[Infrastructure & Ops]], [[Jenkins]], [[MLOps]], [[OpenTofu]], [[Outils de développement]], [[Stockage]], [[Woodpecker CI]]
+- liens sortants : [[Ansible]], [[Argo CD]], [[Comparatif - CI-CD auto-hébergé]], [[Comparatif - Registres d'images]], [[Conteneurs & orchestration]], [[Docker]], [[Docker Compose]], [[Forgejo]], [[Forges & CI-CD]], [[GitHub Actions]], [[GitLab CE]], [[Harbor]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Jenkins]], [[Kubernetes]], [[OpenTofu]], [[Outils de développement]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[Proxmox VE]], [[Reverse proxies]], [[Sauvegarde 3-2-1]], [[Woodpecker CI]], [[Zot]], [[testcontainers]]
+- liens entrants : [[Ansible]], [[Argo CD]], [[Comparatif - CI-CD auto-hébergé]], [[Forgejo]], [[GitHub Actions]], [[GitLab CE]], [[Infrastructure & Ops]], [[Jenkins]], [[MLOps]], [[OpenTofu]], [[Outils de développement]], [[Proxmox VE]], [[Stockage]], [[Woodpecker CI]]
 
 ### Diagrammes  ·  hub
 - tags : `diagram`, `diagram-as-code`, `whiteboard`, `isometric`
@@ -4908,7 +4913,7 @@
 ### Infrastructure as code — configuration, provisionnement et idempotence  ·  notion
 - tags : `infrastructure-as-code`, `reproducibility`
 - liens sortants : [[Ansible]], [[Argo CD]], [[Comparatif - Registres d'images]], [[Docker]], [[Du Compose à Kubernetes — quand changer d'échelle]], [[Gestion des secrets]], [[Harbor]], [[Kubernetes]], [[OpenBao]], [[OpenTofu]], [[Packaging Python et environnements reproductibles]], [[Pipelines CI-CD on-prem — runners, secrets et artefacts]], [[Podman]], [[SOPS]], [[Zot]], [[k3s]]
-- liens entrants : [[Ansible]], [[DevOps]], [[OpenTofu]], [[Packaging Python et environnements reproductibles]], [[Sauvegarde 3-2-1]]
+- liens entrants : [[Ansible]], [[DevOps]], [[OpenTofu]], [[Packaging Python et environnements reproductibles]], [[Proxmox VE]], [[Sauvegarde 3-2-1]]
 
 ### Inférence bayésienne  ·  notion
 - tags : `bayesian`, `statistical-inference`, `prior`
@@ -5888,7 +5893,7 @@
 ### Sauvegarde 3-2-1  ·  notion
 - tags : `self-hosted`
 - liens sortants : [[Gestion des secrets]], [[Infrastructure as code — configuration, provisionnement et idempotence]], [[Segmentation réseau et confiance zéro]], [[Stockage objet et API S3]], [[Uptime Kuma]], [[Versionnage de données]]
-- liens entrants : [[AWS S3]], [[DevOps]], [[Garage]], [[SeaweedFS]], [[Stockage]], [[Uptime Kuma]]
+- liens entrants : [[AWS S3]], [[DevOps]], [[Garage]], [[Proxmox VE]], [[SeaweedFS]], [[Stockage]], [[Uptime Kuma]]
 
 ### Scaling laws  ·  notion
 - tags : `scaling-laws`, `llm`, `deep-learning`
@@ -6741,7 +6746,7 @@
 - `secret-scanning` : Analyse de vulnérabilités, Gitleaks, Rule - Secrets hors du dépôt, Sécurité, Trivy  — pas de page concept dédiée
 - `secrets-management` : Gestion des secrets, Honeytokens, OpenBao, Rule - Image Docker minimale, Rule - Secrets hors du dépôt, SOPS, Sécurité
 - `segmentation` : CVAT, Comparatif - Détection & segmentation, Detectron2, Métriques vision, Segment Anything (SAM), Segmentation, Vision, albumentations
-- `self-hosted` : Accès distant derrière un NAT, ActivityWatch, Airbyte, Alertmanager, Annotation de données, AnythingLLM, Apache DevLake, Apache NiFi, Apache Superset, Argo CD, Authelia, Authentik, Automatisation no-code, Beszel, CVAT, Caddy, Choisir un modèle d'embedding, Comparatif - BI auto-hébergée, Comparatif - CI-CD auto-hébergé, Comparatif - Plateformes LLM auto-hébergées, Comparatif - Registres d'images, Dataiku, Debezium, DeepSeek Harness, DeepWiki-Open, Dependency-Track, EMQX, Forgejo, Forges & CI-CD, Gestion des secrets, GitLab CE, HAProxy, Harbor, Headscale, Honeytokens, Indra OCR, Infinity, Jaeger, Jenkins, Kafka, Kanboard, Keycloak, Kimai, Kroki, Kubeflow, Kubernetes, Label Studio, LibreChat, Licences de modèles open weights, Meilisearch, Metabase, Mosquitto, NATS, NetBird, Netdata, Nginx, Node-RED, Observabilité, Open WebUI, OpenBao, OpenMAIC, OpenSandbox, OpenShell, OpenTelemetry, PR-Agent, Pipelines CI-CD on-prem — runners, secrets et artefacts, Podman, Prometheus, RAG documentaire on-prem - clé en main ou assemblé, RAGFlow, RabbitMQ, Redmine, Redpanda, Reverse proxy et TLS, Sauvegarde 3-2-1, Segmentation réseau et confiance zéro, Stirling PDF, Stockage, Surya, Tempo, Text Embeddings Inference, Traefik, Typesense, Uptime Kuma, VictoriaMetrics, Vikunja, Web-Check, Wekan, WireGuard, Woodpecker CI, Zabbix, Zot, changedetection.io, croc, frp, k3s, lakeFS, olmOCR  — pas de page concept dédiée
+- `self-hosted` : Accès distant derrière un NAT, ActivityWatch, Airbyte, Alertmanager, Annotation de données, AnythingLLM, Apache DevLake, Apache NiFi, Apache Superset, Argo CD, Authelia, Authentik, Automatisation no-code, Beszel, CVAT, Caddy, Choisir un modèle d'embedding, Comparatif - BI auto-hébergée, Comparatif - CI-CD auto-hébergé, Comparatif - Plateformes LLM auto-hébergées, Comparatif - Registres d'images, Dataiku, Debezium, DeepSeek Harness, DeepWiki-Open, Dependency-Track, EMQX, Forgejo, Forges & CI-CD, Gestion des secrets, GitLab CE, HAProxy, Harbor, Headscale, Honeytokens, Indra OCR, Infinity, Jaeger, Jenkins, Kafka, Kanboard, Keycloak, Kimai, Kroki, Kubeflow, Kubernetes, Label Studio, LibreChat, Licences de modèles open weights, Meilisearch, Metabase, Mosquitto, NATS, NetBird, Netdata, Nginx, Node-RED, Observabilité, Open WebUI, OpenBao, OpenMAIC, OpenSandbox, OpenShell, OpenTelemetry, PR-Agent, Pipelines CI-CD on-prem — runners, secrets et artefacts, Podman, Prometheus, Proxmox VE, RAG documentaire on-prem - clé en main ou assemblé, RAGFlow, RabbitMQ, Redmine, Redpanda, Reverse proxy et TLS, Sauvegarde 3-2-1, Segmentation réseau et confiance zéro, Stirling PDF, Stockage, Surya, Tempo, Text Embeddings Inference, Traefik, Typesense, Uptime Kuma, VictoriaMetrics, Vikunja, Web-Check, Wekan, WireGuard, Woodpecker CI, Zabbix, Zot, changedetection.io, croc, frp, k3s, lakeFS, olmOCR  — pas de page concept dédiée
 - `self-play` : AlphaZero and self-play, Apprentissage par renforcement, Comparatif - Reinforcement learning, Counterfactual Regret Minimization, Pattern - Moteur de jeu pur + IA séparée
 - `self-supervised` : Anomalie acoustique, Apprentissage auto-supervisé en vision, Apprentissage contrastif, Dinomaly, Modèles de fondation vision, Pré-entraînement, affinage et apprentissage en contexte  — pas de page concept dédiée
 - `semantic-search` : Bases de données vectorielles, Choisir un modèle d'embedding, Comparatif - Embeddings, Embedding multimodal et modality gap, Embeddings & encodeurs, FastEmbed, Haystack, Hybrid retrieval, Infinity, LLM caching, Late-interaction retrieval, Marqo, Meilisearch, OpenSearch, Pinecone, RAG, RAG & retrieval, Recherche d'information, Recherche sémantique, Recherche vectorielle approximative, Text Embeddings Inference, embeddings, sentence-transformers, txtai
@@ -7001,7 +7006,7 @@
 - `search` (porté par : Apache Solr, BM25, Bases de données, Comparatif - Moteurs de recherche, Elasticsearch, Hybrid retrieval, Index inversé, Lucene, Marqo, Meilisearch, OpenSearch, Recherche sémantique, Recherche vectorielle approximative, Typesense, Vespa, bm25s, rank-bm25, txtai)
 - `second-order` (porté par : Newton & quasi-Newton, Optimisation)
 - `secret-scanning` (porté par : Analyse de vulnérabilités, Gitleaks, Rule - Secrets hors du dépôt, Sécurité, Trivy)
-- `self-hosted` (porté par : Accès distant derrière un NAT, ActivityWatch, Airbyte, Alertmanager, Annotation de données, AnythingLLM, Apache DevLake, Apache NiFi, Apache Superset, Argo CD, Authelia, Authentik, Automatisation no-code, Beszel, CVAT, Caddy, Choisir un modèle d'embedding, Comparatif - BI auto-hébergée, Comparatif - CI-CD auto-hébergé, Comparatif - Plateformes LLM auto-hébergées, Comparatif - Registres d'images, Dataiku, Debezium, DeepSeek Harness, DeepWiki-Open, Dependency-Track, EMQX, Forgejo, Forges & CI-CD, Gestion des secrets, GitLab CE, HAProxy, Harbor, Headscale, Honeytokens, Indra OCR, Infinity, Jaeger, Jenkins, Kafka, Kanboard, Keycloak, Kimai, Kroki, Kubeflow, Kubernetes, Label Studio, LibreChat, Licences de modèles open weights, Meilisearch, Metabase, Mosquitto, NATS, NetBird, Netdata, Nginx, Node-RED, Observabilité, Open WebUI, OpenBao, OpenMAIC, OpenSandbox, OpenShell, OpenTelemetry, PR-Agent, Pipelines CI-CD on-prem — runners, secrets et artefacts, Podman, Prometheus, RAG documentaire on-prem - clé en main ou assemblé, RAGFlow, RabbitMQ, Redmine, Redpanda, Reverse proxy et TLS, Sauvegarde 3-2-1, Segmentation réseau et confiance zéro, Stirling PDF, Stockage, Surya, Tempo, Text Embeddings Inference, Traefik, Typesense, Uptime Kuma, VictoriaMetrics, Vikunja, Web-Check, Wekan, WireGuard, Woodpecker CI, Zabbix, Zot, changedetection.io, croc, frp, k3s, lakeFS, olmOCR)
+- `self-hosted` (porté par : Accès distant derrière un NAT, ActivityWatch, Airbyte, Alertmanager, Annotation de données, AnythingLLM, Apache DevLake, Apache NiFi, Apache Superset, Argo CD, Authelia, Authentik, Automatisation no-code, Beszel, CVAT, Caddy, Choisir un modèle d'embedding, Comparatif - BI auto-hébergée, Comparatif - CI-CD auto-hébergé, Comparatif - Plateformes LLM auto-hébergées, Comparatif - Registres d'images, Dataiku, Debezium, DeepSeek Harness, DeepWiki-Open, Dependency-Track, EMQX, Forgejo, Forges & CI-CD, Gestion des secrets, GitLab CE, HAProxy, Harbor, Headscale, Honeytokens, Indra OCR, Infinity, Jaeger, Jenkins, Kafka, Kanboard, Keycloak, Kimai, Kroki, Kubeflow, Kubernetes, Label Studio, LibreChat, Licences de modèles open weights, Meilisearch, Metabase, Mosquitto, NATS, NetBird, Netdata, Nginx, Node-RED, Observabilité, Open WebUI, OpenBao, OpenMAIC, OpenSandbox, OpenShell, OpenTelemetry, PR-Agent, Pipelines CI-CD on-prem — runners, secrets et artefacts, Podman, Prometheus, Proxmox VE, RAG documentaire on-prem - clé en main ou assemblé, RAGFlow, RabbitMQ, Redmine, Redpanda, Reverse proxy et TLS, Sauvegarde 3-2-1, Segmentation réseau et confiance zéro, Stirling PDF, Stockage, Surya, Tempo, Text Embeddings Inference, Traefik, Typesense, Uptime Kuma, VictoriaMetrics, Vikunja, Web-Check, Wekan, WireGuard, Woodpecker CI, Zabbix, Zot, changedetection.io, croc, frp, k3s, lakeFS, olmOCR)
 - `self-supervised` (porté par : Anomalie acoustique, Apprentissage auto-supervisé en vision, Apprentissage contrastif, Dinomaly, Modèles de fondation vision, Pré-entraînement, affinage et apprentissage en contexte)
 - `sequential-analysis` (porté par : Sequential testing)
 - `serialization` (porté par : API REST, GraphQL et gRPC, Apache Arrow, Avro)
