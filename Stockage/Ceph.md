@@ -11,7 +11,7 @@ maturite: production
 langage: C++
 scaling: distributed
 alternatives: ["[[OpenStack Swift]]", "[[Apache Ozone]]", "[[RustFS]]", "[[MinIO]]", "[[SeaweedFS]]", "[[Garage]]", "[[AWS S3]]", "[[Cloudflare R2]]"]
-complements: ["[[lakeFS]]", "[[DVC]]"]
+complements: ["[[lakeFS]]", "[[DVC]]", "[[Proxmox VE]]"]
 tags: [object-storage, s3-compatible]
 url_docs: https://docs.ceph.com/
 url_repo: https://github.com/ceph/ceph
@@ -42,7 +42,7 @@ fichier sur la même infra. Portée par la Ceph Foundation, longtemps chez Red H
 
 | Prendre si | Écarter si |
 |---|---|
-| Stockage unifié objet + bloc + fichier sur un seul cluster (OpenStack, Proxmox, Kubernetes par Rook) | Il ne faut qu'un endpoint S3 simple : le minimum viable est déjà de plusieurs nœuds → [[MinIO]], [[Garage]] |
+| Stockage unifié objet + bloc + fichier sur un seul cluster (OpenStack, [[Proxmox VE]], Kubernetes par Rook) | Il ne faut qu'un endpoint S3 simple : le minimum viable est déjà de plusieurs nœuds → [[MinIO]], [[Garage]] |
 | Très grande échelle, tolérance aux pannes sans RAID, auto-réparation et rééquilibrage | Pas d'équipe ops dédiée : MON/OSD/PG, rééquilibrage et tuning fin ont une réputation de difficulté méritée |
 | Infra souveraine ou sur site où le stockage est un socle partagé entre plusieurs charges | Charge mono-nœud ou petit volume : surdimensionné → [[SeaweedFS]], ou le managé [[AWS S3]] |
 | | La performance de radosgw se règle sur gros volumes d'objets — le sharding de l'index de bucket en particulier |
@@ -50,7 +50,7 @@ fichier sur la même infra. Portée par la Ceph Foundation, longtemps chez Red H
 
 ## Mise en œuvre
 
-- Installation — cephadm, Rook pour Kubernetes, ou une distribution qui l'embarque (Proxmox, IBM/Red Hat Ceph Storage)
+- Installation — cephadm, Rook pour Kubernetes, ou une distribution qui l'embarque ([[Proxmox VE]], IBM/Red Hat Ceph Storage)
 - Point d'entrée — trois façades au choix : API S3/Swift par radosgw, bloc par RBD, fichier par CephFS
 - Prérequis — plusieurs nœuds et un réseau rapide dès le départ ; une équipe capable d'opérer un système distribué
 - Exécution — self-hébergé, distribué : scaling horizontal par ajout d'OSD et de nœuds
@@ -73,6 +73,7 @@ fichier sur la même infra. Portée par la Ceph Foundation, longtemps chez Red H
 
 - [[lakeFS]] — Versionnage d'un dépôt d'objets à la manière de Git — branches, commits, merges atomiques, retour en arrière, hooks — au-dessus d'un stockage S3-compatible, sans copier les données ; serveur Go avec PostgreSQL, sous licence BSL 1.1 depuis la v1.87.0 (usage interne non modifié), édition libre limitée à un utilisateur. — cité par la page d'architecture de lakeFS comme stockage S3-compatible, avec NetApp StorageGRID.
 - [[DVC]] — Versionnage de données et de modèles en ligne de commande, posé sur Git : des pointeurs `.dvc` dans le dépôt, le contenu dans un cache adressé par le hash et des remotes (S3 compatible, SSH, NAS), plus des pipelines reproductibles par `dvc repro` ; Apache-2.0, projet racheté par lakeFS en novembre 2025. — remote S3-compatible cité par la documentation de DVC.
+- [[Proxmox VE]] — Hyperviseur libre prêt à installer (AGPL-3.0, sur base Debian) : machines virtuelles KVM et conteneurs LXC pilotés depuis le navigateur, avec instantanés, sauvegardes, cluster, haute disponibilité, ZFS et Ceph intégrés — l'abonnement, facultatif, paie le dépôt de paquets stable et le support ; de trop pour une seule petite machine où Docker suffit. — installe et surveille Ceph depuis son interface, avec au moins trois serveurs ; les disques des machines virtuelles vont sur RBD.
 
 ## Ressources
 

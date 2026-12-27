@@ -9,7 +9,7 @@ licence_type: open-source
 maturite: production
 langage: Python
 alternatives: []
-complements: ["[[OpenTofu]]", "[[Docker]]", "[[Kubernetes]]", "[[SOPS]]"]
+complements: ["[[OpenTofu]]", "[[Docker]]", "[[Kubernetes]]", "[[SOPS]]", "[[Proxmox VE]]"]
 tags: [infrastructure-as-code, reproducibility]
 url_docs: https://docs.ansible.com/
 url_repo: https://github.com/ansible/ansible
@@ -77,6 +77,7 @@ Outil de **gestion de configuration** : on décrit l'état voulu d'une machine (
 - [[Docker]] — Conteneurisation standard : packaging d'applications en images OCI reproductibles, isolées et portables d'un environnement à l'autre. — la collection `community.docker`, livrée dans le paquet, installe le moteur sur un hôte et lance des conteneurs depuis un playbook.
 - [[Kubernetes]] — Orchestrateur de conteneurs de référence (Apache-2.0, Go, CNCF) — déploie, replace, met à l'échelle et met à jour des applications sur un parc de machines ; réseau, stockage et ingress restent à choisir et à exploiter. — la collection `kubernetes.core`, livrée dans le paquet, applique des manifestes et des charts sur un cluster.
 - [[SOPS]] — Chiffre les valeurs d'un fichier YAML, JSON, ENV ou INI en laissant clés et structure lisibles (MPL-2.0, Go, CNCF Sandbox) — clés age, PGP, KMS cloud ou Transit de Vault ou OpenBao ; le fichier chiffré se versionne dans Git, mais sans serveur : ni audit, ni révocation, ni rotation automatique. — la collection `community.sops`, livrée dans le paquet, lit les fichiers de secrets chiffrés par SOPS.
+- [[Proxmox VE]] — Hyperviseur libre prêt à installer (AGPL-3.0, sur base Debian) : machines virtuelles KVM et conteneurs LXC pilotés depuis le navigateur, avec instantanés, sauvegardes, cluster, haute disponibilité, ZFS et Ceph intégrés — l'abonnement, facultatif, paie le dépôt de paquets stable et le support ; de trop pour une seule petite machine où Docker suffit. — la collection `community.proxmox`, livrée dans le paquet, crée et règle machines virtuelles et conteneurs.
 
 ## Ressources
 

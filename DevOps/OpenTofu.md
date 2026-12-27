@@ -9,7 +9,7 @@ licence_type: open-source
 maturite: production
 langage: Go
 alternatives: []
-complements: ["[[Ansible]]", "[[OpenBao]]", "[[Kubernetes]]", "[[Harbor]]"]
+complements: ["[[Ansible]]", "[[OpenBao]]", "[[Kubernetes]]", "[[Harbor]]", "[[Proxmox VE]]"]
 tags: [infrastructure-as-code, reproducibility]
 url_docs: https://opentofu.org/docs/
 url_repo: https://github.com/opentofu/opentofu
@@ -39,7 +39,7 @@ Outil de **provisionnement** : on décrit dans des fichiers HCL les ressources v
 |---|---|
 | Décrire une infrastructure (machines, réseaux, ressources de cluster) avec un plan avant chaque changement | Seulement configurer des machines qui existent déjà : [[Ansible]] suffit |
 | Un client qui interdit une licence non libre : la MPL-2.0 est sans condition | Une équipe qui a déjà tout en Terraform et n'a pas de contrainte de licence : la bascule se justifie surtout par la licence |
-| Des fournisseurs pour l'on-prem : vSphere, Proxmox, libvirt, OpenStack, Kubernetes | Peu de ressources, une seule fois : un script shell suffit |
+| Des fournisseurs pour l'on-prem : vSphere, [[Proxmox VE]], libvirt, OpenStack, Kubernetes | Peu de ressources, une seule fois : un script shell suffit |
 | Un site isolé : un miroir de fournisseurs fonctionne sans Internet | Un besoin de langage général (boucles, classes, tests unitaires) plutôt que HCL : Pulumi vise ce cas, sans fiche ici |
 
 ## Mise en œuvre
@@ -73,6 +73,7 @@ Outil de **provisionnement** : on décrit dans des fichiers HCL les ressources v
 - [[OpenBao]] — Serveur de secrets sous MPL-2.0, fork communautaire de HashiCorp Vault (LF Edge puis OpenSSF, Go) : coffre clé-valeur, secrets dynamiques de bases de données, PKI, Transit, scellement Shamir ou auto-unseal, Raft intégré — sans fonction gardée en payant, mais qui diverge volontairement de Vault et ne corrige que sa dernière version. — fournisseur de clé du chiffrement natif de l'état (moteur Transit) ; le fournisseur `hashicorp/vault` sert de client pour gérer ses ressources.
 - [[Kubernetes]] — Orchestrateur de conteneurs de référence (Apache-2.0, Go, CNCF) — déploie, replace, met à l'échelle et met à jour des applications sur un parc de machines ; réseau, stockage et ingress restent à choisir et à exploiter. — les fournisseurs `hashicorp/kubernetes` et `hashicorp/helm` créent des ressources d'un cluster, mais l'état dérive vite si un outil GitOps agit aussi dessus.
 - [[Harbor]] — Registre d'images OCI complet (Apache-2.0, Go, CNCF gradué) : projets avec droits et quotas, SSO LDAP et OIDC, réplication et proxy cache vers d'autres registres, scan Trivy, signatures Cosign et Notation — lourd à exploiter (PostgreSQL, un cache Redis ou Valkey, 4 Go de RAM au minimum, installateur hors ligne de 700 Mo). — le fournisseur `goharbor/harbor` d'OpenTofu décrit projets, utilisateurs et réplications.
+- [[Proxmox VE]] — Hyperviseur libre prêt à installer (AGPL-3.0, sur base Debian) : machines virtuelles KVM et conteneurs LXC pilotés depuis le navigateur, avec instantanés, sauvegardes, cluster, haute disponibilité, ZFS et Ceph intégrés — l'abonnement, facultatif, paie le dépôt de paquets stable et le support ; de trop pour une seule petite machine où Docker suffit. — le fournisseur communautaire `bpg/proxmox` crée ses machines virtuelles et ses conteneurs.
 
 ## Ressources
 
