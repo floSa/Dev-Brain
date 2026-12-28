@@ -2,7 +2,7 @@
 role: brique
 nom: Phoenix Arize
 alias: [phoenix, "Arize Phoenix", arize-phoenix, arize-ai-phoenix]
-pitch: "Plateforme open-source d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version OSS de la plateforme Arize AX."
+pitch: "Plateforme source-available d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version gratuite de la plateforme Arize AX."
 categorie: llm/observabilite
 famille: plateforme
 licence_type: source-available
@@ -10,7 +10,7 @@ hosted: [self, managed]
 maturite: production
 langage: Python
 scaling: single-node
-alternatives: ["[[Langfuse]]", "[[LangSmith]]", "[[Helicone]]"]
+alternatives: ["[[Langfuse]]", "[[LangSmith]]", "[[Helicone]]", "[[Opik]]"]
 complements: []
 tags: [llm, llm-observability, llm-eval, tracing]
 url_docs: https://arize.com/docs/phoenix
@@ -20,7 +20,7 @@ url_repo: https://github.com/Arize-ai/phoenix
 # Phoenix Arize
 
 <!-- AUTO:BANDEAU:START -->
-> Plateforme open-source d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version OSS de la plateforme Arize AX.
+> Plateforme source-available d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version gratuite de la plateforme Arize AX.
 
 | Nature | Licence | Exécution | Maturité | Fraîcheur |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ distincts, aux périmètres et aux licences différents, à ne pas confondre.
 - Point d'entrée — SDK Python, ingestion OpenTelemetry / OpenInference, interface web
 - Prérequis — SQLite pour démarrer, Postgres pour durer ; le volume de spans grossit vite, rétention et échantillonnage à régler
 - Exécution — self-hébergé, typiquement mono-nœud, ou Phoenix Cloud et Arize AX managés
-- Coût — gratuit : ni frais de siège ni plafond d'événements, mais la revente en service managé est interdite par l'Elastic License 2.0
+- Coût — gratuit : ni frais de siège ni plafond d'événements, mais l'Elastic License 2.0 interdit de l'offrir à des tiers en service hébergé (fichier `LICENSE` relu le 2026-12-28)
 
 ## Écosystème
 
@@ -62,6 +62,7 @@ distincts, aux périmètres et aux licences différents, à ne pas confondre.
 - [[Langfuse]] — Plateforme open-core d'ingénierie LLM (cœur MIT + dossiers ee/) — traçage, gestion de prompts, évals (LLM-as-judge) et datasets dans un workflow unifié ; auto-hébergeable ou Langfuse Cloud, intègre OpenTelemetry.
 - [[LangSmith]] — Plateforme propriétaire d'observabilité et d'éval LLM de LangChain — traçage, dashboards, évaluations et déploiement d'agents, framework-agnostique au-delà de LangChain ; cloud managé, self-host réservé à l'offre entreprise.
 - [[Helicone]] — Plateforme open-source d'observabilité LLM en mode proxy / AI gateway (Apache-2.0) — trace requêtes, coûts, latence et tokens en une ligne, avec cache et rate-limiting ; self-host ou cloud. Rachetée par Mintlify (mars 2026), en maintenance mode.
+- [[Opik]] — Plateforme d'observabilité et d'évaluation d'applications LLM (Apache-2.0, Comet) — traces d'agents, jeux de questions, comparaison d'expériences, juges, registre de prompts et optimisation automatique, serveur compris ; auto-hébergée sans gestion des utilisateurs, celle-ci restant au cloud et à l'offre entreprise. — Apache-2.0 au lieu d'Elastic 2.0, mais plus de services à faire tourner.
 
 ## Ressources
 
