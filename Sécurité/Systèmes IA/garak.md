@@ -8,7 +8,7 @@ famille: cli
 licence_type: open-source
 maturite: beta
 langage: Python
-alternatives: ["[[promptfoo]]"]
+alternatives: ["[[promptfoo]]", "[[Giskard]]"]
 complements: ["[[NeMo Guardrails]]"]
 tags: [ai-security, prompt-injection, jailbreak, llm-eval, red-teaming]
 url_docs: https://reference.garak.ai/
@@ -62,6 +62,7 @@ Relevé le 2026-10-01 : **v0.17.0** (2026-09-09), 9 396 étoiles, dernier push l
 ### Alternatives
 
 - [[promptfoo]] — Outil open-source de test et d'éval de prompts/agents/RAG en CLI et CI (MIT, racheté par OpenAI en 2026) — configs YAML déclaratives, comparaison de modèles et red-teaming/scan de vulnérabilités ; utilisé par OpenAI et Anthropic. — le volet red-teaming de promptfoo génère les attaques depuis un service distant par défaut (voir sa fiche) ; garak apporte son propre catalogue de sondes, local, sans génération distante pour les sondes à prompts fixes.
+- [[Giskard]] — Bibliothèque Python de test d'agents et d'applications LLM (Apache-2.0, Giskard AI) — des scénarios à plusieurs tours vérifiés par règles ou par un modèle juge, un scan de vulnérabilités qui fabrique ses attaques depuis la description de l'agent, et un contrôle de qualité RAG depuis une base de connaissances ; v3 réécrite en 2026. — des attaques générées depuis la description de l'agent, là où garak envoie un catalogue de sondes.
 
 ### Compléments
 
