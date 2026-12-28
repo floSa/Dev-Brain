@@ -10,7 +10,7 @@ hosted: [self, managed]
 maturite: production
 langage: 
 scaling: distributed
-alternatives: ["[[Langfuse]]", "[[Phoenix Arize]]", "[[Helicone]]"]
+alternatives: ["[[Langfuse]]", "[[Phoenix Arize]]", "[[Helicone]]", "[[Opik]]"]
 complements: []
 tags: [llm, llm-observability, tracing, llm-eval]
 url_docs: https://docs.langchain.com/langsmith
@@ -59,8 +59,9 @@ n'est pas divulgué.
 ### Alternatives
 
 - [[Langfuse]] — Plateforme open-core d'ingénierie LLM (cœur MIT + dossiers ee/) — traçage, gestion de prompts, évals (LLM-as-judge) et datasets dans un workflow unifié ; auto-hébergeable ou Langfuse Cloud, intègre OpenTelemetry.
-- [[Phoenix Arize]] — Plateforme open-source d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version OSS de la plateforme Arize AX.
+- [[Phoenix Arize]] — Plateforme source-available d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version gratuite de la plateforme Arize AX.
 - [[Helicone]] — Plateforme open-source d'observabilité LLM en mode proxy / AI gateway (Apache-2.0) — trace requêtes, coûts, latence et tokens en une ligne, avec cache et rate-limiting ; self-host ou cloud. Rachetée par Mintlify (mars 2026), en maintenance mode.
+- [[Opik]] — Plateforme d'observabilité et d'évaluation d'applications LLM (Apache-2.0, Comet) — traces d'agents, jeux de questions, comparaison d'expériences, juges, registre de prompts et optimisation automatique, serveur compris ; auto-hébergée sans gestion des utilisateurs, celle-ci restant au cloud et à l'offre entreprise. — serveur complet sous licence libre, auto-hébergeable sans contrat.
 
 ## Ressources
 
