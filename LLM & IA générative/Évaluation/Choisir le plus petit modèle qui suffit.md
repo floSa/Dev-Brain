@@ -29,6 +29,7 @@ tags: [llm-eval, hardware-sizing, benchmark, local-llm]
 ### 3. Charge — ce qui sert tout le monde
 - Le modèle retenu tient-il le nombre d'utilisateurs simultanés sous le délai fixé ?
 - Se mesure sur le vrai serveur, avec des longueurs de texte réalistes → [[Mesurer une latence]].
+- **Tester le modèle seul ne dit pas combien de personnes l'application tient.** Une question y déclenche plusieurs appels et bien plus de texte lu. Exemple (banc local, décembre 2026, une machine, 20 questions par palier, 95 % des réponses en 30 s) : au moins 8 demandes simultanées pour chacun des trois modèles seuls (réponses de 200 jetons), 1, 4 et 1 pour l'application entière.
 
 ### 4. Suivi — ce qui reste vrai
 - Traces, coût et note sur le trafic réel ; chaque échec constaté rejoint le jeu de questions.
