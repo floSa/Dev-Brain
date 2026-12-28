@@ -1,0 +1,22 @@
+filters:
+  and:
+    # Les membres viennent de trois catégories (outillage, runtime, eval) :
+    # c'est le tag qui les réunit, pas `categorie:`.
+    - role == "brique"
+    - file.hasTag("hardware-sizing")
+views:
+  - type: table
+    name: Dimensionnement et charge LLM
+    order:
+      - file.name
+      - pitch
+      - categorie
+      - licence_type
+      - langage
+      - maturite
+      - os
+    sort:
+      - property: categorie
+        direction: asc
+      - property: file.name
+        direction: asc
