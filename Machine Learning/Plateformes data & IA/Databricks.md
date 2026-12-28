@@ -71,7 +71,7 @@ aucune installation sur des serveurs qu'on possède.
 ### Compléments
 
 - [[Spark]] — Moteur unifié de traitement de données à grande échelle (JVM) : SQL, DataFrames, streaming structuré et MLlib sur cluster, exécution en mémoire et API PySpark. — le moteur de la plateforme, écrit par les mêmes auteurs ; les compétences se transfèrent dans les deux sens.
-- [[MLflow]] — Plateforme open-source de cycle de vie ML (Linux Foundation) — tracking d'expériences, registre de modèles, packaging et déploiement, agnostique au framework et au cloud. — né chez Databricks, qui en propose une édition managée intégrée à l'authentification et au catalogue.
+- [[MLflow]] — Plateforme open-source de cycle de vie ML et LLM (Apache-2.0, Linux Foundation) — suivi d'expériences, registre de modèles et déploiement ; pour les applications LLM, traces, registre de prompts, juges, jeux de questions et passerelle avec budgets ; agnostique au framework et au cloud. — né chez Databricks, qui en propose une édition managée intégrée à l'authentification et au catalogue.
 
 ## Ressources
 
