@@ -27,7 +27,7 @@ tags: [experiment-tracking, model-registry, reproducibility, hyperparameter-tuni
 - Le plus léger possible, en local ou sur un serveur, sans SaaS → [[Aim]].
 - Une plateforme complète — tracking, données, pipelines, agents, serving → [[ClearML]].
 - Des dashboards riches, des sweeps intégrés, un usage R&D deep learning → [[Weights & Biases]], en SaaS.
-- Du tracking classique doublé d'observabilité LLM → [[Comet]] et son volet Opik.
+- Du tracking classique doublé d'observabilité LLM → [[MLflow]], libre des deux côtés ; [[Comet]] en propriétaire, dont le volet libre est [[Opik]].
 - Regarder des courbes d'entraînement en local, sans rien installer de plus → [[TensorBoard]], qui se branche aussi sur PyTorch.
 - Neptune (service arrêté en mars 2026) n'est plus un choix : racheté par OpenAI, il n'a plus de page au brain. Cf. [[Comparatif - Suivi d'expériences ML]].
 
@@ -39,7 +39,7 @@ tags: [experiment-tracking, model-registry, reproducibility, hyperparameter-tuni
 - [[Aim]] — Tracker d'expériences open-source léger et auto-hébergé — UI de comparaison rapide sur des centaines de milliers de runs, sans dépendance à un SaaS.
 - [[ClearML]] — Plateforme MLOps open-source tout-en-un — tracking automatique sans code, plus gestion de données, pipelines, orchestration d'agents et serving.
 - [[Comet]] — Plateforme SaaS de suivi d'expériences ML couplée à l'observabilité LLM (Opik, open-source) — du tracking classique au monitoring d'applications génératives.
-- [[MLflow]] — Plateforme open-source de cycle de vie ML (Linux Foundation) — tracking d'expériences, registre de modèles, packaging et déploiement, agnostique au framework et au cloud.
+- [[MLflow]] — Plateforme open-source de cycle de vie ML et LLM (Apache-2.0, Linux Foundation) — suivi d'expériences, registre de modèles et déploiement ; pour les applications LLM, traces, registre de prompts, juges, jeux de questions et passerelle avec budgets ; agnostique au framework et au cloud.
 - [[TensorBoard]] — Boîte à outils de visualisation d'entraînement de TensorFlow — courbes de scalaires, histogrammes, graphe du modèle, images et projecteur d'embeddings depuis des event files locaux ; branché à PyTorch via torch.utils.tensorboard.
 - [[Weights & Biases]] — Plateforme SaaS de suivi d'expériences et de visualisation — dashboards riches, sweeps d'hyperparamètres, artefacts et registre de modèles ; référence en R&D deep learning.
 

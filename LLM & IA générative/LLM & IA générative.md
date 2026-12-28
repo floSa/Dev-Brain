@@ -45,7 +45,8 @@ tags: [llm, rag, agents, llm-eval, llm-observability, mcp, structured-output, ll
 - Assembler un workflow sans écrire de code → [[Dify]] pour la plateforme complète, [[Langflow]] ou [[Flowise]] pour un canvas exportable.
 - Exposer mes outils à n'importe quel agent → [[fastmcp]], puis [[mcpjam]] pour vérifier.
 - Garder de la mémoire entre les sessions → [[Mémoire des agents]] (faits par utilisateur : [[Mem0]] ; faits datés : [[Graphiti]] ; agent qui réécrit sa mémoire : [[Letta]]) ; réduire le contexte sans le perdre → [[Headroom]].
-- Savoir quel modèle local tient sur ma machine → [[llmfit]].
+- Choisir le modèle d'une application, du calcul de taille au suivi → [[Choisir le plus petit modèle qui suffit]].
+- Savoir quel modèle local tient sur ma machine → [[llmfit]] ou [[whichllm]] ; un fichier GGUF précis → [[gguf-parser]] ; combien d'utilisateurs il supporte → [[Comparatif - Dimensionnement et charge LLM]].
 - Comparer deux modèles ou deux fournisseurs sur le prix : ce qu'une tâche coûte vraiment, au-delà du tarif au token → [[Tarif catalogue contre coût par tâche]].
 - Entraîner un modèle depuis zéro, ou produire autre chose que du texte → [[Machine Learning]], pas ce domaine.
 
@@ -68,8 +69,13 @@ tags: [llm, rag, agents, llm-eval, llm-observability, mcp, structured-output, ll
 - [[fastmcp]] — La façon rapide et pythonique de construire des serveurs (et clients) MCP : on décore une fonction, FastMCP gère le protocole, le transport et la génération de schéma.
 - [[Flowise]] — Constructeur visuel d'agents et de chaînes LLM (Apache-2.0 hors dossier enterprise, FlowiseAI, bâti sur LangChain.js) — drag-and-drop de nœuds sur un canvas pour assembler chatbots, RAG et agents, exposés en API ; dépôt archivé depuis le 2026-08-13, sans correctifs à attendre.
 - [[gepa]] — Bibliothèque Python d'optimisation de prompts par réflexion (MIT, UC Berkeley) — un LLM relit les traces d'exécution, diagnostique les échecs en langage naturel et réécrit le prompt, en gardant un front de Pareto de candidats ; vise 100 à 500 évaluations là où l'apprentissage par renforcement en demande des milliers, et optimise aussi du code ou des configurations ; v0.1.x, intégrée à DSPy.
+- [[gguf-parser]] — CLI et bibliothèque Go (MIT, GPUStack) qui lit l'en-tête d'un fichier GGUF distant sans le télécharger et estime la RAM et la VRAM nécessaires selon le contexte, les séquences parallèles et la répartition des couches ; écart annoncé d'environ 100 Mio.
 - [[LangChain]] — Framework d'applications LLM le plus répandu — interfaces standardisées (modèles, embeddings, vector stores, outils) pour composer chaînes et agents ; large écosystème d'intégrations, socle de LangGraph et LangSmith.
 - [[Langflow]] — Constructeur visuel low-code d'applications agentiques et RAG (MIT, Langflow/IBM-DataStax) — canvas drag-and-drop de composants connectés, exposable en API ou exportable en code Python ; self-host ou Langflow Desktop/cloud.
 - [[llmfit]] — CLI Rust (MIT) qui détecte le matériel — RAM, CPU, GPU, VRAM, backend d'accélération — puis classe des centaines de modèles locaux sur quatre axes : tenue en mémoire, vitesse estimée, qualité et contexte ; TUI interactive, mode script et benchmarks communautaires.
 - [[mcpjam]] — « Postman pour MCP » : inspecteur open-source pour tester, déboguer et évaluer un serveur MCP — exécution manuelle des outils, observabilité JSON-RPC et playground LLM.
+- [[whichllm]] — CLI Python (MIT) qui lit GPU, RAM et bande passante mémoire, puis classe les modèles ouverts qui tournent sur la machine selon des bancs publics récents, avec la commande de lancement exacte ; simule une autre carte et compare des achats de GPU.
+
+### Comparatifs
+- [[Comparatif - Dimensionnement et charge LLM]]
 <!-- AUTO:END -->

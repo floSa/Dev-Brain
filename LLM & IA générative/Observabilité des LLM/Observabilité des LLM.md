@@ -21,6 +21,7 @@ tags: [llm-observability, tracing, observability]
 ## Choisir
 
 - Open-core, self-hébergeable, éval et gestion de prompts au même endroit → [[Langfuse]].
+- Tout le code sous licence libre, serveur compris → [[Opik]] (sans gestion des utilisateurs en auto-hébergement) ; ou [[MLflow]], plus simple à héberger et déjà en place pour l'apprentissage classique.
 - Standard ouvert, instrumentation OpenTelemetry réutilisable ailleurs → [[Phoenix Arize]].
 - Écosystème LangChain / LangGraph déjà en place, managé accepté → [[LangSmith]].
 - Un proxy à poser devant l'API sans toucher au code → [[Helicone]], en tenant compte de son état de maintenance.
@@ -37,7 +38,8 @@ tags: [llm-observability, tracing, observability]
 - [[Helicone]] — Plateforme open-source d'observabilité LLM en mode proxy / AI gateway (Apache-2.0) — trace requêtes, coûts, latence et tokens en une ligne, avec cache et rate-limiting ; self-host ou cloud. Rachetée par Mintlify (mars 2026), en maintenance mode.
 - [[Langfuse]] — Plateforme open-core d'ingénierie LLM (cœur MIT + dossiers ee/) — traçage, gestion de prompts, évals (LLM-as-judge) et datasets dans un workflow unifié ; auto-hébergeable ou Langfuse Cloud, intègre OpenTelemetry.
 - [[LangSmith]] — Plateforme propriétaire d'observabilité et d'éval LLM de LangChain — traçage, dashboards, évaluations et déploiement d'agents, framework-agnostique au-delà de LangChain ; cloud managé, self-host réservé à l'offre entreprise.
-- [[Phoenix Arize]] — Plateforme open-source d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version OSS de la plateforme Arize AX.
+- [[Opik]] — Plateforme d'observabilité et d'évaluation d'applications LLM (Apache-2.0, Comet) — traces d'agents, jeux de questions, comparaison d'expériences, juges, registre de prompts et optimisation automatique, serveur compris ; auto-hébergée sans gestion des utilisateurs, celle-ci restant au cloud et à l'offre entreprise.
+- [[Phoenix Arize]] — Plateforme source-available d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version gratuite de la plateforme Arize AX.
 
 ### Comparatifs
 - [[Comparatif - Observabilité LLM]]

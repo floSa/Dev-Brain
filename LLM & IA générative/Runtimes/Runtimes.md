@@ -33,7 +33,8 @@ tags: [local-llm, inference, inference-optimization, quantization, model-serving
 - Même besoin avec beaucoup de préfixes partagés (prompts systèmes, few-shot) → [[SGLang]].
 - Un déploiement [[TGI]] existant : dépôt archivé, Hugging Face renvoie vers [[vLLM]] ou [[SGLang]].
 - Extraire la dernière latence d'un parc NVIDIA, compilation acceptée → [[TensorRT-LLM]].
-- Savoir ce que ma machine peut faire tourner avant de télécharger → [[llmfit]].
+- Savoir ce que ma machine peut faire tourner avant de télécharger → [[llmfit]] ou [[whichllm]] ; la mémoire d'un fichier GGUF précis → [[gguf-parser]].
+- Mesurer combien d'utilisateurs un serveur en marche supporte → [[GuideLLM]] ; avec un trafic réel rejoué ou sur Kubernetes → [[AIPerf]]. Tous départagés dans [[Comparatif - Dimensionnement et charge LLM]].
 - Savoir si un modèle tient sur mes GPU, combien d'utilisateurs il sert et à quelle vitesse → [[Dimensionner la mémoire d'un serveur LLM]] et [[Plafond de débit d'un GPU (roofline)]].
 - Estimer ce que coûte un million de tokens sur mon matériel, ou juger un tarif → [[Coût d'un token et taux d'utilisation]].
 - Appeler des modèles hébergés par d'autres plutôt que les héberger → [[LiteLLM]] ou [[OpenRouter]], et non ce dossier.
@@ -56,6 +57,8 @@ tags: [local-llm, inference, inference-optimization, quantization, model-serving
 - [[Taille du cache KV par token]] — domaines : ai-eng, mlops, ml-eng
 
 ### Briques
+- [[AIPerf]] — Outil de mesure de performance de serveurs d'IA générative (Apache-2.0, NVIDIA), successeur de GenAI-Perf — trafic à débit ou concurrence fixés, traces réelles rejouées, recherche automatique de la charge maximale sous contrainte de latence, télémétrie GPU et export MLflow ou OpenTelemetry.
+- [[GuideLLM]] — Outil de test de charge de serveurs LLM (Apache-2.0, projet vLLM) — simule des utilisateurs contre une API compatible OpenAI, monte la charge par paliers, s'arrête à la saturation et rend TTFT, délai entre tokens et débit en JSON, CSV ou HTML.
 - [[llama.cpp]] — Moteur d'inférence LLM en C/C++ (projet ggml) sur CPU et GPU grand public — format GGUF et quantization agressive, dépendances minimales ; la brique bas niveau derrière la plupart des runtimes locaux.
 - [[LM Studio]] — Application de bureau pour exécuter des LLM en local — GUI soignée (recherche, téléchargement, chat), moteurs llama.cpp (GGUF) et MLX (Apple Silicon) et serveur local à API OpenAI-compatible ; propriétaire mais gratuit.
 - [[Ollama]] — Runtime local de LLM le plus simple — une commande pour récupérer et lancer un modèle open (GGUF, via llama.cpp), API REST OpenAI-compatible et Modelfiles ; pensé pour le poste de dev et le prototypage.
