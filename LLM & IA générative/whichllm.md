@@ -56,7 +56,7 @@ RAM, ce qui fait entrer de gros modèles sur de petites cartes, et pénalise ce 
 
 ### Alternatives
 
-- [[llmfit]] — CLI Rust (MIT) qui détecte le matériel — RAM, CPU, GPU, VRAM, backend d'accélération — puis classe des centaines de modèles locaux sur quatre axes : tenue en mémoire, vitesse estimée, qualité et contexte ; TUI interactive, mode script et benchmarks communautaires. — mode cluster, interface plein écran et mesures partagées ; sa note de qualité repose davantage sur la taille et la famille.
+- [[llmfit]] — CLI Rust (MIT) qui détecte le matériel — RAM, CPU, GPU, VRAM, backend d'accélération — puis classe des milliers de modèles locaux sur quatre axes : tenue en mémoire, vitesse estimée, qualité et contexte ; TUI interactive, mode script et benchmarks communautaires. — mode cluster, interface plein écran et mesures partagées ; sa note de qualité repose davantage sur la taille et la famille.
 - [[gguf-parser]] — CLI et bibliothèque Go (MIT, GPUStack) qui lit l'en-tête d'un fichier GGUF distant sans le télécharger et estime la RAM et la VRAM nécessaires selon le contexte, les séquences parallèles et la répartition des couches ; écart annoncé d'environ 100 Mio. — la mémoire d'un fichier précis, sans classement.
 
 ## Ressources

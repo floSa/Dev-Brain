@@ -56,7 +56,7 @@ recommande rien : c'est une calculette, que GPUStack utilise pour placer ses mod
 
 ### Alternatives
 
-- [[llmfit]] — CLI Rust (MIT) qui détecte le matériel — RAM, CPU, GPU, VRAM, backend d'accélération — puis classe des centaines de modèles locaux sur quatre axes : tenue en mémoire, vitesse estimée, qualité et contexte ; TUI interactive, mode script et benchmarks communautaires. — choisit parmi des centaines de modèles au lieu d'en mesurer un.
+- [[llmfit]] — CLI Rust (MIT) qui détecte le matériel — RAM, CPU, GPU, VRAM, backend d'accélération — puis classe des milliers de modèles locaux sur quatre axes : tenue en mémoire, vitesse estimée, qualité et contexte ; TUI interactive, mode script et benchmarks communautaires. — choisit parmi des centaines de modèles au lieu d'en mesurer un.
 - [[whichllm]] — CLI Python (MIT) qui lit GPU, RAM et bande passante mémoire, puis classe les modèles ouverts qui tournent sur la machine selon des bancs publics récents, avec la commande de lancement exacte ; simule une autre carte et compare des achats de GPU. — classe les modèles par bancs publics pour la machine.
 
 ## Ressources
