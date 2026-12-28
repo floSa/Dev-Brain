@@ -4,7 +4,11 @@ filters:
     # les notions se rangent sur la même `categorie:` que les briques, un filtre
     # de catégorie seul absorbe les notions du sous-domaine.
     - role == "brique"
-    - categorie == "llm/observabilite"
+    # Le tag fait entrer MLflow, rangé au suivi d'expériences, qui porte
+    # aussi un volet traces et évaluation d'applications LLM.
+    - or:
+        - categorie == "llm/observabilite"
+        - file.hasTag("llm-observability")
 views:
   - type: table
     name: Observabilité LLM
