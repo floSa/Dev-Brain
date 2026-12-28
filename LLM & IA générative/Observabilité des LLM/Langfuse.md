@@ -40,6 +40,13 @@ OpenTelemetry, par les SDK OpenAI, par [[LangChain]] ou par [[LiteLLM]], ce qui 
 utilisable sur une stack hétérogène. Elle sait rejouer sur ses traces des évals écrites avec
 [[Ragas]] ou [[DeepEval]]. Éditeur YC W23, racheté par ClickHouse en 2026.
 
+**Essayé** (4.105.0, banc local, décembre 2026) : six conteneurs, environ 2,2 Go de mémoire au
+repos. Expériences, correcteur en code, juge local lancé par le serveur, files de relecture et
+seuil bloquant ont tourné ; 240 verdicts connus sur 240 retrouvés. Le juge s'accorde sur 59
+réponses sur 60 avec la bonne réponse, 51 sans elle, en laissant alors passer 7 erreurs sur 14.
+Les résultats de [[promptfoo]], [[DeepEval]] et [[EvalScope]] y entrent par un script. Trafic
+réel et action GitHub non essayés.
+
 ## Prendre si / Écarter si
 
 | Prendre si | Écarter si |
@@ -48,7 +55,8 @@ utilisable sur une stack hétérogène. Elle sait rejouer sur ses traces des év
 | Centraliser prompts versionnés, évals et datasets au même endroit que les traces | Open-core : la fonction visée peut vivre dans les dossiers `ee/` sous licence commerciale, et non dans le cœur MIT |
 | Choisir entre plusieurs modèles ou versions sur le **même** jeu de questions, voir les cas qui régressent, et bloquer la livraison en CI (`RegressionError`, action GitHub fournie) | Mesurer combien d'utilisateurs un serveur tient : ce n'est pas un outil de charge → [[Comparatif - Dimensionnement et charge LLM]] |
 | Garder la souveraineté des données en auto-hébergeant, sans renoncer à un cloud managé | Le self-host de production n'est pas trivial : ClickHouse, Postgres, Redis et un stockage objet S3 à opérer |
-| Stack hétérogène : ingestion OpenTelemetry et intégrations multiples (OpenAI, LangChain, LiteLLM) | |
+| Stack hétérogène : ingestion OpenTelemetry et intégrations multiples (OpenAI, LangChain, LiteLLM) | Un essai d'une heure entre deux consignes : trop lourd → [[promptfoo]] |
+| Relire à plusieurs, et changer une consigne en service sans toucher au programme | Données sensibles sans licence payante : effacement automatique, masquage côté serveur et journal d'audit manquent |
 
 ## Mise en œuvre
 
@@ -87,3 +95,10 @@ utilisable sur une stack hétérogène. Elle sait rejouer sur ses traces des év
 - [[LLM-as-judge]] — le mécanisme de ses évals en ligne
 - [[Comparatif - Observabilité LLM]] — ce qui départage les plateformes du dossier
 - [[RAG agentique]] — tracer chaque étape d'une trajectoire de recherche pour comprendre un échec
+
+## Retours
+
+- 2026-12-28 — bilan d'une comparaison différent du score réel, « SUMMARY » ne portant que sur la page affichée (50 questions au plus) : lire la note globale de l'expérience. (banc local, décembre 2026)
+- 2026-12-28 — des centaines d'appels au juge après un import, une règle sans filtre notant aussi les expériences : filtrer la règle sur l'environnement. (banc local, décembre 2026)
+- 2026-12-28 — juge accepté par l'API mais aucune note (« BLOCKED » à l'écran) : créer la connexion au modèle avant le juge, sinon supprimer le juge et le recréer. (banc local, décembre 2026)
+- 2026-12-28 — `ReadTimeout` à la création d'un juge local, le modèle n'étant pas encore chargé : le charger avant, et `LANGFUSE_TIMEOUT=90`. (banc local, décembre 2026)
