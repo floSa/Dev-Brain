@@ -5,6 +5,9 @@ filters:
     # de catégorie seul absorbe les notions du sous-domaine.
     - role == "brique"
     - categorie == "llm/runtime"
+    # Les outils de test de charge (famille `cli`) ne servent pas de modèle : ils ont leur
+    # propre comparatif (Dimensionnement et charge LLM).
+    - famille != "cli"
 views:
   - type: table
     name: Exécution & serving LLM

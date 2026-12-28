@@ -24,4 +24,5 @@ tags: [local-llm, model-serving, inference, quantization]
 
 ## Voir aussi
 
+- [[Comparatif - Dimensionnement et charge LLM]] — quel modèle tient sur la machine, combien d'utilisateurs le serveur supporte
 - [[Comparatifs]] — le hub qui réunit tous les comparatifs du brain, groupés par domaine.
