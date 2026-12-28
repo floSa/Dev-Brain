@@ -37,6 +37,13 @@ plusieurs cibles. L'ensemble est agnostique au framework comme au cloud, et l'*a
 capture l'essentiel sans instrumenter le code. C'est le seul du dossier à porter un registre
 de modèles ouvert. Un second volet couvre les **applications LLM** (tableau plus bas).
 
+**Essayé** (3.19.0, banc local, décembre 2026) : 240 verdicts connus sur 240 retrouvés avec un
+correcteur en code, écart entre deux modèles testé par `compare_evaluations`. Avec la bonne
+réponse, un juge local s'accorde sur 57 réponses sur 60 (`Correctness`) et 59 sur 60 (juge
+maison) ; ses erreurs portent sur des arrondis. MLflow **n'a pas de bouton d'import** : les
+résultats de [[promptfoo]], [[DeepEval]] et [[EvalScope]] y entrent par une vingtaine de lignes
+chacun.
+
 ## Prendre si / Écarter si
 
 | Prendre si | Écarter si |
@@ -45,6 +52,7 @@ de modèles ouvert. Un second volet couvre les **applications LLM** (tableau plu
 | Registre de modèles ouvert, pour gérer alias, tags et promotions (les stades sont dépréciés depuis la 2.9.0, à ne pas adopter pour un nouveau registre) | Ancien stockage en fichiers `mlruns/` : jeux de questions et passerelle exigent un backend SQL (SQLite par défaut depuis la 3.7.0 ; `mlflow migrate-filestore` pour migrer) |
 | Stack hétérogène : un seul format de modèle pour servir partout | L'autologging ne capture pas la même chose selon le framework : vérifier ce qui part réellement |
 | Un seul serveur pour l'apprentissage classique **et** les applications LLM, sous une licence libre sans module payant | Mesurer la tenue en charge d'un modèle servi → [[Comparatif - Dimensionnement et charge LLM]] |
+| Garder au même endroit l'historique de plusieurs outils d'évaluation | Un essai d'une heure entre deux consignes : il faut écrire du Python → [[promptfoo]] |
 | Déjà sur Databricks : Managed MLflow intégré (auth, Unity Catalog), rien à opérer | Serveur de tracking mono-nœud : ce n'est pas une plateforme d'orchestration |
 
 ## Volet applications LLM
@@ -55,7 +63,7 @@ de modèles ouvert. Un second volet couvre les **applications LLM** (tableau plu
 | Registre de prompts | Versions immuables, comparaison, alias pour promouvoir ou revenir en arrière | Même principe d'alias que les modèles |
 | Juges | Juges fournis, règles en langage naturel, juges maison, fonctions Python ; [[Ragas]] et [[DeepEval]] branchables | Juge OpenAI par défaut hors Databricks : le désigner explicitement (Ollama possible par la passerelle) |
 | Jeux de questions | Cas créés à la main ou depuis des traces, rejoués sur plusieurs prompts ou modèles ; tests pytest `@mlflow.test` | Backend SQL obligatoire ; test de significativité entre deux passes encore expérimental (3.18) |
-| Passerelle | Un point d'accès pour plusieurs fournisseurs, dont Ollama : clés centralisées, repli, partage du trafic, garde-fous par juge | Intégrée au serveur, rien à installer de plus |
+| Passerelle | Un point d'accès pour plusieurs fournisseurs, dont Ollama : clés centralisées, repli, partage du trafic, garde-fous par juge | Intégrée au serveur, rien à installer de plus ; repli essayé, garde-fou avec `PIIDetection` en échec (erreur 500) |
 | Budgets | Plafond en dollars par période : alerte par webhook, ou refus en HTTP 429 | La requête qui dépasse le plafond aboutit ; chaque processus compte à part, donc plusieurs *workers* peuvent dépasser le plafond ; un modèle local sans prix n'est pas borné |
 
 ## Mise en œuvre
@@ -92,6 +100,7 @@ de modèles ouvert. Un second volet couvre les **applications LLM** (tableau plu
 - Documentation — dépréciation des stades de modèles, au profit des alias et des tags de version (depuis la 2.9.0) : https://mlflow.org/docs/latest/ml/model-registry/workflow/
 - Dépôt — https://github.com/mlflow/mlflow — relevé le 2026-12-28 : v3.19.0 (2026-12-21), 30 686 étoiles
 - Documentation — volet applications LLM : https://mlflow.org/docs/latest/genai/
+- Dépôt — banc d'essai et tutoriel exécutables : https://github.com/floSa/MLflow-Test-Bench
 - Documentation — budgets de la passerelle : https://mlflow.org/docs/latest/genai/governance/ai-gateway/budget-alerts-limits/
 
 ## Voir aussi
@@ -104,3 +113,9 @@ de modèles ouvert. Un second volet couvre les **applications LLM** (tableau plu
 - [[Choisir le plus petit modèle qui suffit]] — l'étape « suivi » de la démarche
 - [[Comparatif - Observabilité LLM]] — ce qui le départage des plateformes LLM
 - [[Comparatif - Suivi d'expériences ML]] — ce qui départage les briques du dossier
+
+## Retours
+
+- 2026-12-28 — budget dépassé mais un seul refus sur 24 appels, chaque processus ne relisant les budgets que toutes les 600 s : `MLFLOW_GATEWAY_BUDGET_REFRESH_INTERVAL=5`, et donner un prix au modèle local, sinon chaque appel compte pour zéro. (banc local, décembre 2026)
+- 2026-12-28 — juge en ligne qui ne note rien : `MLFLOW_SERVER_ENABLE_JOB_EXECUTION=true` (le serveur passe de 640 Mio à 2 Gio), un juge branché sur la passerelle, et cinq minutes d'attente après la trace. (banc local, décembre 2026)
+- 2026-12-28 — durée médiane, jetons moyens et moins bon de plusieurs passages absents du run : les calculer sur les traces puis `log_metrics`. (banc local, décembre 2026)
