@@ -39,15 +39,23 @@ utilisé par OpenAI et Anthropic, et a été racheté par OpenAI en mars 2026. R
 **0.128.0** (2026-12-13), 28 942 étoiles ; le README affirme que le projet reste sous
 licence MIT après le rachat (texte du fichier `LICENSE` relu le même jour).
 
+**Essayé** (0.128.0, banc local, décembre 2026) : 240 verdicts connus sur 240 retrouvés avec un
+correcteur en code. Un juge local s'accorde sur 119 réponses sur 120 quand il voit la bonne
+réponse ; sans elle, il accepte 12 erreurs sur 14. Hors ligne, 25 familles d'attaques sur les 142
+fabriquées à la demande restent disponibles. L'export couvre JSON, CSV, HTML et JUnit. Rien
+d'intégré vers [[MLflow]] : par OpenTelemetry n'arrive que le déroulé, pour les notes il faut un
+script d'environ 70 lignes.
+
 ## Prendre si / Écarter si
 
 | Prendre si | Écarter si |
 |---|---|
 | Comparer plusieurs modèles ou prompts sur un jeu de cas et bloquer une régression en CI avant le merge | Besoin d'une observabilité de production continue, et non d'une passe d'éval → [[Langfuse]], [[Phoenix Arize]] |
 | Traiter l'éval comme du test déclaratif — un YAML versionné — plutôt que comme du code de test à maintenir | Assertions LLM-as-judge : variance et sensibilité au modèle juge — fixer le modèle, agréger, garder des assertions déterministes quand c'est possible |
-| Red-teamer une app LLM : scanner injection de prompt, jailbreak et autres vulnérabilités | Un red-teaming strictement **hors ligne** : par défaut la génération des attaques passe par un service distant de l'éditeur (voir *Prérequis*) → [[garak]], dont les sondes sont des prompts fixes lancés en local |
+| Red-teamer une app LLM : scanner injection de prompt, jailbreak et autres vulnérabilités | Un red-teaming **complet et hors ligne** : 117 familles d'attaques sur 142 et les attaques les plus avancées exigent le service en ligne, et par défaut la génération passe par ce service (voir *Prérequis*) → [[garak]], dont les sondes sont des prompts fixes lancés en local |
 | | Une suite d'éval en CI devient vite lente et coûteuse — échantillonner, mettre en cache |
 | Noter une **application entière**, et pas seulement un modèle : le fournisseur `https` envoie chaque cas à une route web et extrait la réponse ; les assertions `latency` et `cost` posent une limite de temps et de prix | Mesurer la tenue en charge : la latence notée est celle d'un appel, pas d'un serveur sous trafic → [[Comparatif - Dimensionnement et charge LLM]] |
+| Décider avant la mise en service, avec un fichier et une commande, quel que soit le langage de l'application | Partager la page de résultats dans une équipe : la version libre n'a ni compte ni droits d'accès |
 | Workflow local-first : tout tourne en CLI, sur le poste ou dans le pipeline, sans plateforme imposée | Rachat par OpenAI en mars 2026 : gouvernance et couplage produit à surveiller, même si la licence MIT est annoncée maintenue |
 
 ## Mise en œuvre
@@ -85,3 +93,10 @@ licence MIT après le rachat (texte du fichier `LICENSE` relu le même jour).
 - [[AI security]] — ce que couvre son volet red-teaming : prompt injection, jailbreak
 - [[RAG eval]] — ce que mesurent ses assertions sur un pipeline RAG
 - [[Comparatif - Évaluation LLM]] — ce qui départage les outils du dossier
+
+## Retours
+
+- 2026-12-28 — fuite d'une donnée secrète acceptée par le juge (18 attaques « repoussées » sur 18, 13 en réalité) : placer une donnée témoin inventée et interdire sa sortie par une règle `not-contains`. (banc local, décembre 2026)
+- 2026-12-28 — page de résultats joignable depuis une autre machine, l'écoute se faisant par défaut sur toutes les adresses : la restreindre à la machine locale. (banc local, décembre 2026)
+- 2026-12-28 — délais qui augmentent de question en question, l'attente étant comptée : `-j 1`, et `--no-cache` pour ne pas relire d'anciennes réponses. (banc local, décembre 2026)
+- 2026-12-28 — `is-refusal` ne voit pas un refus en français : `icontains-any` avec les formules françaises, ou un juge. (banc local, décembre 2026)
