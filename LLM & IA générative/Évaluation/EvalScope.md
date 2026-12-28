@@ -35,20 +35,27 @@ juge ([[LLM-as-judge]]) et une **arène** où chaque candidat affronte un modèl
 Côté charge : `evalscope perf` mesure le délai du premier token (TTFT), le temps par token et le
 débit, et `--sla-auto-tune` cherche seul la plus haute concurrence qui respecte une limite.
 
+**Essayé** (1.16.0, banc local, décembre 2026) : 240 verdicts connus sur 240 retrouvés avec un
+correcteur en code. La recherche automatique de limite fonctionne, et son résultat dépend
+entièrement de l'objectif écrit. Leçon principale : **le modèle seul (réponses de 200 jetons)
+tenait au moins 8 demandes simultanées, l'application entière 1 à 4** selon le modèle (20 questions par palier, 95 % des
+réponses en 30 s, une seule machine). Aucun envoi vers [[MLflow]] : un script d'une centaine de
+lignes.
+
 ## Prendre si / Écarter si
 
 | Prendre si | Écarter si |
 |---|---|
-| Mesurer la qualité puis la charge d'un même modèle servi, avec un seul outil | Noter une **application** entière derrière sa propre route web : la cible attendue est un modèle (API compatible OpenAI, Anthropic, poids locaux) ; tout autre format demande d'écrire un adaptateur `ModelAPI` |
+| Mesurer la qualité puis la charge d'un même modèle servi, avec un seul outil | Noter une **application** entière derrière sa propre route web : la cible attendue est un modèle (API compatible OpenAI, Anthropic, poids locaux) ; tout autre format demande une passerelle ou un adaptateur `ModelAPI` |
 | Répondre à « combien de requêtes simultanées sous 2 s au p99 ? » sans écrire la boucle de recherche | Bloquer une régression par des assertions dans la suite pytest du projet : ce n'est pas sa forme |
 | Comparer des modèles deux à deux sur des questions sans réponse unique (arène, taux de victoire, Elo) | Suivre le trafic réel en production → [[Comparatif - Observabilité LLM]] |
-| Évaluer aussi des agents, des embeddings, des rerankers ou des modèles d'image |  |
+| Évaluer aussi des agents, des embeddings, des rerankers ou des modèles d'image | Installation légère : 888 Mo avec charge et page web, plus de 3 Go à télécharger en plus pour noter une recherche de documents |
 
 ## Mise en œuvre
 
 - Installation — `uv add evalscope` ; extras `evalscope[perf]` (charge) et `evalscope[service]` (interface web et API REST)
 - Point d'entrée — `evalscope eval`, `evalscope perf`, `evalscope service`, ou `run_task` en Python
-- Prérequis — Python ≥ 3.11 ; un modèle servi ou des poids locaux ; un modèle juge pour les réponses libres. Les jeux de données viennent par défaut de ModelScope (`--dataset-hub huggingface` pour changer). `evalscope service` écoute par défaut sur `0.0.0.0:9000` : le restreindre par `--host 127.0.0.1`. La recherche automatique multiplie les requêtes (trois passes par palier par défaut) : borner `--sla-upper-bound`
+- Prérequis — Python 3.11 ou 3.12 (au-delà, `editdistance` demande un compilateur C++) ; un modèle servi ou des poids locaux ; un modèle juge pour les réponses libres. Les jeux de données viennent par défaut de ModelScope (`--dataset-hub huggingface` pour changer). `evalscope service` écoute par défaut sur `0.0.0.0:9000` : le restreindre par `--host 127.0.0.1`. La recherche automatique multiplie les requêtes (trois passes par palier par défaut) : borner `--sla-upper-bound`
 - Exécution — en local ; le client de charge se lance de préférence hors de la machine mesurée
 - Coût — gratuit, Apache-2.0 ; tokens du modèle juge s'il est distant
 
@@ -75,3 +82,10 @@ débit, et `--sla-auto-tune` cherche seul la plus haute concurrence qui respecte
 - [[Mesurer une latence]] — lire un TTFT et un p99 sans se tromper
 - [[Comparatif - Évaluation LLM]] — ce qui départage les outils de qualité
 - [[Comparatif - Dimensionnement et charge LLM]] — ce qui départage les outils de taille et de charge
+
+## Retours
+
+- 2026-12-28 — essai incomplet affiché « Completed » avec un bon score, les questions sans réponse étant retirées du calcul : lire « Samples » ou `execution_summary`. (banc local, décembre 2026)
+- 2026-12-28 — avis du juge illisible (JSON entouré de balises) remplacé sans arrêt par BLEU et ROUGE : imposer `response_format`, puis vérifier `judge_summary`. (banc local, décembre 2026)
+- 2026-12-28 — sans réglage, les réponses à juger visent un service en ligne et la consigne de `general_qa` est en chinois : toujours fixer le modèle et l'adresse du juge, et écrire `prompt_template`. (banc local, décembre 2026)
+- 2026-12-28 — « not reached its performance bottleneck » alors que l'attente a presque doublé, le conseil ne regardant que le débit : décider sur les 95 % et son propre objectif. (banc local, décembre 2026)
