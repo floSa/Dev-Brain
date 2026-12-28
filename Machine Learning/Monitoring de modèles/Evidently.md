@@ -72,7 +72,7 @@ mars et septembre 2026.
 
 ### Compléments
 
-- [[MLflow]] — Plateforme open-source de cycle de vie ML (Linux Foundation) — tracking d'expériences, registre de modèles, packaging et déploiement, agnostique au framework et au cloud — où journaliser dérive et performance : la fiche l'énonce comme complémentaire, pas comme substitut. L'intégration n'est décrite que dans l'ancienne documentation (API `<= 0.6.7`), plus dans la documentation actuelle.
+- [[MLflow]] — Plateforme open-source de cycle de vie ML et LLM (Apache-2.0, Linux Foundation) — suivi d'expériences, registre de modèles et déploiement ; pour les applications LLM, traces, registre de prompts, juges, jeux de questions et passerelle avec budgets ; agnostique au framework et au cloud — où journaliser dérive et performance : la fiche l'énonce comme complémentaire, pas comme substitut. L'intégration n'est décrite que dans l'ancienne documentation (API `<= 0.6.7`), plus dans la documentation actuelle.
 
 ## Ressources
 
