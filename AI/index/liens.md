@@ -577,7 +577,7 @@
 
 ### DeepEval  ·  brique
 - tags : `llm`, `llm-eval`, `llm-as-judge`, `testing`
-- liens sortants : [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Évaluation LLM]], [[Giskard]], [[Hallucinations des LLM]], [[Inspect AI]], [[LLM eval metrics]], [[LLM-as-judge]], [[Langfuse]], [[Phoenix Arize]], [[RAG agentique]], [[RAG eval]], [[Ragas]], [[TruLens]], [[promptfoo]]
+- liens sortants : [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Évaluation LLM]], [[Giskard]], [[Hallucinations des LLM]], [[Inspect AI]], [[LLM eval metrics]], [[LLM-as-judge]], [[Langfuse]], [[MLflow]], [[Phoenix Arize]], [[RAG agentique]], [[RAG eval]], [[Ragas]], [[TruLens]], [[promptfoo]]
 - liens entrants : [[ARES]], [[Agent evaluation]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Évaluation LLM]], [[Giskard]], [[Hallucinations des LLM]], [[Inspect AI]], [[LLM eval metrics]], [[LLM-as-judge]], [[LangSmith]], [[Langfuse]], [[MLflow]], [[Phoenix Arize]], [[RAG agentique]], [[RAG eval]], [[RAGChecker]], [[Ragas]], [[TruLens]], [[evaluate]], [[promptfoo]], [[Évaluation]]
 
 ### DeepOD  ·  brique
@@ -707,8 +707,8 @@
 
 ### EvalScope  ·  brique
 - tags : `llm`, `llm-eval`, `llm-as-judge`, `benchmark`, `hardware-sizing`
-- liens sortants : [[AIPerf]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Observabilité LLM]], [[Comparatif - Évaluation LLM]], [[GuideLLM]], [[Inspect AI]], [[LLM benchmarks]], [[LLM-as-judge]], [[Mesurer une latence]], [[lm-evaluation-harness]]
-- liens entrants : [[AIPerf]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Évaluation LLM]], [[GuideLLM]], [[Inspect AI]], [[lm-evaluation-harness]], [[Évaluation]]
+- liens sortants : [[AIPerf]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Observabilité LLM]], [[Comparatif - Évaluation LLM]], [[GuideLLM]], [[Inspect AI]], [[LLM benchmarks]], [[LLM-as-judge]], [[MLflow]], [[Mesurer une latence]], [[lm-evaluation-harness]]
+- liens entrants : [[AIPerf]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Évaluation LLM]], [[GuideLLM]], [[Inspect AI]], [[Langfuse]], [[MLflow]], [[lm-evaluation-harness]], [[Évaluation]]
 
 ### evaluate  ·  brique
 - tags : `model-evaluation`, `nlp`, `benchmark`
@@ -1242,8 +1242,8 @@
 
 ### Langfuse  ·  brique
 - tags : `llm`, `llm-observability`, `tracing`, `llm-eval`
-- liens sortants : [[Authentik]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Observabilité LLM]], [[DeepEval]], [[Helicone]], [[Keycloak]], [[LLM observability]], [[LLM-as-judge]], [[LangChain]], [[LangSmith]], [[LiteLLM]], [[MLflow]], [[Opik]], [[Phoenix Arize]], [[RAG agentique]], [[Ragas]]
-- liens entrants : [[Agent evaluation]], [[Authentik]], [[Canari de dérive d'un LLM en API]], [[Ce qui change derrière une API]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Observabilité LLM]], [[DeepEval]], [[Données personnelles et anonymisation pour LLM]], [[Helicone]], [[Keycloak]], [[LLM observability]], [[LLM-as-judge]], [[LangSmith]], [[MLflow]], [[OAuth2 et OpenID Connect]], [[Observabilité des LLM]], [[Opik]], [[Optimisation automatique de prompts]], [[Phoenix Arize]], [[RAG agentique]], [[Ragas]], [[Reliability patterns]], [[TruLens]], [[gepa]], [[promptfoo]]
+- liens sortants : [[Authentik]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Observabilité LLM]], [[DeepEval]], [[EvalScope]], [[Helicone]], [[Keycloak]], [[LLM observability]], [[LLM-as-judge]], [[LangChain]], [[LangSmith]], [[LiteLLM]], [[MLflow]], [[Opik]], [[Phoenix Arize]], [[RAG agentique]], [[Ragas]], [[promptfoo]]
+- liens entrants : [[Agent evaluation]], [[Authentik]], [[Canari de dérive d'un LLM en API]], [[Ce qui change derrière une API]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Observabilité LLM]], [[Comparatif - Évaluation LLM]], [[DeepEval]], [[Données personnelles et anonymisation pour LLM]], [[Helicone]], [[Keycloak]], [[LLM observability]], [[LLM-as-judge]], [[LangSmith]], [[MLflow]], [[OAuth2 et OpenID Connect]], [[Observabilité des LLM]], [[Opik]], [[Optimisation automatique de prompts]], [[Phoenix Arize]], [[RAG agentique]], [[Ragas]], [[Reliability patterns]], [[TruLens]], [[gepa]], [[promptfoo]]
 
 ### LangGraph  ·  brique
 - tags : `llm`, `agents`, `tool-use`
@@ -1537,8 +1537,8 @@
 
 ### MLflow  ·  brique
 - tags : `experiment-tracking`, `model-registry`, `llm-observability`, `tracing`, `llm-eval`
-- liens sortants : [[Aim]], [[Ceph]], [[Choisir le plus petit modèle qui suffit]], [[ClearML]], [[Comet]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Observabilité LLM]], [[Comparatif - Suivi d'expériences ML]], [[DVC]], [[Databricks]], [[DeepEval]], [[Déploiement de modèles]], [[Evidently]], [[Garage]], [[LLM observability]], [[Langfuse]], [[MinIO]], [[Model registry & versioning]], [[Monitoring de modèle en production]], [[OpenTelemetry]], [[Opik]], [[Optuna]], [[PyTorch]], [[Ragas]], [[Scikit-Learn]], [[SeaweedFS]], [[TensorBoard]], [[Weights & Biases]], [[XGBoost]], [[lakeFS]]
-- liens entrants : [[AIPerf]], [[Aim]], [[CI-CD pour le ML]], [[Choisir le plus petit modèle qui suffit]], [[ClearML]], [[Comet]], [[Comparatif - Observabilité LLM]], [[Comparatif - Suivi d'expériences ML]], [[Comparatif - Versionnage de données]], [[DVC]], [[Data drift]], [[Databricks]], [[Déploiement de modèles]], [[Evidently]], [[Kubeflow]], [[Langfuse]], [[Metaflow]], [[Model registry & versioning]], [[Monitoring de modèle en production]], [[OAuth2 et OpenID Connect]], [[Observabilité des LLM]], [[Opik]], [[Plateforme data & IA — concept]], [[Plateformes data & IA]], [[Suivi d'expériences]], [[TensorBoard]], [[Weights & Biases]], [[ZenML]], [[evaluate]], [[lakeFS]]
+- liens sortants : [[Aim]], [[Ceph]], [[Choisir le plus petit modèle qui suffit]], [[ClearML]], [[Comet]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Observabilité LLM]], [[Comparatif - Suivi d'expériences ML]], [[DVC]], [[Databricks]], [[DeepEval]], [[Déploiement de modèles]], [[EvalScope]], [[Evidently]], [[Garage]], [[LLM observability]], [[Langfuse]], [[MinIO]], [[Model registry & versioning]], [[Monitoring de modèle en production]], [[OpenTelemetry]], [[Opik]], [[Optuna]], [[PyTorch]], [[Ragas]], [[Scikit-Learn]], [[SeaweedFS]], [[TensorBoard]], [[Weights & Biases]], [[XGBoost]], [[lakeFS]], [[promptfoo]]
+- liens entrants : [[AIPerf]], [[Aim]], [[CI-CD pour le ML]], [[Choisir le plus petit modèle qui suffit]], [[ClearML]], [[Comet]], [[Comparatif - Observabilité LLM]], [[Comparatif - Suivi d'expériences ML]], [[Comparatif - Versionnage de données]], [[Comparatif - Évaluation LLM]], [[DVC]], [[Data drift]], [[Databricks]], [[DeepEval]], [[Déploiement de modèles]], [[EvalScope]], [[Evidently]], [[Kubeflow]], [[Langfuse]], [[Metaflow]], [[Model registry & versioning]], [[Monitoring de modèle en production]], [[OAuth2 et OpenID Connect]], [[Observabilité des LLM]], [[Opik]], [[Plateforme data & IA — concept]], [[Plateformes data & IA]], [[Suivi d'expériences]], [[TensorBoard]], [[Weights & Biases]], [[ZenML]], [[evaluate]], [[lakeFS]], [[promptfoo]]
 
 ### Modal  ·  brique
 - tags : `agents`, `gpu`, `llm`, `container`, `sandbox`
@@ -2067,8 +2067,8 @@
 
 ### promptfoo  ·  brique
 - tags : `llm`, `llm-eval`, `testing`, `ai-security`, `red-teaming`
-- liens sortants : [[AI security]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Évaluation LLM]], [[DeepEval]], [[Giskard]], [[Inspect AI]], [[LLM eval metrics]], [[LLM-as-judge]], [[Langfuse]], [[Phoenix Arize]], [[RAG eval]], [[Ragas]], [[TruLens]], [[garak]]
-- liens entrants : [[Canari de dérive d'un LLM en API]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Garde-fous pour LLM]], [[Comparatif - Évaluation LLM]], [[DeepEval]], [[Giskard]], [[Inspect AI]], [[Lire un score publié]], [[Optimisation automatique de prompts]], [[Ragas]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Systèmes IA]], [[TruLens]], [[garak]], [[gepa]], [[Évaluation]]
+- liens sortants : [[AI security]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Évaluation LLM]], [[DeepEval]], [[Giskard]], [[Inspect AI]], [[LLM eval metrics]], [[LLM-as-judge]], [[Langfuse]], [[MLflow]], [[Phoenix Arize]], [[RAG eval]], [[Ragas]], [[TruLens]], [[garak]]
+- liens entrants : [[Canari de dérive d'un LLM en API]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Garde-fous pour LLM]], [[Comparatif - Évaluation LLM]], [[DeepEval]], [[Giskard]], [[Inspect AI]], [[Langfuse]], [[Lire un score publié]], [[MLflow]], [[Optimisation automatique de prompts]], [[Ragas]], [[Référentiels de risques (OWASP, MITRE ATLAS)]], [[Systèmes IA]], [[TruLens]], [[garak]], [[gepa]], [[Évaluation]]
 
 ### Prophet  ·  brique
 - tags : `forecasting`, `timeseries`
@@ -3397,7 +3397,7 @@
 
 ### Comparatif - Évaluation LLM  ·  comparatif
 - tags : `llm-eval`, `rag-eval`, `llm-as-judge`
-- liens sortants : [[ARES]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Évaluation LLM.base]], [[Comparatifs]], [[DeepEval]], [[EvalScope]], [[Giskard]], [[Inspect AI]], [[RAGChecker]], [[Ragas]], [[TruLens]], [[lm-evaluation-harness]], [[promptfoo]]
+- liens sortants : [[ARES]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Dimensionnement et charge LLM]], [[Comparatif - Évaluation LLM.base]], [[Comparatifs]], [[DeepEval]], [[EvalScope]], [[Giskard]], [[Inspect AI]], [[Langfuse]], [[MLflow]], [[RAGChecker]], [[Ragas]], [[TruLens]], [[lm-evaluation-harness]], [[promptfoo]]
 - liens entrants : [[AIPerf]], [[ARES]], [[Choisir le plus petit modèle qui suffit]], [[Comparatif - Observabilité LLM]], [[Comparatifs]], [[DeepEval]], [[EvalScope]], [[Giskard]], [[GuideLLM]], [[Inspect AI]], [[RAGChecker]], [[Ragas]], [[TruLens]], [[llmfit]], [[lm-evaluation-harness]], [[promptfoo]], [[whichllm]], [[Évaluation]]
 
 ### Accès distant  ·  hub
