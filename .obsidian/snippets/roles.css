@@ -135,7 +135,7 @@
   [data-path="Web & API/Web & API.md"]
 ) { --role-color: var(--role-hub); }
 
-/* comparatif : 80 */
+/* comparatif : 81 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Automatisation no-code/Comparatif - Automatisation no-code.md"],
   [data-path="Bases de données/Administration/Comparatif - Clients de bases de données.md"],
@@ -176,6 +176,7 @@
   [data-path="LLM & IA générative/Agents de code/Comparatif - Assistants de code IA.md"],
   [data-path="LLM & IA générative/Agents/Comparatif - Frameworks LLM.md"],
   [data-path="LLM & IA générative/Assistants/Comparatif - Plateformes LLM auto-hébergées.md"],
+  [data-path="LLM & IA générative/Comparatif - Dimensionnement et charge LLM.md"],
   [data-path="LLM & IA générative/Fine-tuning/Comparatif - Fine-tuning LLM.md"],
   [data-path="LLM & IA générative/Mémoire des agents/Comparatif - Mémoire pour agents.md"],
   [data-path="LLM & IA générative/Observabilité des LLM/Comparatif - Observabilité LLM.md"],
@@ -219,7 +220,7 @@
   [data-path="Web & API/Reverse proxies/Comparatif - Reverse proxies.md"]
 ) { --role-color: var(--role-comparatif); }
 
-/* brique : 590 */
+/* brique : 598 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Automatisation no-code/Activepieces.md"],
   [data-path="Automatisation no-code/Windmill.md"],
@@ -497,6 +498,7 @@
   [data-path="LLM & IA générative/Observabilité des LLM/Helicone.md"],
   [data-path="LLM & IA générative/Observabilité des LLM/LangSmith.md"],
   [data-path="LLM & IA générative/Observabilité des LLM/Langfuse.md"],
+  [data-path="LLM & IA générative/Observabilité des LLM/Opik.md"],
   [data-path="LLM & IA générative/Observabilité des LLM/Phoenix Arize.md"],
   [data-path="LLM & IA générative/Passerelles/LiteLLM.md"],
   [data-path="LLM & IA générative/Passerelles/OmniRoute.md"],
@@ -510,6 +512,8 @@
   [data-path="LLM & IA générative/RAG & retrieval/Microsoft GraphRAG.md"],
   [data-path="LLM & IA générative/RAG & retrieval/RAGFlow.md"],
   [data-path="LLM & IA générative/RAG & retrieval/RAGatouille.md"],
+  [data-path="LLM & IA générative/Runtimes/AIPerf.md"],
+  [data-path="LLM & IA générative/Runtimes/GuideLLM.md"],
   [data-path="LLM & IA générative/Runtimes/LM Studio.md"],
   [data-path="LLM & IA générative/Runtimes/Ollama.md"],
   [data-path="LLM & IA générative/Runtimes/SGLang.md"],
@@ -529,14 +533,19 @@
   [data-path="LLM & IA générative/Text-to-SQL/WrenAI.md"],
   [data-path="LLM & IA générative/fastmcp.md"],
   [data-path="LLM & IA générative/gepa.md"],
+  [data-path="LLM & IA générative/gguf-parser.md"],
   [data-path="LLM & IA générative/llmfit.md"],
   [data-path="LLM & IA générative/mcpjam.md"],
+  [data-path="LLM & IA générative/whichllm.md"],
   [data-path="LLM & IA générative/Évaluation/ARES.md"],
   [data-path="LLM & IA générative/Évaluation/DeepEval.md"],
+  [data-path="LLM & IA générative/Évaluation/EvalScope.md"],
+  [data-path="LLM & IA générative/Évaluation/Giskard.md"],
   [data-path="LLM & IA générative/Évaluation/Inspect AI.md"],
   [data-path="LLM & IA générative/Évaluation/RAGChecker.md"],
   [data-path="LLM & IA générative/Évaluation/Ragas.md"],
   [data-path="LLM & IA générative/Évaluation/TruLens.md"],
+  [data-path="LLM & IA générative/Évaluation/lm-evaluation-harness.md"],
   [data-path="LLM & IA générative/Évaluation/promptfoo.md"],
   [data-path="Machine Learning/Apprentissage par renforcement/Acme.md"],
   [data-path="Machine Learning/Apprentissage par renforcement/Gymnasium.md"],
@@ -813,7 +822,7 @@
   [data-path="Web & API/public-apis.md"]
 ) { --role-color: var(--role-brique); }
 
-/* notion : 490 */
+/* notion : 491 */
 :is(.nav-file-title, .workspace-tab-header):is(
   [data-path="Bases de données/Bases de graphes/Bases graphe — modèles et langages de requête.md"],
   [data-path="Bases de données/Migrations de schéma.md"],
@@ -953,6 +962,7 @@
   [data-path="LLM & IA générative/mcp-protocol.md"],
   [data-path="LLM & IA générative/Évaluation/Agent evaluation.md"],
   [data-path="LLM & IA générative/Évaluation/Ce qui change derrière une API.md"],
+  [data-path="LLM & IA générative/Évaluation/Choisir le plus petit modèle qui suffit.md"],
   [data-path="LLM & IA générative/Évaluation/Code and math benchmarks.md"],
   [data-path="LLM & IA générative/Évaluation/LLM benchmarks.md"],
   [data-path="LLM & IA générative/Évaluation/LLM eval metrics.md"],

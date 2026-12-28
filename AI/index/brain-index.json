@@ -27,7 +27,7 @@
     "Web & API"
   ],
   "scope": "v2-only (réservoir v1 exclu)",
-  "count": 1283,
+  "count": 1293,
   "tags_index": {
     "ab-testing": [
       "A/B testing",
@@ -236,6 +236,7 @@
       "E2B",
       "Excessive agency et lethal trifecta",
       "Garde-fous hors modèle",
+      "Giskard",
       "Guardrails AI",
       "Isolation par politique déclarative",
       "Maka",
@@ -435,15 +436,20 @@
       "Statistiques & inférence"
     ],
     "benchmark": [
+      "AIPerf",
       "Anomalies multivariées par apprentissage profond",
       "Ce qui change derrière une API",
+      "Choisir le plus petit modèle qui suffit",
       "Choisir un modèle d'embedding",
       "Code and math benchmarks",
       "Coller le corpus ou récupérer",
+      "Comparatif - Dimensionnement et charge LLM",
       "Comparatif - Détection d'anomalies en séries temporelles",
       "Diagnostic de défauts de roulements",
       "Effort de raisonnement et courbe coût-qualité",
+      "EvalScope",
       "Foundation models et anomalies de séries",
+      "GuideLLM",
       "Inspect AI",
       "Jeux de données PHM",
       "Jeux de données d'anomalies",
@@ -459,6 +465,8 @@
       "Text-to-SQL",
       "evaluate",
       "llmfit",
+      "lm-evaluation-harness",
+      "whichllm",
       "Évaluation",
       "Évaluer un OCR"
     ],
@@ -1778,6 +1786,7 @@
       "PyTorch Geometric"
     ],
     "gpu": [
+      "AIPerf",
       "Apprentissage profond",
       "Calcul distribué",
       "Comparatif - Calcul distribué",
@@ -1861,7 +1870,14 @@
       "Sécurité"
     ],
     "hardware-sizing": [
-      "llmfit"
+      "AIPerf",
+      "Choisir le plus petit modèle qui suffit",
+      "Comparatif - Dimensionnement et charge LLM",
+      "EvalScope",
+      "GuideLLM",
+      "gguf-parser",
+      "llmfit",
+      "whichllm"
     ],
     "human-in-the-loop": [
       "Active learning",
@@ -1992,6 +2008,7 @@
       "patchcore-inspection"
     ],
     "inference": [
+      "AIPerf",
       "BentoML",
       "Comparatif - Exécution & serving LLM",
       "Comparatif - Runtimes d'inférence CPU et edge",
@@ -2001,6 +2018,7 @@
       "Déploiement de modèles",
       "Embeddings & encodeurs",
       "FastEmbed",
+      "GuideLLM",
       "Inference optimization",
       "Infinity",
       "Inférence en bordure - modèles sur du matériel d'atelier",
@@ -2292,6 +2310,7 @@
     ],
     "llm": [
       "AI security",
+      "AIPerf",
       "ARES",
       "Advanced RAG",
       "Agent evaluation",
@@ -2333,16 +2352,19 @@
       "Décomposer une question en signaux étroits",
       "E2B",
       "Effort de raisonnement et courbe coût-qualité",
+      "EvalScope",
       "Flowise",
       "Fusion de modèles",
       "GRPO",
       "Generative UI",
+      "Giskard",
       "GitDiagram",
       "Google Cloud Vertex AI",
       "GraphRAG",
       "Guardrails",
       "Guardrails AI",
       "Guidance",
+      "GuideLLM",
       "Généalogie des modèles de langage (2011-GPT-3)",
       "Hallucinations des LLM",
       "Harnais d'agent",
@@ -2404,6 +2426,7 @@
       "OpenMAIC",
       "OpenRouter",
       "OpenUI",
+      "Opik",
       "Optimisation automatique de prompts",
       "Outlines",
       "PEFT",
@@ -2475,6 +2498,7 @@
       "gepa",
       "interpreto",
       "llama.cpp",
+      "lm-evaluation-harness",
       "mcp-protocol",
       "nnsight",
       "open_deep_research",
@@ -2489,6 +2513,7 @@
       "ARES",
       "Comparatif - Évaluation LLM",
       "DeepEval",
+      "EvalScope",
       "Inspect AI",
       "LLM-as-judge",
       "RAGChecker",
@@ -2500,9 +2525,12 @@
       "Agent evaluation",
       "Canari de dérive d'un LLM en API",
       "Ce qui change derrière une API",
+      "Choisir le plus petit modèle qui suffit",
       "Code and math benchmarks",
       "Comparatif - Évaluation LLM",
       "DeepEval",
+      "EvalScope",
+      "Giskard",
       "Hallucinations des LLM",
       "Inspect AI",
       "LLM & IA générative",
@@ -2512,6 +2540,8 @@
       "LangSmith",
       "Langfuse",
       "Lire un score publié",
+      "MLflow",
+      "Opik",
       "Phoenix Arize",
       "RAG benchmarks",
       "RAG eval",
@@ -2520,6 +2550,7 @@
       "Sycophancy",
       "TruLens",
       "garak",
+      "lm-evaluation-harness",
       "promptfoo",
       "Évaluation"
     ],
@@ -2539,7 +2570,9 @@
       "LLM observability",
       "LangSmith",
       "Langfuse",
+      "MLflow",
       "Observabilité des LLM",
+      "Opik",
       "Phoenix Arize"
     ],
     "load-balancer": [
@@ -2552,7 +2585,9 @@
     "local-llm": [
       "AnythingLLM",
       "Assistants",
+      "Choisir le plus petit modèle qui suffit",
       "Cognee",
+      "Comparatif - Dimensionnement et charge LLM",
       "Comparatif - Exécution & serving LLM",
       "Comparatif - Plateformes LLM auto-hébergées",
       "Goose",
@@ -2576,10 +2611,12 @@
       "Vanna",
       "Voicebox",
       "Zoo Code",
+      "gguf-parser",
       "llama.cpp",
       "llmfit",
       "pi",
-      "text-generation-webui"
+      "text-generation-webui",
+      "whichllm"
     ],
     "logging": [
       "Beats",
@@ -2870,6 +2907,7 @@
       "Validation croisée",
       "Walk-forward CV",
       "evaluate",
+      "lm-evaluation-harness",
       "seqeval",
       "Équité et biais algorithmique",
       "Évaluation",
@@ -2909,6 +2947,7 @@
       "Weights & Biases"
     ],
     "model-serving": [
+      "AIPerf",
       "AWS SageMaker",
       "BentoML",
       "Comparatif - Exécution & serving LLM",
@@ -2918,6 +2957,7 @@
       "Déploiement de modèles",
       "Embeddings & encodeurs",
       "Google Cloud Vertex AI",
+      "GuideLLM",
       "Infinity",
       "Inférence en bordure - modèles sur du matériel d'atelier",
       "KServe",
@@ -3596,9 +3636,11 @@
       "TensorRT-LLM",
       "TurboQuant",
       "Unsloth",
+      "gguf-parser",
       "llama.cpp",
       "llmfit",
-      "text-generation-webui"
+      "text-generation-webui",
+      "whichllm"
     ],
     "query-engine": [
       "OLTP, OLAP et lakehouse",
@@ -3748,6 +3790,7 @@
       "Web-Check"
     ],
     "red-teaming": [
+      "Giskard",
       "garak",
       "promptfoo"
     ],
@@ -4622,6 +4665,7 @@
       "Boucle de Ralph",
       "DeepEval",
       "Faker",
+      "Giskard",
       "Hypothesis",
       "Mimesis",
       "Outils de développement",
@@ -4785,9 +4829,11 @@
       "LLM observability",
       "LangSmith",
       "Langfuse",
+      "MLflow",
       "Métriques, logs et traces",
       "Observabilité des LLM",
       "OpenTelemetry",
+      "Opik",
       "Phoenix Arize",
       "Tempo",
       "TruLens"
@@ -15946,6 +15992,25 @@
       "maturite": null
     },
     {
+      "path": "LLM & IA générative/Comparatif - Dimensionnement et charge LLM.md",
+      "nom": "Comparatif - Dimensionnement et charge LLM",
+      "alias": null,
+      "role": "comparatif",
+      "categorie": "llm/outillage",
+      "famille": null,
+      "langage": null,
+      "domaines": null,
+      "pitch": null,
+      "tags": [
+        "hardware-sizing",
+        "local-llm",
+        "benchmark"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
       "path": "LLM & IA générative/Context engineering.md",
       "nom": "Context engineering",
       "alias": [
@@ -17505,7 +17570,8 @@
       "alternatives": [
         "[[Langfuse]]",
         "[[Phoenix Arize]]",
-        "[[Helicone]]"
+        "[[Helicone]]",
+        "[[Opik]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -17531,7 +17597,9 @@
       "alternatives": [
         "[[LangSmith]]",
         "[[Phoenix Arize]]",
-        "[[Helicone]]"
+        "[[Helicone]]",
+        "[[Opik]]",
+        "[[MLflow]]"
       ],
       "complements": [
         "[[Keycloak]]",
@@ -17562,6 +17630,38 @@
       "maturite": null
     },
     {
+      "path": "LLM & IA générative/Observabilité des LLM/Opik.md",
+      "nom": "Opik",
+      "alias": [
+        "opik",
+        "Comet Opik",
+        "comet-ml/opik"
+      ],
+      "role": "brique",
+      "categorie": "llm/observabilite",
+      "famille": "plateforme",
+      "langage": "Java",
+      "domaines": [
+        "ai-eng",
+        "mlops"
+      ],
+      "pitch": "Plateforme d'observabilité et d'évaluation d'applications LLM (Apache-2.0, Comet) — traces d'agents, jeux de questions, comparaison d'expériences, juges, registre de prompts et optimisation automatique, serveur compris ; auto-hébergée sans gestion des utilisateurs, celle-ci restant au cloud et à l'offre entreprise.",
+      "tags": [
+        "llm",
+        "llm-observability",
+        "tracing",
+        "llm-eval"
+      ],
+      "alternatives": [
+        "[[Langfuse]]",
+        "[[Phoenix Arize]]",
+        "[[LangSmith]]",
+        "[[MLflow]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
       "path": "LLM & IA générative/Observabilité des LLM/Phoenix Arize.md",
       "nom": "Phoenix Arize",
       "alias": [
@@ -17575,7 +17675,7 @@
       "famille": "plateforme",
       "langage": "Python",
       "domaines": null,
-      "pitch": "Plateforme open-source d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version OSS de la plateforme Arize AX.",
+      "pitch": "Plateforme source-available d'observabilité et d'éval LLM d'Arize (Elastic License 2.0) — traçage bâti sur OpenTelemetry/OpenInference, évals par LLM, datasets et expérimentations ; auto-hébergeable (un conteneur) ou cloud, version gratuite de la plateforme Arize AX.",
       "tags": [
         "llm",
         "llm-observability",
@@ -17585,7 +17685,8 @@
       "alternatives": [
         "[[Langfuse]]",
         "[[LangSmith]]",
-        "[[Helicone]]"
+        "[[Helicone]]",
+        "[[Opik]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -18567,6 +18668,38 @@
       "maturite": null
     },
     {
+      "path": "LLM & IA générative/Runtimes/AIPerf.md",
+      "nom": "AIPerf",
+      "alias": [
+        "aiperf",
+        "NVIDIA AIPerf",
+        "ai-dynamo/aiperf"
+      ],
+      "role": "brique",
+      "categorie": "llm/runtime",
+      "famille": "cli",
+      "langage": "Python",
+      "domaines": [
+        "ai-eng",
+        "mlops"
+      ],
+      "pitch": "Outil de mesure de performance de serveurs d'IA générative (Apache-2.0, NVIDIA), successeur de GenAI-Perf — trafic à débit ou concurrence fixés, traces réelles rejouées, recherche automatique de la charge maximale sous contrainte de latence, télémétrie GPU et export MLflow ou OpenTelemetry.",
+      "tags": [
+        "llm",
+        "model-serving",
+        "inference",
+        "benchmark",
+        "gpu",
+        "hardware-sizing"
+      ],
+      "alternatives": [
+        "[[GuideLLM]]",
+        "[[EvalScope]]"
+      ],
+      "complements": [],
+      "maturite": "beta"
+    },
+    {
       "path": "LLM & IA générative/Runtimes/Comparatif - Exécution & serving LLM.md",
       "nom": "Comparatif - Exécution & serving LLM",
       "alias": null,
@@ -18653,6 +18786,36 @@
       "alternatives": null,
       "complements": null,
       "maturite": null
+    },
+    {
+      "path": "LLM & IA générative/Runtimes/GuideLLM.md",
+      "nom": "GuideLLM",
+      "alias": [
+        "guidellm",
+        "vllm-project/guidellm"
+      ],
+      "role": "brique",
+      "categorie": "llm/runtime",
+      "famille": "cli",
+      "langage": "Python",
+      "domaines": [
+        "ai-eng",
+        "mlops"
+      ],
+      "pitch": "Outil de test de charge de serveurs LLM (Apache-2.0, projet vLLM) — simule des utilisateurs contre une API compatible OpenAI, monte la charge par paliers, s'arrête à la saturation et rend TTFT, délai entre tokens et débit en JSON, CSV ou HTML.",
+      "tags": [
+        "llm",
+        "model-serving",
+        "inference",
+        "benchmark",
+        "hardware-sizing"
+      ],
+      "alternatives": [
+        "[[AIPerf]]",
+        "[[EvalScope]]"
+      ],
+      "complements": [],
+      "maturite": "beta"
     },
     {
       "path": "LLM & IA générative/Runtimes/Inference optimization.md",
@@ -19971,6 +20134,35 @@
       "maturite": "beta"
     },
     {
+      "path": "LLM & IA générative/gguf-parser.md",
+      "nom": "gguf-parser",
+      "alias": [
+        "gguf-parser-go",
+        "GGUF Parser",
+        "gpustack/gguf-parser-go"
+      ],
+      "role": "brique",
+      "categorie": "llm/outillage",
+      "famille": "cli",
+      "langage": "Go",
+      "domaines": [
+        "ai-eng",
+        "mlops"
+      ],
+      "pitch": "CLI et bibliothèque Go (MIT, GPUStack) qui lit l'en-tête d'un fichier GGUF distant sans le télécharger et estime la RAM et la VRAM nécessaires selon le contexte, les séquences parallèles et la répartition des couches ; écart annoncé d'environ 100 Mio.",
+      "tags": [
+        "local-llm",
+        "hardware-sizing",
+        "quantization"
+      ],
+      "alternatives": [
+        "[[llmfit]]",
+        "[[whichllm]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
       "path": "LLM & IA générative/llmfit.md",
       "nom": "llmfit",
       "alias": [
@@ -19992,9 +20184,12 @@
         "benchmark",
         "terminal-ui"
       ],
-      "alternatives": [],
+      "alternatives": [
+        "[[whichllm]]",
+        "[[gguf-parser]]"
+      ],
       "complements": [],
-      "maturite": null
+      "maturite": "production"
     },
     {
       "path": "LLM & IA générative/mcp-protocol.md",
@@ -20050,6 +20245,34 @@
       "complements": [
         "[[fastmcp]]"
       ],
+      "maturite": "beta"
+    },
+    {
+      "path": "LLM & IA générative/whichllm.md",
+      "nom": "whichllm",
+      "alias": [
+        "which-llm",
+        "Andyyyy64/whichllm"
+      ],
+      "role": "brique",
+      "categorie": "llm/outillage",
+      "famille": "cli",
+      "langage": "Python",
+      "domaines": [
+        "ai-eng"
+      ],
+      "pitch": "CLI Python (MIT) qui lit GPU, RAM et bande passante mémoire, puis classe les modèles ouverts qui tournent sur la machine selon des bancs publics récents, avec la commande de lancement exacte ; simule une autre carte et compare des achats de GPU.",
+      "tags": [
+        "local-llm",
+        "hardware-sizing",
+        "quantization",
+        "benchmark"
+      ],
+      "alternatives": [
+        "[[llmfit]]",
+        "[[gguf-parser]]"
+      ],
+      "complements": [],
       "maturite": "beta"
     },
     {
@@ -20138,6 +20361,34 @@
       "maturite": null
     },
     {
+      "path": "LLM & IA générative/Évaluation/Choisir le plus petit modèle qui suffit.md",
+      "nom": "Choisir le plus petit modèle qui suffit",
+      "alias": [
+        "plus petit modèle qui suffit",
+        "choisir un modèle",
+        "sélection de modèle LLM",
+        "dimensionner un modèle pour une application"
+      ],
+      "role": "notion",
+      "categorie": "llm/eval",
+      "famille": null,
+      "langage": null,
+      "domaines": [
+        "ai-eng",
+        "mlops"
+      ],
+      "pitch": null,
+      "tags": [
+        "llm-eval",
+        "hardware-sizing",
+        "benchmark",
+        "local-llm"
+      ],
+      "alternatives": null,
+      "complements": null,
+      "maturite": null
+    },
+    {
       "path": "LLM & IA générative/Évaluation/Code and math benchmarks.md",
       "nom": "Code and math benchmarks",
       "alias": [
@@ -20214,10 +20465,75 @@
         "[[Ragas]]",
         "[[TruLens]]",
         "[[promptfoo]]",
-        "[[Inspect AI]]"
+        "[[Inspect AI]]",
+        "[[Giskard]]"
       ],
       "complements": [],
       "maturite": "production"
+    },
+    {
+      "path": "LLM & IA générative/Évaluation/EvalScope.md",
+      "nom": "EvalScope",
+      "alias": [
+        "evalscope",
+        "ModelScope EvalScope"
+      ],
+      "role": "brique",
+      "categorie": "llm/eval",
+      "famille": "cli",
+      "langage": "Python",
+      "domaines": [
+        "ai-eng",
+        "mlops"
+      ],
+      "pitch": "Framework d'évaluation et de test de charge de modèles (Apache-2.0, ModelScope / Alibaba) — bancs publics, questions maison notées par règle ou par un modèle juge, duels de modèles (arène), et montée en charge jusqu'à la limite de latence fixée ; rapports dans une interface web.",
+      "tags": [
+        "llm",
+        "llm-eval",
+        "llm-as-judge",
+        "benchmark",
+        "hardware-sizing"
+      ],
+      "alternatives": [
+        "[[lm-evaluation-harness]]",
+        "[[Inspect AI]]",
+        "[[GuideLLM]]",
+        "[[AIPerf]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
+      "path": "LLM & IA générative/Évaluation/Giskard.md",
+      "nom": "Giskard",
+      "alias": [
+        "giskard",
+        "giskard-oss",
+        "Giskard Checks",
+        "Giskard Scan"
+      ],
+      "role": "brique",
+      "categorie": "llm/eval",
+      "famille": "paquet",
+      "langage": "Python",
+      "domaines": [
+        "ai-eng"
+      ],
+      "pitch": "Bibliothèque Python de test d'agents et d'applications LLM (Apache-2.0, Giskard AI) — des scénarios à plusieurs tours vérifiés par règles ou par un modèle juge, un scan de vulnérabilités qui fabrique ses attaques depuis la description de l'agent, et un contrôle de qualité RAG depuis une base de connaissances ; v3 réécrite en 2026.",
+      "tags": [
+        "llm",
+        "llm-eval",
+        "testing",
+        "red-teaming",
+        "ai-security"
+      ],
+      "alternatives": [
+        "[[DeepEval]]",
+        "[[promptfoo]]",
+        "[[garak]]"
+      ],
+      "complements": [],
+      "maturite": "beta"
     },
     {
       "path": "LLM & IA générative/Évaluation/Inspect AI.md",
@@ -20243,7 +20559,9 @@
       ],
       "alternatives": [
         "[[DeepEval]]",
-        "[[promptfoo]]"
+        "[[promptfoo]]",
+        "[[lm-evaluation-harness]]",
+        "[[EvalScope]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -20526,6 +20844,37 @@
       "maturite": "production"
     },
     {
+      "path": "LLM & IA générative/Évaluation/lm-evaluation-harness.md",
+      "nom": "lm-evaluation-harness",
+      "alias": [
+        "lm-eval",
+        "lm_eval",
+        "EleutherAI LM Evaluation Harness",
+        "Language Model Evaluation Harness"
+      ],
+      "role": "brique",
+      "categorie": "llm/eval",
+      "famille": "cli",
+      "langage": "Python",
+      "domaines": [
+        "ai-eng",
+        "ml-eng"
+      ],
+      "pitch": "Banc d'essai académique de modèles de langage (MIT, EleutherAI) — plus de 60 examens publics et leurs centaines de variantes, lancés à l'identique sur des poids locaux, vLLM, SGLang, llama.cpp ou une API ; le moteur de l'Open LLM Leaderboard de Hugging Face.",
+      "tags": [
+        "llm",
+        "llm-eval",
+        "benchmark",
+        "model-evaluation"
+      ],
+      "alternatives": [
+        "[[EvalScope]]",
+        "[[Inspect AI]]"
+      ],
+      "complements": [],
+      "maturite": "production"
+    },
+    {
       "path": "LLM & IA générative/Évaluation/promptfoo.md",
       "nom": "promptfoo",
       "alias": [
@@ -20550,7 +20899,8 @@
         "[[Ragas]]",
         "[[TruLens]]",
         "[[Inspect AI]]",
-        "[[garak]]"
+        "[[garak]]",
+        "[[Giskard]]"
       ],
       "complements": [],
       "maturite": "production"
@@ -28457,17 +28807,22 @@
       "famille": "plateforme",
       "langage": "Python",
       "domaines": null,
-      "pitch": "Plateforme open-source de cycle de vie ML (Linux Foundation) — tracking d'expériences, registre de modèles, packaging et déploiement, agnostique au framework et au cloud.",
+      "pitch": "Plateforme open-source de cycle de vie ML et LLM (Apache-2.0, Linux Foundation) — suivi d'expériences, registre de modèles et déploiement ; pour les applications LLM, traces, registre de prompts, juges, jeux de questions et passerelle avec budgets ; agnostique au framework et au cloud.",
       "tags": [
         "experiment-tracking",
-        "model-registry"
+        "model-registry",
+        "llm-observability",
+        "tracing",
+        "llm-eval"
       ],
       "alternatives": [
         "[[Weights & Biases]]",
         "[[Comet]]",
         "[[ClearML]]",
         "[[Aim]]",
-        "[[TensorBoard]]"
+        "[[TensorBoard]]",
+        "[[Langfuse]]",
+        "[[Opik]]"
       ],
       "complements": [
         "[[Evidently]]",
@@ -40471,7 +40826,8 @@
         "red-teaming"
       ],
       "alternatives": [
-        "[[promptfoo]]"
+        "[[promptfoo]]",
+        "[[Giskard]]"
       ],
       "complements": [
         "[[NeMo Guardrails]]"

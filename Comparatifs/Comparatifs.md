@@ -75,6 +75,7 @@ pitch: Ce qui départage plusieurs briques d'un même thème — un tableau par 
 
 ### LLM & IA générative
 - [[Comparatif - Assistants de code IA]]
+- [[Comparatif - Dimensionnement et charge LLM]]
 - [[Comparatif - Exécution & serving LLM]]
 - [[Comparatif - Fine-tuning LLM]]
 - [[Comparatif - Frameworks LLM]]
