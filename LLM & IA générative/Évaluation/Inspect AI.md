@@ -8,7 +8,7 @@ famille: paquet
 licence_type: open-source
 maturite: production
 langage: Python
-alternatives: ["[[DeepEval]]", "[[promptfoo]]"]
+alternatives: ["[[DeepEval]]", "[[promptfoo]]", "[[lm-evaluation-harness]]", "[[EvalScope]]"]
 complements: []
 tags: [llm, llm-eval, llm-as-judge, agents, benchmark]
 url_docs: https://inspect.aisi.org.uk/
@@ -60,6 +60,8 @@ généré par un modèle dans un *sandbox* (Docker, Kubernetes, Modal, Proxmox, 
 
 - [[DeepEval]] — Framework d'évaluation LLM « pytest pour les LLM » (Apache-2.0, Confident AI) — 50+ métriques prêtes à l'emploi (G-Eval, hallucination, RAG, agents, sécurité) en assertions de test exécutables en CI ; plateforme managée Confident AI en option.
 - [[promptfoo]] — Outil open-source de test et d'éval de prompts/agents/RAG en CLI et CI (MIT, racheté par OpenAI en 2026) — configs YAML déclaratives, comparaison de modèles et red-teaming/scan de vulnérabilités ; utilisé par OpenAI et Anthropic.
+- [[lm-evaluation-harness]] — Banc d'essai académique de modèles de langage (MIT, EleutherAI) — plus de 60 examens publics et leurs centaines de variantes, lancés à l'identique sur des poids locaux, vLLM, SGLang, llama.cpp ou une API ; le moteur de l'Open LLM Leaderboard de Hugging Face. — les examens publics à consignes figées, pour comparer un score à celui des autres.
+- [[EvalScope]] — Framework d'évaluation et de test de charge de modèles (Apache-2.0, ModelScope / Alibaba) — bancs publics, questions maison notées par règle ou par un modèle juge, duels de modèles (arène), et montée en charge jusqu'à la limite de latence fixée ; rapports dans une interface web. — ajoute le test de charge et l'arène.
 
 ## Ressources
 
