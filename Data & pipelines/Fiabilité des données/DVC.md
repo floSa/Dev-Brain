@@ -83,7 +83,7 @@ Relevé le 2026-09-30 : **3.67.1** du 2026-03-31 — aucune release depuis six m
 
 - [[MinIO]] — Stockage objet S3-compatible auto-hébergé en Go, sous AGPLv3 : dépôt communautaire archivé et déclaré non maintenu par l'éditeur (2026-04-25), dernière release en octobre 2025 ; la suite est AIStor (propriétaire) ou un fork communautaire. — remote S3-compatible cité par la documentation de DVC ; la brique est non maintenue, préférer un autre stockage pour une nouvelle installation.
 - [[Ceph]] — Plateforme de stockage distribué unifiée (objet, bloc, fichier) : l'API S3 via RADOS Gateway sur un cluster massivement scalable et auto-réparant, au prix d'une exploitation lourde. — remote S3-compatible cité par la documentation de DVC.
-- [[MLflow]] — Plateforme open-source de cycle de vie ML (Linux Foundation) — tracking d'expériences, registre de modèles, packaging et déploiement, agnostique au framework et au cloud. — aucune intégration native : l'identifiant du commit Git ou DVC se journalise comme paramètre d'un run, et un article d'AWS de 2026 en donne la recette.
+- [[MLflow]] — Plateforme open-source de cycle de vie ML et LLM (Apache-2.0, Linux Foundation) — suivi d'expériences, registre de modèles et déploiement ; pour les applications LLM, traces, registre de prompts, juges, jeux de questions et passerelle avec budgets ; agnostique au framework et au cloud. — aucune intégration native : l'identifiant du commit Git ou DVC se journalise comme paramètre d'un run, et un article d'AWS de 2026 en donne la recette.
 
 ## Ressources
 
