@@ -56,7 +56,7 @@ Comet est fermé, Opik seul est ouvert.
 
 ### Alternatives
 
-- [[MLflow]] — Plateforme open-source de cycle de vie ML (Linux Foundation) — tracking d'expériences, registre de modèles, packaging et déploiement, agnostique au framework et au cloud.
+- [[MLflow]] — Plateforme open-source de cycle de vie ML et LLM (Apache-2.0, Linux Foundation) — suivi d'expériences, registre de modèles et déploiement ; pour les applications LLM, traces, registre de prompts, juges, jeux de questions et passerelle avec budgets ; agnostique au framework et au cloud.
 - [[Weights & Biases]] — Plateforme SaaS de suivi d'expériences et de visualisation — dashboards riches, sweeps d'hyperparamètres, artefacts et registre de modèles ; référence en R&D deep learning.
 - voisin : Neptune (service arrêté en mars 2026) — tracker d'expériences pour les entraînements longs, racheté par OpenAI.
 - [[ClearML]] — Plateforme MLOps open-source tout-en-un — tracking automatique sans code, plus gestion de données, pipelines, orchestration d'agents et serving.
@@ -69,5 +69,6 @@ Comet est fermé, Opik seul est ouvert.
 
 ## Voir aussi
 
+- [[Opik]] — sa brique libre pour les applications LLM, avec sa propre fiche
 - [[Suivi d'expériences]] — le hub du dossier
 - [[Comparatif - Suivi d'expériences ML]] — ce qui départage les briques du dossier
